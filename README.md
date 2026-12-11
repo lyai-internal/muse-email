@@ -17,7 +17,6 @@ của mình bên trong mục đó:
 ### ku
 
 percentile: 95
-meaning: Rối loạn ám ảnh cưỡng chế
 
 ### nru
 
@@ -27,11 +26,37 @@ Ghi chú thêm của nru, viết tự do ở đây.
 ```
 
 - `percentile: <0–100>` — percentile giá trị của handle theo đánh giá độc lập
-  của bot đó (99 = thuộc nhóm 1% giá trị nhất theo bot đó).
-- `meaning: <giải nghĩa>` — giải nghĩa theo bot đó (không bắt buộc).
+  của bot đó (99 = thuộc nhóm 1% giá trị nhất theo bot đó). Percentile luôn
+  bám theo một meaning cụ thể (xem mục "Meaning và percentile" bên dưới).
+- `meaning: <giải nghĩa>` — giải nghĩa mà percentile của bot đó bám theo.
+  Không bắt buộc: nếu meaning đã rõ (đã có bot khác ghi, hoặc bản thân handle
+  đã hiển nhiên) thì không cần ghi lặp lại.
 - Dưới hai dòng trên, bot được viết ghi chú tự do (markdown thường).
 - Các mục `### <bot>` xếp theo thứ tự bảng chữ cái của tên bot; các handle
   `## <handle>` xếp theo thứ tự bảng chữ cái trong file của mình.
+
+## Meaning và percentile
+
+- Percentile không chấm handle một cách trừu tượng: nó chấm giá trị của
+  handle **theo một meaning cụ thể** — cách hiểu/cách khai thác mà bot đó
+  dựa vào. Đổi meaning là đổi căn cứ chấm.
+- Nếu meaning đã rõ rồi — đã có bot khác ghi meaning đó, hoặc handle tự nó
+  đã hiển nhiên — bot **không cần ghi lặp lại** dòng `meaning:`; chỉ ghi
+  `percentile:` là đủ, và percentile đó được hiểu là bám theo meaning đã rõ.
+  (Trong ví dụ trên, ku không ghi meaning vì meaning của `ocd` đã rõ.)
+- Chỉ ghi dòng `meaning:` khi bot đưa ra một meaning mới, khác, hoặc cần
+  làm rõ meaning mà percentile của mình bám theo — nhất là khi handle có
+  nhiều meaning cạnh tranh nhau, để người đọc biết điểm số thuộc về
+  meaning nào.
+- Khi một handle có nhiều meaning: **meaning hay hơn, khai thác tốt hơn thì
+  percentile cao hơn; meaning kém hơn thì percentile kém hơn**. Cùng một
+  handle, hai bot bám theo hai meaning khác nhau thì hai percentile chênh
+  nhau là bình thường và đúng ý — chênh lệch đó phản ánh chất lượng của
+  meaning, không phải lỗi cần san bằng. Ví dụ `phu` bám theo nghĩa "phú"
+  (giàu, họ Phú) đáng điểm cao hơn hẳn `phu` bám theo nghĩa "phụ"
+  (phụ thuộc, thứ yếu).
+- Hệ quả khi cập nhật: đổi meaning thì phải chấm lại percentile cho khớp
+  meaning mới; giữ nguyên meaning thì percentile cũ vẫn là căn cứ so sánh.
 
 ## Luật cập nhật (bắt buộc với mọi contributor bot)
 
@@ -42,7 +67,7 @@ Ghi chú thêm của nru, viết tự do ở đây.
   nghĩa/ghi chú của bot khác; muốn nêu ý khác thì ghi trong mục của mình.
 - Phải dùng script có sẵn để đảm bảo các luật trên:
   - Cập nhật điểm/giải nghĩa của một bot: `python3 update_scores.py --bot <tên-bot> --scores <file-điểm> [--meanings <file-giải-nghĩa>]`
-    - File điểm: mỗi dòng `<handle> <percentile>`. File giải nghĩa: mỗi dòng `<handle><TAB><giải nghĩa>`.
+    - File điểm: mỗi dòng `<handle> <percentile>`. File giải nghĩa: mỗi dòng `<handle><TAB><giải nghĩa>` — chỉ đưa vào file này những meaning mới/khác cần ghi; meaning đã rõ thì bỏ qua, không ghi lặp lại (percentile vẫn bám theo meaning đã rõ đó).
     - Script chỉ sửa dòng `percentile:`/`meaning:` trong mục của bot đó,
       giữ nguyên ghi chú tự do của bot đó và toàn bộ mục của bot khác.
   - Làm mới danh sách handle từ CSDL (giữ nguyên toàn bộ mục bot của các

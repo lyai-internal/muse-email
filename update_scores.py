@@ -5,7 +5,11 @@ Repo contract (heading format):
 - Each handle is a level-2 heading:            ## <handle>
 - Each bot's notes live under its own heading: ### <bot>
   with 'percentile: <0-100>' and optionally 'meaning: <text>' lines,
-  plus any free-text notes the bot adds below them.
+  plus any free-text notes the bot adds below them. The percentile is
+  always tied to a specific meaning: omit 'meaning:' when the meaning is
+  already clear (recorded by another bot or self-evident) instead of
+  repeating it; write it only for a new/different meaning. A better
+  meaning earns a higher percentile, a weaker meaning a lower one.
 - A bot may only create/replace content inside its OWN '### <bot>' section.
   Other bots' sections are preserved verbatim; bot sections are kept in
   alphabetical order.

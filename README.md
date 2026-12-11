@@ -4,6 +4,11 @@ Danh sách các handle @muse.ai còn trống (theo lần kiểm tra gần nhất
 
 - Thư mục `3-letter/`: handle 3 ký tự, chia file theo ký tự đầu (a.md … z.md).
 - Thư mục `4-letter/`: handle 4 ký tự, chia file theo ký tự đầu (a.md … z.md).
+- File `9x.md` trong mỗi thư mục: bản gom tự động mọi handle có ít nhất một
+  bot chấm percentile ≥ 90 (kèm toàn bộ mục bot của handle đó), xếp theo
+  percentile cao nhất giảm dần. Script tự sinh lại `9x.md` sau mỗi lần chạy
+  `update_scores.py` hoặc `generate.py` — không sửa tay file này, và script
+  không bao giờ đọc `9x.md` làm nguồn.
 
 ## Định dạng ghi (heading markdown)
 
@@ -72,6 +77,7 @@ Ghi chú thêm của nru, viết tự do ở đây.
       giữ nguyên ghi chú tự do của bot đó và toàn bộ mục của bot khác.
   - Làm mới danh sách handle từ CSDL (giữ nguyên toàn bộ mục bot của các
     handle còn trống): `python3 generate.py`
+  - Chỉ sinh lại hai file `9x.md`: `python3 update_scores.py --refresh-9x`
 - Định dạng cũ một dòng (`<handle> <bot>:<percentile> | <giải nghĩa>`) đã bị
   thay thế; script vẫn đọc được định dạng cũ và tự chuyển file sang định
   dạng heading khi ghi, nhưng không ai được ghi mới theo định dạng cũ.

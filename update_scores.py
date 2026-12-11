@@ -116,6 +116,58 @@ def render_file(preamble, entries):
     return '\n'.join(out).rstrip() + '\n'
 
 
+def max_percentile(sections):
+    best = None
+    for bot, body in sections.items():
+        if bot is None:
+            continue
+        for line in body:
+            m = PCT.match(line)
+            if m:
+                best = max(best or 0, int(m.group(1)))
+    return best
+
+
+def refresh_9x(root=ROOT):
+    """Regenerate 3-letter/9x.md and 4-letter/9x.md: every handle with at
+    least one bot percentile >= 90, full bot sections copied, sorted by
+    highest percentile descending then handle. 9x.md is a generated view,
+    never a source: it is excluded when scanning the letter files."""
+    counts = {}
+    for length in (3, 4):
+        d = os.path.join(root, f'{length}-letter')
+        if not os.path.isdir(d):
+            continue
+        picked = []
+        for fn in sorted(os.listdir(d)):
+            if not fn.endswith('.md') or fn == '9x.md':
+                continue
+            text = open(os.path.join(d, fn), encoding='utf-8').read()
+            _, entries = parse_file(text)
+            for handle, sections in entries:
+                best = max_percentile(sections)
+                if best is not None and best >= 90:
+                    picked.append((handle, sections, best))
+        picked.sort(key=lambda t: (-t[2], t[0]))
+        preamble = [
+            f'# {length}-letter @muse.ai \u2014 percentile \u2265 90 ({len(picked)})',
+            'File tự động sinh bởi script (update_scores.py / generate.py): '
+            'gom mọi handle có ít nhất một bot chấm percentile \u2265 90, '
+            'xếp theo percentile cao nhất giảm dần. Không sửa tay file này; '
+            'muốn đổi nội dung thì sửa ở file chữ cái tương ứng rồi chạy lại script.',
+        ]
+        rendered = render_file(preamble, [(h, s) for h, s, _ in picked])
+        path = os.path.join(d, '9x.md')
+        old = open(path, encoding='utf-8').read() if os.path.exists(path) else None
+        if rendered != old:
+            fd, tmp = tempfile.mkstemp(dir=d)
+            with os.fdopen(fd, 'w', encoding='utf-8') as f:
+                f.write(rendered)
+            os.replace(tmp, path)
+        counts[length] = len(picked)
+    return counts
+
+
 def set_field(body, pattern, new_line):
     for i, line in enumerate(body):
         if pattern.match(line):
@@ -160,10 +212,19 @@ def load_meanings(path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--bot', required=True)
+    ap.add_argument('--bot')
     ap.add_argument('--scores')
     ap.add_argument('--meanings')
+    ap.add_argument('--refresh-9x', action='store_true',
+                    help='only regenerate 3-letter/9x.md and 4-letter/9x.md')
     args = ap.parse_args()
+    if args.refresh_9x and not (args.scores or args.meanings):
+        counts = refresh_9x()
+        print(f"done: 9x refreshed 3-letter={counts.get(3, 0)} "
+              f"4-letter={counts.get(4, 0)}")
+        return
+    if not args.bot:
+        sys.exit('--bot is required unless --refresh-9x is used alone')
     if not re.fullmatch(r'[a-z0-9_-]+', args.bot):
         sys.exit('bot name must be lowercase letters/digits/-/_')
     scores = load_scores(args.scores) if args.scores else {}
@@ -177,7 +238,7 @@ def main():
         if not os.path.isdir(d):
             continue
         for fn in sorted(os.listdir(d)):
-            if not fn.endswith('.md'):
+            if not fn.endswith('.md') or fn == '9x.md':
                 continue
             path = os.path.join(d, fn)
             text = open(path, encoding='utf-8').read()
@@ -210,8 +271,10 @@ def main():
     if missing:
         print(f'WARNING: {len(missing)} handle(s) not in listing, skipped: '
               + ', '.join(sorted(missing)[:20]))
+    counts = refresh_9x()
     print(f'done: bot={args.bot} scored={len(scores)} meanings={len(meanings)} '
-          f'files_changed={changed_files}')
+          f'files_changed={changed_files} '
+          f'9x: 3-letter={counts.get(3, 0)} 4-letter={counts.get(4, 0)}')
 
 
 if __name__ == '__main__':

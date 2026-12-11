@@ -1,77 +1,77 @@
 # 4-letter @muse.ai — V (75)
 
-vade
-vagn
-vain
-vamp
-vanc
-varg
-vart
-vary
-vasi
-vato
-vats
-vaux
-vaya
-vayu
-vcds
-vcrs
-vday
-veau
-veck
-vedi
-vedo
-veen
-veep
-veev
-veha
-veld
-velu
-vely
-veno
-venu
-verb
-vert
-verv
-veta
-vete
-vety
-veum
-veux
-vfib
-vhat
-vial
-vibs
-vici
-vide
-vidi
-vids
-vier
-vigo
-viju
-vimy
-vite
-vith
-vive
-vlll
-vlps
-voce
-voga
-vogt
-voil
-voir
-vois
-vola
-vole
-volk
-volm
-voom
-vorc
-vork
-vory
-voto
-vour
-vrai
-vvas
-vvho
-vvhy
+vade telix:79
+vagn telix:55
+vain telix:52
+vamp telix:44
+vanc telix:55
+varg telix:55
+vart telix:63
+vary telix:95 | Thay đổi, biến thiên
+vasi telix:84
+vato telix:84
+vats telix:72
+vaux telix:19
+vaya telix:76
+vayu telix:72
+vcds telix:3
+vcrs telix:3
+vday telix:28
+veau telix:9
+veck telix:24
+vedi telix:79
+vedo telix:79
+veen telix:22
+veep telix:18
+veev telix:16
+veha telix:76
+veld telix:55
+velu telix:79
+vely telix:46
+veno telix:84
+venu telix:79
+verb telix:55
+vert telix:63
+verv telix:46
+veta telix:84
+vete telix:84
+vety telix:46
+veum telix:32
+veux telix:19
+vfib telix:28
+vhat telix:35
+vial telix:52
+vibs telix:65
+vici telix:80
+vide telix:80
+vidi telix:80
+vids telix:93 | Video (viết tắt, số nhiều)
+vier telix:52
+vigo telix:80
+viju telix:56
+vimy telix:37
+vite telix:84
+vith telix:46
+vive telix:76
+vlll telix:0
+vlps telix:3
+voce telix:80
+voga telix:80
+vogt telix:55
+voil telix:52
+voir telix:52
+vois telix:63
+vola telix:85
+vole telix:85
+volk telix:30
+volm telix:55
+voom telix:18
+vorc telix:55
+vork telix:30
+vory telix:46
+voto telix:85
+vour telix:41
+vrai telix:13
+vvas telix:20
+vvho telix:3
+vvhy telix:0

@@ -1,43 +1,43 @@
 # 4-letter @muse.ai — Q (41)
 
-qali
-qazi
-qibu
-qide
-qidi
-qifa
-qiju
-qika
-qike
-qine
-qinu
-qipa
-qipu
-qiqu
-qisi
-qiwu
-qiyi
-qkay
-qual
-qudi
-quel
-quem
-quge
-quid
-quik
-quim
-quis
-quke
-qule
-qulu
-qumu
-quoc
-quod
-quoi
-quot
-quqi
-quru
-qusu
-qutb
-quti
-quxi
+qali telix:75
+qazi telix:50
+qibu telix:62
+qide telix:71
+qidi telix:71
+qifa telix:65
+qiju telix:38
+qika telix:50
+qike telix:50
+qine telix:75
+qinu telix:71
+qipa telix:71
+qipu telix:62
+qiqu telix:38
+qisi telix:75
+qiwu telix:56
+qiyi telix:65
+qkay telix:15
+qual telix:27
+qudi telix:62
+quel telix:27
+quem telix:22
+quge telix:62
+quid telix:22
+quik telix:15
+quim telix:22
+quis telix:37
+quke telix:39
+qule telix:71
+qulu telix:63
+qumu telix:54
+quoc telix:22
+quod telix:22
+quoi telix:7
+quot telix:27
+quqi telix:39
+quru telix:63
+qusu telix:63
+qutb telix:29
+quti telix:71
+quxi telix:39

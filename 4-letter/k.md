@@ -1,127 +1,127 @@
 # 4-letter @muse.ai — K (125)
 
-kacl
-kada
-kady
-kaen
-kaif
-kaja
-kalf
-kans
-kare
-karn
-karp
-kaul
-kaun
-kava
-kaxi
-kcia
-keck
-kede
-kedi
-kedo
-keem
-kees
-kegs
-keje
-keku
-keld
-kemp
-kepa
-kepu
-kequ
-kerb
-kerf
-keri
-keru
-kesa
-kewl
-kfar
-khal
-kham
-khao
-khar
-kheb
-khem
-khen
-khow
-khoy
-khun
-kida
-kidz
-kiff
-kifo
-kiho
-kiln
-kilt
-kims
-kine
-kips
-kiso
-kisu
-kivu
-kkot
-klar
-klas
-klod
-kltt
-klum
-klux
-kmaq
-knab
-knaw
-knee
-knew
-knud
-knuw
-knws
-koch
-kock
-koel
-kofu
-kohl
-kohn
-kolb
-kolt
-komm
-kond
-konw
-koob
-koop
-koos
-kord
-kors
-kort
-kosh
-kotz
-kouy
-kove
-krag
-krav
-kree
-krei
-krew
-krim
-krit
-krob
-krod
-krog
-kron
-krum
-kuer
-kuhn
-kuji
-kuke
-kull
-kuol
-kurd
-kurn
-kurz
-kusi
-kute
-kuti
-kwai
-kwun
-kydd
-kyll
-kyul
+kacl telix:36
+kada telix:70
+kady telix:24
+kaen telix:33
+kaif telix:23
+kaja telix:49
+kalf telix:30
+kans telix:57
+kare telix:75
+karn telix:45
+karp telix:36
+kaul telix:27
+kaun telix:27
+kava telix:64
+kaxi telix:49
+kcia telix:10
+keck telix:17
+kede telix:70
+kedi telix:70
+kedo telix:70
+keem telix:15
+kees telix:20
+kegs telix:49
+keje telix:49
+keku telix:38
+keld telix:36
+kemp telix:29
+kepa telix:70
+kepu telix:62
+kequ telix:38
+kerb telix:36
+kerf telix:30
+keri telix:75
+keru telix:70
+kesa telix:75
+kewl telix:30
+kfar telix:23
+khal telix:23
+kham telix:19
+khao telix:9
+khar telix:23
+kheb telix:19
+khem telix:19
+khen telix:23
+khow telix:17
+khoy telix:17
+khun telix:19
+kida telix:70
+kidz telix:17
+kiff telix:14
+kifo telix:65
+kiho telix:65
+kiln telix:45
+kilt telix:45
+kims telix:49
+kine telix:75
+kips telix:49
+kiso telix:75
+kisu telix:70
+kivu telix:56
+kkot telix:14
+klar telix:33
+klas telix:45
+klod telix:27
+kltt telix:1
+klum telix:21
+klux telix:15
+kmaq telix:15
+knab telix:27
+knaw telix:23
+knee telix:37 | Đầu gối
+knew telix:93 | Đã biết
+knud telix:21
+knuw telix:19
+knws telix:2
+koch telix:24
+kock telix:17
+koel telix:33
+kofu telix:56
+kohl telix:30
+kohn telix:30
+kolb telix:36
+kolt telix:45
+komm telix:15
+kond telix:36
+konw telix:30
+koob telix:15
+koop telix:15
+koos telix:20
+kord telix:36
+kors telix:57
+kort telix:45
+kosh telix:30
+kotz telix:20
+kouy telix:19
+kove telix:65
+krag telix:27
+krav telix:23
+kree telix:6
+krei telix:11
+krew telix:23
+krim telix:27
+krit telix:33
+krob telix:27
+krod telix:27
+krog telix:27
+kron telix:34
+krum telix:21
+kuer telix:27
+kuhn telix:24
+kuji telix:38
+kuke telix:38
+kull telix:17
+kuol telix:27
+kurd telix:29
+kurn telix:36
+kurz telix:17
+kusi telix:70
+kute telix:70
+kuti telix:70
+kwai telix:9
+kwun telix:19
+kydd telix:0
+kyll telix:1
+kyul telix:19

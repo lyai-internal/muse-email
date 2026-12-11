@@ -1,82 +1,82 @@
 # 4-letter @muse.ai — U (80)
 
-ubba
-ucav
-ucch
-ucky
-ucos
-ucsf
-ueto
-uffe
-ufos
-ugga
-uggh
-uggs
-ughh
-ugne
-ugur
-uhah
-uhhh
-uhhm
-uhmm
-uhoh
-uhuh
-uhum
-ukip
-ulaz
-ulds
-ulee
-ulla
-ulli
-ulna
-uman
-umay
-umhm
-umit
-umma
-umon
-umph
-unai
-unas
-unca
-unde
-ungh
-unhh
-unny
-unti
-unto
-unum
-upin
-upir
-upma
-upto
-uraz
-urca
-urdu
-urea
-urfa
-urgh
-uric
-uris
-urja
-urko
-urmi
-urns
-urry
-urso
-urug
-uruk
-uses
-usgs
-ushe
-usic
-usin
-usoa
-usto
-utau
-utes
-uuuh
-uxue
-uzis
-uzma
-uzun
+ubba telix:14
+ucav telix:24
+ucch telix:4
+ucky telix:4
+ucos telix:50
+ucsf telix:7
+ueto telix:8
+uffe telix:14
+ufos telix:41
+ugga telix:14
+uggh telix:4
+uggs telix:5
+ughh telix:3
+ugne telix:28
+ugur telix:29
+uhah telix:21
+uhhh telix:0
+uhhm telix:3
+uhmm telix:4
+uhoh telix:21
+uhuh telix:17
+uhum telix:20
+ukip telix:17
+ulaz telix:21
+ulds telix:11
+ulee telix:8
+ulla telix:16
+ulli telix:16
+ulna telix:35
+uman telix:37
+umay telix:24
+umhm telix:6
+umit telix:37
+umma telix:14
+umon telix:37
+umph telix:6
+unai telix:12
+unas telix:59
+unca telix:28
+unde telix:28
+ungh telix:7
+unhh telix:4
+unny telix:4
+unti telix:35
+unto telix:90 | Đến, tới (cổ ngữ)
+unum telix:29
+upin telix:37
+upir telix:37
+upma telix:22
+upto telix:28
+uraz telix:21
+urca telix:28
+urdu telix:22
+urea telix:12
+urfa telix:23
+urgh telix:7
+uric telix:37
+uris telix:59
+urja telix:17
+urko telix:17
+urmi telix:28
+urns telix:12
+urry telix:5
+urso telix:35
+urug telix:29
+uruk telix:17
+uses telix:96 | Công dụng; sử dụng
+usgs telix:65 | Cục Khảo sát Địa chất Mỹ (USGS)
+ushe telix:23
+usic telix:37
+usin telix:46
+usoa telix:12
+usto telix:35
+utau telix:11
+utes telix:59
+uuuh telix:0
+uxue telix:7
+uzis telix:28
+uzma telix:15
+uzun telix:17

@@ -1,159 +1,159 @@
 # 4-letter @muse.ai — W (157)
 
-waah
-waal
-wabe
-waco
-wadi
-wads
-waen
-waer
-waew
-waft
-waga
-wahb
-wahl
-waht
-waif
-wain
-walz
-wana
-wari
-warr
-wars
-wart
-waru
-wary
-wasn
-wass
-wast
-wath
-wawk
-waxi
-waxy
-wayl
-wbat
-wead
-wean
-wear
-weds
-weel
-ween
-weet
-wegg
-weir
-weld
-weli
-welk
-welp
-welt
-wept
-were
-wery
-wesa
-wess
-weta
-wets
-weve
-weyy
-wgbh
-whaa
-whah
-whap
-whas
-whay
-wher
-whet
-whew
-whig
-whir
-whoa
-whol
-whop
-whow
-whrt
-whup
-whut
-whyi
-whyl
-whys
-wich
-wide
-wiee
-wigs
-wiii
-wiil
-wilf
-wilk
-wipe
-wird
-wirt
-wiry
-wist
-wive
-wlll
-wlth
-wlvu
-wman
-wmap
-wmds
-woci
-woda
-woen
-woer
-woes
-wofa
-woge
-wogs
-wohl
-woji
-woju
-woli
-woll
-wolu
-womi
-womp
-wona
-wond
-wons
-wooh
-woon
-woos
-woqi
-woqu
-wore
-worl
-worn
-worr
-wort
-woru
-wory
-wosi
-woud
-woul
-wove
-woxi
-wozu
-writ
-wrng
-wrnt
-wuci
-wuer
-wuhe
-wuju
-wuke
-wuld
-wulf
-wunu
-wusi
-wuss
-wust
-wwas
-wwho
-wwhy
-wwii
-wwwe
-wyck
-wyke
-wyld
-wyms
+waah telix:16
+waal telix:22
+wabe telix:80
+waco telix:80
+wadi telix:80
+wads telix:65
+waen telix:52
+waer telix:52
+waew telix:35
+waft telix:46
+waga telix:80
+wahb telix:37
+wahl telix:46
+waht telix:46
+waif telix:35
+wain telix:52
+walz telix:30
+wana telix:85
+wari telix:85
+warr telix:29
+wars telix:96 | Chiến tranh (số nhiều)
+wart telix:63
+waru telix:80
+wary telix:46
+wasn telix:63
+wass telix:39
+wast telix:63
+wath telix:46
+wawk telix:21
+waxi telix:65
+waxy telix:21
+wayl telix:46
+wbat telix:41
+wead telix:41
+wean telix:52
+wear telix:96 | Mặc, đeo; đồ mặc
+weds telix:65
+weel telix:22
+ween telix:22
+weet telix:22
+wegg telix:19
+weir telix:53
+weld telix:55
+weli telix:85
+welk telix:30
+welp telix:55
+welt telix:63
+wept telix:55
+were telix:98 | Đã là / đã ở (quá khứ của be)
+wery telix:46
+wesa telix:85
+wess telix:39
+weta telix:85
+wets telix:72
+weve telix:76
+weyy telix:16
+wgbh telix:1
+whaa telix:6
+whah telix:23
+whap telix:28
+whas telix:46
+whay telix:23
+wher telix:35
+whet telix:35
+whew telix:23
+whig telix:28
+whir telix:35
+whoa telix:11
+whol telix:35
+whop telix:28
+whow telix:23
+whrt telix:2
+whup telix:22
+whut telix:28
+whyi telix:4
+whyl telix:1
+whys telix:2
+wich telix:37
+wide telix:97 | Rộng
+wiee telix:5
+wigs telix:65
+wiii telix:1
+wiil telix:22
+wilf telix:46
+wilk telix:30
+wipe telix:80
+wird telix:55
+wirt telix:63
+wiry telix:46
+wist telix:63
+wive telix:76
+wlll telix:0
+wlth telix:2
+wlvu telix:4
+wman telix:41
+wmap telix:32
+wmds telix:3
+woci telix:80
+woda telix:80
+woen telix:53
+woer telix:53
+woes telix:63
+wofa telix:76
+woge telix:80
+wogs telix:65
+wohl telix:46
+woji telix:65
+woju telix:56
+woli telix:85
+woll telix:29
+wolu telix:80
+womi telix:80
+womp telix:44
+wona telix:85
+wond telix:55
+wons telix:72
+wooh telix:16
+woon telix:22
+woos telix:29
+woqi telix:65
+woqu telix:56
+wore telix:85
+worl telix:63
+worn telix:91 | Đã mòn, đã mặc
+worr telix:29
+wort telix:63
+woru telix:80
+wory telix:46
+wosi telix:85
+woud telix:32
+woul telix:41
+wove telix:77
+woxi telix:65
+wozu telix:56
+writ telix:53
+wrng telix:2
+wrnt telix:3
+wuci telix:74
+wuer telix:41
+wuhe telix:72
+wuju telix:46
+wuke telix:56
+wuld telix:44
+wulf telix:37
+wunu telix:74
+wusi telix:80
+wuss telix:30
+wust telix:55
+wwas telix:20
+wwho telix:3
+wwhy telix:0
+wwii telix:4
+wwwe telix:0
+wyck telix:1
+wyke telix:3
+wyld telix:2
+wyms telix:2

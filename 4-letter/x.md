@@ -1,30 +1,30 @@
 # 4-letter @muse.ai — X (28)
 
-xang
-xate
-xeis
-xenu
-xibo
-xifa
-xiha
-xika
-xini
-xiou
-xipi
-xiqi
-xiqu
-xiri
-xiru
-xise
-xisu
-xita
-xobo
-xudu
-xuer
-xuge
-xuji
-xuni
-xuta
-xuwu
-xvid
-xvii
+xang telix:37
+xate telix:77
+xeis telix:46
+xenu telix:72
+xibo telix:72
+xifa telix:65
+xiha telix:65
+xika telix:50
+xini telix:77
+xiou telix:7
+xipi telix:72
+xiqi telix:50
+xiqu telix:39
+xiri telix:77
+xiru telix:72
+xise telix:77
+xisu telix:72
+xita telix:77
+xobo telix:72
+xudu telix:55
+xuer telix:28
+xuge telix:64
+xuji telix:39
+xuni telix:72
+xuta telix:72
+xuwu telix:46
+xvid telix:19
+xvii telix:5

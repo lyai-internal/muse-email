@@ -1,192 +1,192 @@
 # 4-letter @muse.ai — D (190)
 
-daba
-dabs
-dace
-dado
-daer
-dagg
-dahe
-dahl
-dahu
-daio
-daku
-damm
-daow
-dapi
-daqi
-darl
-darn
-daro
-dary
-dato
-dats
-datu
-daub
-daud
-daws
-dawu
-daxi
-dayz
-dazi
-dban
-dcfs
-dcpd
-dctr
-dcup
-ddad
-ddid
-ddon
-deac
-deai
-deaq
-debs
-debt
-dech
-dedi
-deek
-deel
-deem
-dees
-deet
-defu
-deia
-deid
-deio
-deir
-deji
-delk
-delt
-dems
-dene
-deni
-deok
-depi
-depo
-dept
-dere
-dern
-derr
-dese
-desn
-dest
-dete
-deth
-deti
-deuk
-deum
-deve
-dgse
-dhal
-dhow
-dich
-didn
-dids
-died
-dief
-dien
-dier
-dieu
-diew
-diga
-dije
-dijo
-diju
-diku
-dile
-dilg
-dimi
-dims
-dind
-dint
-dipi
-dips
-diri
-disa
-disi
-dist
-disu
-dita
-ditz
-dixi
-dizi
-dizu
-dizz
-djaq
-djem
-doas
-doce
-doch
-doen
-doir
-dois
-doka
-doke
-doku
-dolt
-donc
-donw
-doof
-dool
-doos
-doot
-dopo
-dorf
-dorn
-dorp
-dorr
-dosh
-dosi
-doss
-doty
-doul
-dour
-dowd
-dowe
-doze
-dozy
-drab
-drat
-drds
-dred
-drei
-drey
-drin
-dris
-drns
-droz
-dube
-duca
-duch
-duds
-duen
-dugs
-duhe
-duis
-duji
-duju
-duki
-dull
-duly
-dung
-dunh
-duoe
-duos
-dupe
-dupi
-duqu
-durn
-duro
-dusi
-dusu
-dutt
-dutu
-duyn
-dvds
-dyad
-dyck
-dyed
-dyes
-dyin
-dyle
-dyou
+daba telix:81
+dabs telix:69
+dace telix:81
+dado telix:81
+daer telix:57
+dagg telix:21
+dahe telix:78
+dahl telix:53
+dahu telix:73
+daio telix:11
+daku telix:61
+damm telix:21
+daow telix:39
+dapi telix:81
+daqi telix:69
+darl telix:67
+darn telix:67
+daro telix:86
+dary telix:53
+dato telix:86
+dats telix:74
+datu telix:81
+daub telix:37
+daud telix:37
+daws telix:64
+dawu telix:73
+daxi telix:69
+dayz telix:24
+dazi telix:69
+dban telix:47
+dcfs telix:2
+dcpd telix:2
+dctr telix:3
+dcup telix:30
+ddad telix:17
+ddid telix:17
+ddon telix:20
+deac telix:47
+deai telix:11
+deaq telix:26
+debs telix:69
+debt telix:97 | Nợ
+dech telix:42
+dedi telix:81
+deek telix:15
+deel telix:24
+deem telix:20
+dees telix:32
+deet telix:24
+defu telix:73
+deia telix:11
+deid telix:48
+deio telix:11
+deir telix:57
+deji telix:69
+delk telix:36
+delt telix:67
+dems telix:69
+dene telix:86
+deni telix:86
+deok telix:26
+depi telix:81
+depo telix:81
+dept telix:93 | Phòng ban (department, viết tắt)
+dere telix:86
+dern telix:67
+derr telix:32
+dese telix:86
+desn telix:67
+dest telix:67
+dete telix:86
+deth telix:53
+deti telix:86
+deuk telix:21
+deum telix:37
+deve telix:78
+dgse telix:6
+dhal telix:39
+dhow telix:26
+dich telix:42
+didn telix:60
+dids telix:69
+died telix:95 | Đã chết
+dief telix:39
+dien telix:57
+dier telix:57
+dieu telix:10
+diew telix:39
+diga telix:81
+dije telix:69
+dijo telix:69
+diju telix:61
+diku telix:61
+dile telix:86
+dilg telix:60
+dimi telix:81
+dims telix:69
+dind telix:60
+dint telix:67
+dipi telix:82
+dips telix:69
+diri telix:86
+disa telix:86
+disi telix:86
+dist telix:94 | Khoảng cách/phân phối (viết tắt)
+disu telix:82
+dita telix:86
+ditz telix:36
+dixi telix:69
+dizi telix:69
+dizu telix:61
+dizz telix:14
+djaq telix:15
+djem telix:21
+doas telix:67
+doce telix:82
+doch telix:42
+doen telix:57
+doir telix:57
+dois telix:67
+doka telix:69
+doke telix:69
+doku telix:61
+dolt telix:67
+donc telix:60
+donw telix:53
+doof telix:18
+dool telix:24
+doos telix:32
+doot telix:24
+dopo telix:82
+dorf telix:53
+dorn telix:67
+dorp telix:60
+dorr telix:32
+dosh telix:53
+dosi telix:86
+doss telix:44
+doty telix:53
+doul telix:48
+dour telix:48
+dowd telix:42
+dowe telix:78
+doze telix:69
+dozy telix:24
+drab telix:48
+drat telix:57
+drds telix:3
+dred telix:48
+drei telix:13
+drey telix:39
+drin telix:57
+dris telix:67
+drns telix:3
+droz telix:26
+dube telix:77
+duca telix:77
+duch telix:32
+duds telix:61
+duen telix:48
+dugs telix:61
+duhe telix:73
+duis telix:60
+duji telix:61
+duju telix:53
+duki telix:61
+dull telix:26
+duly telix:42
+dung telix:51
+dunh telix:42
+duoe telix:10
+duos telix:60
+dupe telix:77
+dupi telix:77
+duqu telix:53
+durn telix:60
+duro telix:82
+dusi telix:82
+dusu telix:77
+dutt telix:26
+dutu telix:77
+duyn telix:42
+dvds telix:14 | Đĩa DVD (số nhiều)
+dyad telix:31
+dyck telix:1
+dyed telix:31
+dyes telix:53
+dyin telix:39
+dyle telix:5
+dyou telix:11

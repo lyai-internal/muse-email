@@ -1,159 +1,159 @@
 # 4-letter @muse.ai — R (157)
 
-raab
-raah
-raam
-raar
-rabb
-rabe
-racy
-rada
-radu
-raff
-rage
-rahl
-rahn
-rahr
-rahu
-raif
-raim
-raje
-raji
-rall
-rane
-rant
-rapa
-rapp
-raps
-raro
-rarr
-rary
-rash
-rask
-rasp
-rass
-rata
-rauf
-raus
-ravn
-ravu
-rawi
-rawk
-rawr
-ream
-reat
-reay
-rebs
-reck
-recs
-redl
-redo
-redu
-reem
-reen
-rees
-refa
-refs
-rego
-regs
-rela
-relu
-renr
-renu
-repo
-repp
-reps
-reqi
-resi
-resp
-retz
-reum
-reup
-reus
-rezo
-rfid
-rght
-rhat
-rhee
-rhib
-rhis
-rhod
-rhum
-ribs
-rids
-rien
-ries
-rife
-rigg
-righ
-rigs
-rigt
-riht
-riis
-rild
-rile
-rima
-rims
-rind
-ripa
-ripp
-riye
-riyi
-roat
-roch
-roda
-rodg
-rodi
-rohe
-rohm
-rohr
-roke
-roly
-roms
-ronk
-rono
-ront
-rood
-roos
-ropa
-rotc
-rots
-rotu
-roun
-rout
-rowf
-rowr
-royd
-rozi
-rozz
-rpgs
-rpms
-rrgh
-rrow
-rsvp
-rubs
-ruda
-rudd
-ruel
-rues
-rufe
-rugs
-ruhi
-ruhr
-rula
-rump
-rums
-runt
-ruqi
-rusi
-ruso
-rusy
-ruts
-rutu
-ruud
-ruwu
-ruye
-ryce
-ryma
-ryul
-rzmi
+raab telix:25
+raah telix:22
+raam telix:25
+raar telix:31
+rabb telix:27
+rabe telix:87
+racy telix:54
+rada telix:88
+radu telix:83
+raff telix:20
+rage telix:96 | Cơn giận dữ; trào lưu
+rahl telix:63
+rahn telix:63
+rahr telix:63
+rahu telix:79
+raif telix:52
+raim telix:58
+raje telix:75
+raji telix:75
+rall telix:43
+rane telix:89
+rant telix:73
+rapa telix:88
+rapp telix:27
+raps telix:75
+raro telix:89
+rarr telix:43
+rary telix:63
+rash telix:63
+rask telix:46
+rasp telix:68
+rass telix:56
+rata telix:89
+rauf telix:41
+raus telix:68
+ravn telix:63
+ravu telix:79
+rawi telix:84
+rawk telix:30
+rawr telix:63
+ream telix:58
+reat telix:66
+reay telix:52
+rebs telix:75
+reck telix:37
+recs telix:75
+redl telix:68
+redo telix:88
+redu telix:83
+reem telix:25
+reen telix:31
+rees telix:43
+refa telix:84
+refs telix:72
+rego telix:88
+regs telix:75
+rela telix:89
+relu telix:88
+renr telix:73
+renu telix:88
+repo telix:88
+repp telix:27
+reps telix:75
+reqi telix:75
+resi telix:89
+resp telix:68
+retz telix:46
+reum telix:50
+reup telix:50
+reus telix:68
+rezo telix:76
+rfid telix:41
+rght telix:2
+rhat telix:52
+rhee telix:9
+rhib telix:41
+rhis telix:63
+rhod telix:41
+rhum telix:31
+ribs telix:76
+rids telix:76
+rien telix:66
+ries telix:73
+rife telix:84
+rigg telix:27
+righ telix:54
+rigs telix:76
+rigt telix:68
+riht telix:63
+riis telix:43
+rild telix:68
+rile telix:89
+rima telix:88
+rims telix:76
+rind telix:68
+ripa telix:88
+ripp telix:27
+riye telix:84
+riyi telix:84
+roat telix:66
+roch telix:54
+roda telix:88
+rodg telix:61
+rodi telix:88
+rohe telix:84
+rohm telix:54
+rohr telix:63
+roke telix:76
+roly telix:63
+roms telix:76
+ronk telix:46
+rono telix:89
+ront telix:73
+rood telix:25
+roos telix:43
+ropa telix:88
+rotc telix:68
+rots telix:80
+rotu telix:88
+roun telix:58
+rout telix:58
+rowf telix:46
+rowr telix:63
+royd telix:54
+rozi telix:76
+rozz telix:14
+rpgs telix:3
+rpms telix:3
+rrgh telix:1
+rrow telix:22
+rsvp telix:2
+rubs telix:71
+ruda telix:83
+rudd telix:22
+ruel telix:58
+rues telix:68
+rufe telix:79
+rugs telix:94 | Thảm (số nhiều)
+ruhi telix:79
+ruhr telix:54
+rula telix:88
+rump telix:52
+rums telix:71
+runt telix:68
+ruqi telix:71
+rusi telix:88
+ruso telix:88
+rusy telix:54
+ruts telix:76
+rutu telix:83
+ruud telix:17
+ruwu telix:73
+ruye telix:79
+ryce telix:6
+ryma telix:6
+ryul telix:41
+rzmi telix:4

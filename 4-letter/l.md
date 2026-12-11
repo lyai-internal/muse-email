@@ -1,166 +1,166 @@
 # 4-letter @muse.ai — L (164)
 
-laak
-laal
-lack
-lacs
-ladd
-ladi
-laer
-lafe
-lafu
-lags
-lahn
-laia
-lait
-lakh
-laki
-lalu
-lapp
-lapu
-laqi
-lard
-lari
-lata
-lath
-lats
-lawa
-lawd
-lawn
-laxi
-laze
-lazo
-leae
-leak
-leav
-leca
-leda
-lede
-leds
-leff
-lefl
-lefs
-legu
-leid
-leis
-leit
-leko
-lemi
-lend
-lenk
-lenz
-lepi
-lepu
-lera
-lerk
-leth
-lett
-leur
-lewd
-lewt
-lewy
-leyu
-lfhe
-lfit
-lfts
-lfwe
-liak
-liat
-liba
-lici
-lidi
-lids
-lidu
-lidz
-lieb
-liet
-lieu
-liev
-lifa
-lije
-liji
-lill
-lint
-lioe
-lipo
-lipp
-liti
-liva
-livi
-lizu
-lkka
-llbe
-lled
-llet
-llke
-llow
-llwe
-lndu
-lnky
-lobe
-loch
-loci
-lode
-lodz
-loeb
-loew
-loll
-lols
-loni
-lood
-loof
-loos
-lope
-loro
-lota
-lout
-lova
-lows
-lrlo
-lrom
-lron
-lsat
-lsha
-lsnt
-ltto
-luau
-lube
-lubu
-ludd
-lude
-ludi
-luds
-lufa
-luft
-luge
-lugs
-lugu
-lulz
-lund
-lunn
-lunt
-luqu
-lusk
-luuk
-luva
-luve
-luxu
-lvad
-lvan
-lver
-lviv
-lvov
-lvpd
-lwas
-lwon
-lyeh
-lyin
-lyma
-lyme
-lynd
-lyne
-lysa
-lyta
-lyte
-lzah
-lzzy
+laak telix:16
+laal telix:31
+lack telix:95 | Thiếu, sự thiếu hụt
+lacs telix:75
+ladd telix:27
+ladi telix:86
+laer telix:65
+lafe telix:84
+lafu telix:79
+lags telix:75
+lahn telix:62
+laia telix:12
+lait telix:65
+lakh telix:30
+laki telix:75
+lalu telix:86
+lapp telix:27
+lapu telix:82
+laqi telix:75
+lard telix:67
+lari telix:89
+lata telix:89
+lath telix:62
+lats telix:80
+lawa telix:84
+lawd telix:54
+lawn telix:95 | Bãi cỏ
+laxi telix:75
+laze telix:75
+lazo telix:75
+leae telix:12
+leak telix:34
+leav telix:51
+leca telix:86
+leda telix:86
+lede telix:86
+leds telix:75
+leff telix:20
+lefl telix:62
+lefs telix:72
+legu telix:82
+leid telix:57
+leis telix:73
+leit telix:65
+leko telix:75
+lemi telix:86
+lend telix:67
+lenk telix:45
+lenz telix:45
+lepi telix:86
+lepu telix:82
+lera telix:89
+lerk telix:45
+leth telix:62
+lett telix:43
+leur telix:57
+lewd telix:54
+lewt telix:62
+lewy telix:45
+leyu telix:79
+lfhe telix:5
+lfit telix:51
+lfts telix:3
+lfwe telix:5
+liak telix:34
+liat telix:65
+liba telix:86
+lici telix:86
+lidi telix:86
+lids telix:75
+lidu telix:82
+lidz telix:36
+lieb telix:57
+liet telix:65
+lieu telix:11
+liev telix:51
+lifa telix:84
+lije telix:75
+liji telix:75
+lill telix:43
+lint telix:73
+lioe telix:12
+lipo telix:87
+lipp telix:27
+liti telix:89
+liva telix:84
+livi telix:84
+lizu telix:70
+lkka telix:3
+llbe telix:4
+lled telix:25
+llet telix:31
+llke telix:3
+llow telix:21
+llwe telix:4
+lndu telix:6
+lnky telix:1
+lobe telix:87
+loch telix:54
+loci telix:87
+lode telix:87
+lodz telix:36
+loeb telix:57
+loew telix:51
+loll telix:43
+lols telix:80
+loni telix:89
+lood telix:25
+loof telix:21
+loos telix:43
+lope telix:87
+loro telix:89
+lota telix:89
+lout telix:57
+lova telix:84
+lows telix:93 | Mức thấp (số nhiều)
+lrlo telix:10
+lrom telix:57
+lron telix:65
+lsat telix:66
+lsha telix:7
+lsnt telix:3
+ltto telix:5
+luau telix:10
+lube telix:82
+lubu telix:77
+ludd telix:21
+lude telix:82
+ludi telix:82
+luds telix:70
+lufa telix:79
+luft telix:54
+luge telix:82
+lugs telix:70
+lugu telix:77
+lulz telix:36
+lund telix:60
+lunn telix:34
+lunt telix:67
+luqu telix:62
+lusk telix:36
+luuk telix:14
+luva telix:79
+luve telix:79
+luxu telix:62
+lvad telix:40
+lvan telix:51
+lver telix:51
+lviv telix:34
+lvov telix:34
+lvpd telix:2
+lwas telix:62
+lwon telix:51
+lyeh telix:34
+lyin telix:51
+lyma telix:6
+lyme telix:6
+lynd telix:2
+lyne telix:7
+lysa telix:7
+lyta telix:7
+lyte telix:7
+lzah telix:23
+lzzy telix:0

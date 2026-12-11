@@ -1,238 +1,238 @@
 # 4-letter @muse.ai — S (236)
 
-saar
-sabe
-saby
-saci
-sadr
-sadu
-safa
-sags
-sahu
-sair
-sais
-sait
-salk
-salm
-sanh
-sanz
-sapi
-sare
-sark
-sarn
-sarp
-sash
-sasi
-sate
-saur
-saux
-sawn
-saws
-saxe
-saye
-sayi
-sbpd
-scab
-scag
-scat
-scav
-schl
-scid
-scif
-sciu
-scna
-scow
-scpd
-scud
-scum
-sead
-seam
-sear
-sebo
-seca
-seco
-secr
-secs
-seel
-seep
-sefu
-sehr
-sein
-seko
-semo
-seol
-seop
-sepp
-serb
-sern
-sert
-serv
-sesh
-sesi
-sete
-sets
-sett
-setu
-seve
-sewn
-sews
-seye
-seym
-sfpd
-sgae
-shal
-shap
-shat
-shau
-shch
-shee
-shes
-shew
-shht
-shil
-shod
-shok
-shul
-sibs
-sich
-sida
-siem
-sien
-siew
-sigi
-sigs
-sike
-sikh
-siku
-sile
-sili
-sill
-silt
-silu
-sint
-sipe
-sips
-sirk
-sits
-sitz
-siwy
-sixe
-sixu
-siyi
-sizi
-skag
-skal
-skee
-skel
-skew
-skis
-skur
-slab
-slag
-slap
-slav
-slaw
-sled
-slew
-slid
-slip
-slob
-slog
-slue
-slum
-slur
-slve
-smal
-smog
-smos
-smut
-snag
-snik
-snit
-snog
-snub
-sobs
-sods
-soin
-sois
-soll
-sons
-sont
-soof
-soot
-sopa
-sorr
-sors
-sory
-souk
-sown
-sows
-spab
-spag
-spas
-spay
-spca
-sped
-spew
-spit
-spiv
-spry
-srem
-sren
-sroi
-srry
-srta
-ssay
-ssen
-sshe
-sshi
-ssir
-sssh
-ssst
-stab
-stai
-stax
-stds
-steg
-stet
-stew
-sthe
-stil
-stim
-stor
-stow
-stoy
-stra
-stub
-stuf
-stum
-suat
-subq
-sudd
-suez
-suff
-sugu
-suha
-suho
-suin
-sulk
-sump
-sunt
-sups
-supt
-suqi
-surd
-surg
-suri
-suru
-suvi
-suvs
-suxi
-svea
-svet
-swig
-swot
-swum
-syme
-syne
-syra
+saar telix:31
+sabe telix:88
+saby telix:54
+saci telix:88
+sadr telix:68
+sadu telix:83
+safa telix:84
+sags telix:76
+sahu telix:79
+sair telix:66
+sais telix:73
+sait telix:66
+salk telix:46
+salm telix:68
+sanh telix:63
+sanz telix:46
+sapi telix:88
+sare telix:89
+sark telix:46
+sarn telix:73
+sarp telix:68
+sash telix:63
+sasi telix:89
+sate telix:89
+saur telix:58
+saux telix:27
+sawn telix:63
+saws telix:72
+saxe telix:76
+saye telix:84
+sayi telix:84
+sbpd telix:2
+scab telix:50
+scag telix:50
+scat telix:58
+scav telix:41
+schl telix:2
+scid telix:50
+scif telix:41
+sciu telix:13
+scna telix:8
+scow telix:41
+scpd telix:2
+scud telix:39
+scum telix:39
+sead telix:58
+seam telix:58
+sear telix:66
+sebo telix:88
+seca telix:88
+seco telix:88
+secr telix:68
+secs telix:76
+seel telix:31
+seep telix:25
+sefu telix:79
+sehr telix:63
+sein telix:66
+seko telix:76
+semo telix:88
+seol telix:66
+seop telix:58
+sepp telix:27
+serb telix:68
+sern telix:73
+sert telix:73
+serv telix:63
+sesh telix:63
+sesi telix:89
+sete telix:89
+sets telix:97 | Bộ, tập hợp; cài đặt
+sett telix:43
+setu telix:88
+seve telix:84
+sewn telix:63
+sews telix:72
+seye telix:84
+seym telix:54
+sfpd telix:2
+sgae telix:14
+shal telix:52
+shap telix:41
+shat telix:52
+shau telix:12
+shch telix:2
+shee telix:9
+shes telix:63
+shew telix:34
+shht telix:1
+shil telix:52
+shod telix:41
+shok telix:23
+shul telix:41
+sibs telix:76
+sich telix:54
+sida telix:88
+siem telix:58
+sien telix:66
+siew telix:52
+sigi telix:88
+sigs telix:76
+sike telix:76
+sikh telix:30
+siku telix:71
+sile telix:89
+sili telix:89
+sill telix:44
+silt telix:73
+silu telix:88
+sint telix:73
+sipe telix:88
+sips telix:76
+sirk telix:46
+sits telix:80
+sitz telix:46
+siwy telix:46
+sixe telix:76
+sixu telix:71
+siyi telix:84
+sizi telix:76
+skag telix:27
+skal telix:34
+skee telix:6
+skel telix:34
+skew telix:23
+skis telix:46
+skur telix:27
+slab telix:58
+slag telix:58
+slap telix:58
+slav telix:52
+slaw telix:52
+sled telix:59
+slew telix:52
+slid telix:59
+slip telix:95 | Trượt; phiếu, mảnh giấy
+slob telix:59
+slog telix:59
+slue telix:14
+slum telix:50
+slur telix:59
+slve telix:7
+smal telix:59
+smog telix:50
+smos telix:68
+smut telix:50
+snag telix:59
+snik telix:34
+snit telix:66
+snog telix:59
+snub telix:50
+sobs telix:76
+sods telix:76
+soin telix:66
+sois telix:73
+soll telix:44
+sons telix:96 | Con trai (số nhiều)
+sont telix:73
+soof telix:22
+soot telix:31
+sopa telix:88
+sorr telix:44
+sors telix:80
+sory telix:63
+souk telix:27
+sown telix:63
+sows telix:72
+spab telix:50
+spag telix:50
+spas telix:95 | Spa (số nhiều)
+spay telix:41
+spca telix:7
+sped telix:50
+spew telix:41
+spit telix:59
+spiv telix:41
+spry telix:2
+srem telix:59
+sren telix:66
+sroi telix:14
+srry telix:1
+srta telix:10
+ssay telix:22
+ssen telix:31
+sshe telix:4
+sshi telix:4
+ssir telix:31
+sssh telix:0
+ssst telix:0
+stab telix:59
+stai telix:14
+stax telix:34
+stds telix:3
+steg telix:59
+stet telix:66
+stew telix:52
+sthe telix:7
+stil telix:66
+stim telix:59
+stor telix:66
+stow telix:52
+stoy telix:52
+stra telix:10
+stub telix:50
+stuf telix:41
+stum telix:50
+suat telix:59
+subq telix:29
+sudd telix:22
+suez telix:27
+suff telix:17
+sugu telix:78
+suha telix:79
+suho telix:79
+suin telix:59
+sulk telix:37
+sump telix:52
+sunt telix:68
+sups telix:71
+supt telix:61
+suqi telix:71
+surd telix:61
+surg telix:61
+suri telix:88
+suru telix:83
+suvi telix:79
+suvs telix:65
+suxi telix:71
+svea telix:13
+svet telix:52
+swig telix:41
+swot telix:52
+swum telix:31
+syme telix:6
+syne telix:7
+syra telix:7

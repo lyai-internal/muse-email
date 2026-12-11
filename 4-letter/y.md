@@ -1,89 +1,89 @@
 # 4-letter @muse.ai — Y (87)
 
-yaah
-yaar
-yaay
-yack
-yafa
-yagu
-yahh
-yaks
-yala
-yalu
-yamu
-yapo
-yaps
-yard
-yare
-yarr
-yaru
-yate
-yaur
-yawl
-yeap
-yeas
-yeba
-yech
-yeda
-yedo
-yelu
-yema
-yemm
-yemu
-yens
-yeol
-yeom
-yeow
-yerh
-yero
-yesh
-yesl
-yetu
-yeuk
-yeun
-yeux
-yeya
-ygor
-yhay
-yhis
-yide
-yids
-yien
-yifa
-yigu
-yihu
-yiku
-yila
-yinu
-yipe
-yipo
-yips
-yisa
-yles
-yobi
-yobs
-yoku
-yool
-yoou
-yore
-yost
-yotz
-youa
-youd
-youe
-youl
-youn
-yout
-yove
-yoza
-yrus
-ytet
-yuci
-yuet
-yugi
-yurt
-yury
-yuur
-yvan
-ywca
-yyit
+yaah telix:16
+yaar telix:22
+yaay telix:16
+yack telix:24
+yafa telix:77
+yagu telix:74
+yahh telix:16
+yaks telix:42
+yala telix:85
+yalu telix:80
+yamu telix:74
+yapo telix:80
+yaps telix:65
+yard telix:95 | Sân; đơn vị yard
+yare telix:85
+yarr telix:29
+yaru telix:80
+yate telix:85
+yaur telix:42
+yawl telix:46
+yeap telix:42
+yeas telix:64
+yeba telix:80
+yech telix:37
+yeda telix:80
+yedo telix:80
+yelu telix:80
+yema telix:80
+yemm telix:19
+yemu telix:74
+yens telix:72
+yeol telix:53
+yeom telix:42
+yeow telix:35
+yerh telix:46
+yero telix:85
+yesh telix:46
+yesl telix:64
+yetu telix:80
+yeuk telix:19
+yeun telix:42
+yeux telix:19
+yeya telix:77
+ygor telix:42
+yhay telix:23
+yhis telix:47
+yide telix:80
+yids telix:65
+yien telix:53
+yifa telix:77
+yigu telix:74
+yihu telix:72
+yiku telix:56
+yila telix:85
+yinu telix:80
+yipe telix:80
+yipo telix:80
+yips telix:65
+yisa telix:85
+yles telix:64
+yobi telix:80
+yobs telix:65
+yoku telix:56
+yool telix:22
+yoou telix:5
+yore telix:85
+yost telix:64
+yotz telix:30
+youa telix:9
+youd telix:32
+youe telix:9
+youl telix:42
+youn telix:42
+yout telix:42
+yove telix:77
+yoza telix:65
+yrus telix:55
+ytet telix:53
+yuci telix:74
+yuet telix:42
+yugi telix:74
+yurt telix:55
+yury telix:37
+yuur telix:16
+yvan telix:35
+ywca telix:4
+yyit telix:16

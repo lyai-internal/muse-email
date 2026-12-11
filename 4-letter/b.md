@@ -1,226 +1,226 @@
 # 4-letter @muse.ai — B (224)
 
-baaa
-baah
-baal
-baas
-baci
-baco
-bade
-bads
-baeg
-baez
-bage
-bagh
-bagi
-bahe
-bahn
-baht
-bahu
-baia
-baio
-bajo
-bako
-bakr
-bald
-balk
-balo
-balt
-bamm
-banr
-bans
-banu
-bapu
-baqi
-bare
-barn
-barr
-bars
-bary
-basu
-bate
-baug
-baur
-bava
-bave
-bawd
-bawl
-baya
-baye
-bazi
-bbby
-bbut
-bday
-beal
-beav
-bedi
-beds
-beej
-beek
-befo
-begs
-behn
-beir
-beit
-bele
-belt
-belu
-bena
-beom
-beon
-berm
-besa
-besh
-beso
-bete
-beti
-betz
-bevv
-bevy
-bexy
-bffs
-bhan
-bias
-bibb
-bibs
-bick
-bidi
-bier
-biko
-bile
-bilk
-bilt
-bime
-bina
-bine
-bipo
-biru
-bisi
-bist
-biti
-biwu
-biya
-blab
-blag
-blas
-blat
-bleh
-blew
-blix
-bloc
-blok
-blom
-blop
-blow
-blox
-blub
-blud
-blvd
-blye
-bmws
-bnna
-boab
-boac
-boas
-boci
-bock
-bodo
-bods
-bodu
-boel
-boer
-boet
-boff
-bofu
-bogg
-bohm
-bois
-bola
-bole
-boll
-bomp
-bony
-bood
-boov
-booz
-bope
-bopu
-boqo
-boqu
-bore
-borz
-bosa
-bote
-both
-boum
-bout
-bova
-bove
-bovs
-bowe
-boyf
-boza
-boze
-bozz
-brae
-brak
-brar
-bras
-braz
-brck
-brea
-brer
-brge
-brig
-brik
-brim
-bris
-brno
-broc
-brod
-broz
-brrr
-bruc
-brun
-btoo
-buce
-buco
-budi
-budo
-budu
-buen
-bufa
-bufe
-bufo
-bufu
-buhl
-buki
-bume
-bumm
-bund
-bung
-buon
-buoy
-bupo
-burd
-bure
-burj
-burk
-burl
-burp
-burr
-buss
-bust
-bute
-butl
-butz
-buxi
-bwah
-bwoy
-byam
-byer
-byes
-byne
-byrd
-byuk
-byun
+baaa telix:1
+baah telix:18
+baal telix:24
+baas telix:32
+baci telix:81
+baco telix:81
+bade telix:81
+bads telix:68
+baeg telix:47
+baez telix:25
+bage telix:81
+bagh telix:42
+bagi telix:81
+bahe telix:78
+bahn telix:53
+baht telix:53
+bahu telix:72
+baia telix:11
+baio telix:11
+bajo telix:68
+bako telix:68
+bakr telix:35
+bald telix:92 | Hói
+balk telix:35
+balo telix:85
+balt telix:66
+bamm telix:21
+banr telix:66
+bans telix:74
+banu telix:81
+bapu telix:77
+baqi telix:68
+bare telix:96 | Trần, trơ trụi; tối thiểu
+barn telix:94 | Nhà kho, chuồng trại
+barr telix:32
+bars telix:97 | Quán bar; thanh, vạch
+bary telix:53
+basu telix:81
+bate telix:85
+baug telix:37
+baur telix:47
+bava telix:78
+bave telix:78
+bawd telix:42
+bawl telix:53
+baya telix:78
+baye telix:78
+bazi telix:69
+bbby telix:0
+bbut telix:17
+bday telix:30
+beal telix:56
+beav telix:39
+bedi telix:81
+beds telix:96 | Giường (số nhiều)
+beej telix:15
+beek telix:15
+befo telix:78
+begs telix:69
+behn telix:53
+beir telix:56
+beit telix:56
+bele telix:85
+belt telix:96 | Thắt lưng; vành đai
+belu telix:81
+bena telix:85
+beom telix:47
+beon telix:56
+berm telix:59
+besa telix:85
+besh telix:53
+beso telix:85
+bete telix:85
+beti telix:85
+betz telix:35
+bevv telix:17
+bevy telix:35
+bexy telix:24
+bffs telix:1
+bhan telix:39
+bias telix:96 | Thiên kiến, độ chệch
+bibb telix:21
+bibs telix:69
+bick telix:28
+bidi telix:81
+bier telix:56
+biko telix:69
+bile telix:85
+bilk telix:35
+bilt telix:66
+bime telix:81
+bina telix:85
+bine telix:85
+bipo telix:81
+biru telix:81
+bisi telix:85
+bist telix:66
+biti telix:85
+biwu telix:73
+biya telix:78
+blab telix:47
+blag telix:47
+blas telix:66
+blat telix:56
+bleh telix:39
+blew telix:39
+blix telix:25
+bloc telix:47
+blok telix:25
+blom telix:47
+blop telix:47
+blow telix:96 | Thổi; cú đánh
+blox telix:25
+blub telix:37
+blud telix:37
+blvd telix:13 | Đại lộ (boulevard, viết tắt)
+blye telix:5
+bmws telix:2
+bnna telix:4
+boab telix:47
+boac telix:47
+boas telix:66
+boci telix:81
+bock telix:28
+bodo telix:81
+bods telix:69
+bodu telix:77
+boel telix:56
+boer telix:56
+boet telix:56
+boff telix:17
+bofu telix:73
+bogg telix:21
+bohm telix:42
+bois telix:66
+bola telix:85
+bole telix:85
+boll telix:32
+bomp telix:50
+bony telix:53
+bood telix:20
+boov telix:18
+booz telix:15
+bope telix:81
+bopu telix:77
+boqo telix:69
+boqu telix:61
+bore telix:85
+borz telix:35
+bosa telix:85
+bote telix:85
+both telix:97 | Cả hai
+boum telix:37
+bout telix:47
+bova telix:78
+bove telix:78
+bovs telix:64
+bowe telix:78
+boyf telix:35
+boza telix:69
+boze telix:69
+bozz telix:14
+brae telix:13
+brak telix:25
+brar telix:56
+bras telix:91 | Áo ngực (số nhiều)
+braz telix:25
+brck telix:1
+brea telix:13
+brer telix:56
+brge telix:6
+brig telix:47
+brik telix:26
+brim telix:47
+bris telix:66
+brno telix:8
+broc telix:47
+brod telix:47
+broz telix:26
+brrr telix:0
+bruc telix:37
+brun telix:47
+btoo telix:10
+buce telix:77
+buco telix:77
+budi telix:77
+budo telix:77
+budu telix:72
+buen telix:47
+bufa telix:73
+bufe telix:73
+bufo telix:73
+bufu telix:66
+buhl telix:42
+buki telix:61
+bume telix:77
+bumm telix:18
+bund telix:50
+bung telix:50
+buon telix:47
+buoy telix:30
+bupo telix:77
+burd telix:50
+bure telix:81
+burj telix:28
+burk telix:28
+burl telix:59
+burp telix:50
+burr telix:26
+buss telix:35
+bust telix:59
+bute telix:81
+butl telix:60
+butz telix:28
+buxi telix:61
+bwah telix:26
+bwoy telix:26
+byam telix:31
+byer telix:39
+byes telix:53
+byne telix:5
+byrd telix:2
+byuk telix:16
+byun telix:31

@@ -1,112 +1,112 @@
 # 4-letter @muse.ai — J (110)
 
-jaap
-jabs
-jaeu
-jaha
-jahe
-jahn
-jaku
-jale
-jami
-jams
-jank
-jano
-jape
-japp
-jare
-jari
-jarl
-jaro
-jate
-jatt
-jaxi
-jayo
-jcdr
-jdog
-jeab
-jeer
-jees
-jega
-jela
-jeom
-jest
-jeux
-jews
-jewy
-jiah
-jiau
-jibe
-jibi
-jibu
-jice
-jicu
-jidi
-jieb
-jifa
-jifu
-jiha
-jiho
-jiku
-jilt
-jima
-jipe
-jipu
-jiqu
-jisi
-jist
-jite
-jizi
-jizu
-joad
-joax
-jobe
-jodl
-joep
-joff
-jogi
-jogo
-jogs
-johs
-joja
-jola
-jool
-joom
-joop
-jora
-jorg
-josi
-jost
-joue
-jour
-jova
-jowl
-joza
-jroc
-jsoc
-jtro
-juat
-jube
-juca
-judt
-judu
-jued
-juge
-jugs
-juha
-juhi
-juhu
-juit
-juke
-jumo
-junk
-jupa
-jupp
-jure
-juro
-jusy
-jute
-juts
-juvy
-juzo
-juzu
+jaap telix:15
+jabs telix:48
+jaeu telix:6
+jaha telix:64
+jahe telix:64
+jahn telix:30
+jaku telix:38
+jale telix:74
+jami telix:70
+jams telix:48
+jank telix:20
+jano telix:74
+jape telix:70
+japp telix:15
+jare telix:74
+jari telix:74
+jarl telix:45
+jaro telix:74
+jate telix:74
+jatt telix:20
+jaxi telix:48
+jayo telix:64
+jcdr telix:1
+jdog telix:21
+jeab telix:26
+jeer telix:16
+jees telix:20
+jega telix:70
+jela telix:74
+jeom telix:26
+jest telix:45
+jeux telix:15
+jews telix:90 | Người Do Thái (số nhiều)
+jewy telix:20
+jiah telix:23
+jiau telix:6
+jibe telix:70
+jibi telix:70
+jibu telix:62
+jice telix:70
+jicu telix:62
+jidi telix:70
+jieb telix:26
+jifa telix:64
+jifu telix:55
+jiha telix:64
+jiho telix:64
+jiku telix:38
+jilt telix:45
+jima telix:70
+jipe telix:70
+jipu telix:62
+jiqu telix:38
+jisi telix:74
+jist telix:45
+jite telix:74
+jizi telix:48
+jizu telix:38
+joad telix:26
+joax telix:17
+jobe telix:70
+jodl telix:36
+joep telix:26
+joff telix:14
+jogi telix:70
+jogo telix:70
+jogs telix:48
+johs telix:40
+joja telix:49
+jola telix:74
+jool telix:16
+joom telix:15
+joop telix:15
+jora telix:74
+jorg telix:36
+josi telix:74
+jost telix:45
+joue telix:6
+jour telix:26
+jova telix:64
+jowl telix:30
+joza telix:49
+jroc telix:26
+jsoc telix:26
+jtro telix:5
+juat telix:26
+jube telix:62
+juca telix:62
+judt telix:29
+judu telix:54
+jued telix:21
+juge telix:62
+jugs telix:38
+juha telix:55
+juhi telix:56
+juhu telix:45
+juit telix:27
+juke telix:38
+jumo telix:62
+junk telix:90 | Đồ bỏ đi, rác; thư rác
+jupa telix:62
+jupp telix:15
+jure telix:70
+juro telix:70
+jusy telix:24
+jute telix:70
+juts telix:49
+juvy telix:17
+juzo telix:38
+juzu telix:30

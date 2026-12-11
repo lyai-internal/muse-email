@@ -1,193 +1,193 @@
 # 4-letter @muse.ai — G (191)
 
-gaad
-gaah
-gaal
-gacy
-gadd
-gagh
-gair
-gait
-gaja
-gaju
-gald
-gall
-galu
-gamp
-gams
-gamy
-gand
-gane
-gank
-gans
-gaol
-gape
-gaps
-gard
-gari
-garr
-gasa
-gash
-gasp
-gass
-gast
-gath
-gats
-gatz
-gaul
-gave
-gawd
-gawk
-gawp
-gaye
-gcms
-gcpd
-gcse
-gean
-geer
-gehe
-geht
-gein
-geir
-geje
-geki
-gela
-geld
-gelf
-gels
-gelt
-gelu
-gema
-geol
-geon
-gepo
-gery
-gesa
-gesu
-gete
-geti
-gets
-getz
-geun
-gewu
-geza
-gget
-ggfm
-gggo
-ggot
-ghat
-ghee
-ghez
-ghul
-giap
-gibb
-gica
-gide
-gies
-gifs
-gijs
-gild
-gili
-ging
-gins
-gisa
-gish
-gisu
-gits
-gitu
-gizi
-glib
-glob
-glom
-gloy
-glub
-glug
-glum
-glut
-glve
-gmen
-gmer
-gmos
-gnat
-gnaw
-goad
-goan
-gobs
-goca
-godl
-goer
-goes
-goff
-gogu
-goir
-gois
-gola
-goli
-goni
-gonk
-gora
-gorg
-gorm
-gorn
-gory
-goti
-gots
-gotu
-gout
-gove
-goys
-gral
-grap
-grat
-grau
-grav
-grea
-gret
-grga
-grig
-grog
-groo
-grop
-gros
-grrr
-grun
-gsdf
-gsws
-gual
-guar
-guck
-guei
-guen
-guez
-guff
-gufu
-gums
-guna
-gung
-gunk
-gupi
-guqi
-gurn
-gusi
-gute
-guth
-guti
-guto
-gutu
-guwu
-guxu
-guys
-guzo
-gwak
-gwon
-gwyn
-gyal
-gyda
-gyms
-gyno
-gyoi
-gyoo
-gypo
-gyul
-gyum
-gyun
+gaad telix:20
+gaah telix:18
+gaal telix:25
+gacy telix:43
+gadd telix:21
+gagh telix:43
+gair telix:57
+gait telix:57
+gaja telix:69
+gaju telix:61
+gald telix:60
+gall telix:33
+galu telix:82
+gamp telix:51
+gams telix:69
+gamy telix:43
+gand telix:60
+gane telix:86
+gank telix:36
+gans telix:74
+gaol telix:57
+gape telix:82
+gaps telix:94 | Khoảng trống, kẽ hở
+gard telix:60
+gari telix:86
+garr telix:33
+gasa telix:86
+gash telix:53
+gasp telix:60
+gass telix:44
+gast telix:67
+gath telix:53
+gats telix:74
+gatz telix:36
+gaul telix:48
+gave telix:96 | Đã cho
+gawd telix:43
+gawk telix:24
+gawp telix:43
+gaye telix:78
+gcms telix:3
+gcpd telix:2
+gcse telix:6
+gean telix:57
+geer telix:25
+gehe telix:78
+geht telix:53
+gein telix:57
+geir telix:57
+geje telix:70
+geki telix:70
+gela telix:86
+geld telix:60
+gelf telix:53
+gels telix:74
+gelt telix:67
+gelu telix:82
+gema telix:82
+geol telix:57
+geon telix:57
+gepo telix:82
+gery telix:53
+gesa telix:86
+gesu telix:82
+gete telix:86
+geti telix:86
+gets telix:97 | Nhận được, lấy được
+getz telix:36
+geun telix:48
+gewu telix:73
+geza telix:70
+gget telix:20
+ggfm telix:1
+gggo telix:1
+ggot telix:20
+ghat telix:40
+ghee telix:7
+ghez telix:18
+ghul telix:31
+giap telix:48
+gibb telix:21
+gica telix:82
+gide telix:82
+gies telix:67
+gifs telix:64
+gijs telix:48
+gild telix:60
+gili telix:86
+ging telix:60
+gins telix:74
+gisa telix:86
+gish telix:54
+gisu telix:82
+gits telix:74
+gitu telix:82
+gizi telix:70
+glib telix:48
+glob telix:48
+glom telix:48
+gloy telix:40
+glub telix:38
+glug telix:38
+glum telix:38
+glut telix:48
+glve telix:6
+gmen telix:48
+gmer telix:48
+gmos telix:60
+gnat telix:57
+gnaw telix:40
+goad telix:48
+goan telix:57
+gobs telix:70
+goca telix:82
+godl telix:60
+goer telix:57
+goes telix:96 | Đi
+goff telix:17
+gogu telix:77
+goir telix:57
+gois telix:67
+gola telix:86
+goli telix:86
+goni telix:86
+gonk telix:36
+gora telix:86
+gorg telix:60
+gorm telix:60
+gorn telix:67
+gory telix:54
+goti telix:86
+gots telix:74
+gotu telix:82
+gout telix:48
+gove telix:78
+goys telix:64
+gral telix:57
+grap telix:48
+grat telix:57
+grau telix:12
+grav telix:40
+grea telix:13
+gret telix:57
+grga telix:6
+grig telix:48
+grog telix:48
+groo telix:10
+grop telix:48
+gros telix:67
+grrr telix:0
+grun telix:48
+gsdf telix:2
+gsws telix:3
+gual telix:48
+guar telix:48
+guck telix:23
+guei telix:10
+guen telix:48
+guez telix:21
+guff telix:15
+gufu telix:67
+gums telix:61
+guna telix:82
+gung telix:51
+gunk telix:29
+gupi telix:77
+guqi telix:61
+gurn telix:60
+gusi telix:82
+gute telix:82
+guth telix:43
+guti telix:82
+guto telix:82
+gutu telix:77
+guwu telix:67
+guxu telix:54
+guys telix:96 | Các bạn / mọi người (thân mật)
+guzo telix:62
+gwak telix:18
+gwon telix:40
+gwyn telix:2
+gyal telix:40
+gyda telix:5
+gyms telix:2
+gyno telix:6
+gyoi telix:12
+gyoo telix:7
+gypo telix:5
+gyul telix:31
+gyum telix:25
+gyun telix:31

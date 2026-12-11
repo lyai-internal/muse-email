@@ -1,214 +1,214 @@
 # 4-letter @muse.ai — T (212)
 
-tacs
-tacy
-tadd
-tade
-tadu
-taek
-tael
-tafe
-taff
-tafu
-tagi
-tahu
-taia
-tain
-tair
-tait
-taja
-talc
-taml
-tamm
-tamp
-tand
-tant
-targ
-tarp
-tase
-tatp
-taub
-taut
-tave
-taye
-taza
-tbag
-tbat
-tcha
-tcog
-tday
-tdog
-tdon
-teat
-teca
-teci
-teco
-teed
-teee
-teel
-teem
-tees
-teii
-teis
-teji
-teke
-tela
-telt
-teme
-tend
-tepe
-tepp
-tequ
-term
-tero
-tery
-tese
-tesi
-teun
-tewu
-texu
-tezo
-tget
-tgif
-thal
-tham
-thar
-thas
-thaw
-thay
-thee
-thei
-thel
-thep
-ther
-thet
-thez
-thid
-thii
-thik
-thir
-thit
-thls
-thos
-thre
-thro
-thrt
-thru
-thse
-thun
-thus
-tiba
-tice
-tich
-tics
-tidu
-tieh
-tier
-ties
-tieu
-tifu
-tige
-tigh
-tihu
-tila
-tind
-tins
-tint
-tipu
-tiqu
-tire
-tisi
-tiss
-tive
-tixi
-tiye
-tjme
-tlak
-tlat
-tlhe
-tlne
-tmat
-tode
-toed
-toei
-toes
-toey
-toft
-togs
-toil
-toit
-tojo
-toke
-tola
-told
-tomb
-tonk
-tons
-tope
-topi
-tord
-tore
-torg
-torn
-torp
-tort
-tose
-toti
-tout
-tows
-toxo
-toye
-trac
-trag
-trak
-tres
-trib
-tric
-troc
-trog
-trom
-trop
-trot
-trou
-trow
-trud
-truk
-trun
-tsks
-tthe
-ttle
-tuam
-tubu
-tuco
-tude
-tudi
-tuen
-tufo
-tuft
-tugs
-tulu
-tunc
-tuns
-tunt
-tupa
-tuqi
-tura
-turi
-tuts
-tutt
-tuum
-tuur
-tuya
-twas
-twee
-twwo
-tybo
-tyce
-tyke
-tyko
-tylo
-tyne
-tyno
-tyou
-tyro
-tzar
+tacs telix:76
+tacy telix:55
+tadd telix:28
+tade telix:88
+tadu telix:83
+taek telix:34
+tael telix:66
+tafe telix:84
+taff telix:20
+tafu telix:79
+tagi telix:88
+tahu telix:79
+taia telix:12
+tain telix:66
+tair telix:66
+tait telix:66
+taja telix:76
+talc telix:68
+taml telix:68
+tamm telix:28
+tamp telix:61
+tand telix:68
+tant telix:73
+targ telix:68
+tarp telix:68
+tase telix:89
+tatp telix:68
+taub telix:50
+taut telix:59
+tave telix:84
+taye telix:84
+taza telix:76
+tbag telix:50
+tbat telix:59
+tcha telix:6
+tcog telix:50
+tday telix:41
+tdog telix:50
+tdon telix:59
+teat telix:66
+teca telix:88
+teci telix:88
+teco telix:88
+teed telix:25
+teee telix:2
+teel telix:31
+teem telix:25
+tees telix:44
+teii telix:7
+teis telix:73
+teji telix:76
+teke telix:76
+tela telix:89
+telt telix:74
+teme telix:88
+tend telix:95 | Có xu hướng; chăm sóc
+tepe telix:88
+tepp telix:28
+tequ telix:71
+term telix:97 | Thuật ngữ; kỳ hạn; điều khoản
+tero telix:89
+tery telix:63
+tese telix:89
+tesi telix:89
+teun telix:59
+tewu telix:79
+texu telix:71
+tezo telix:76
+tget telix:59
+tgif telix:41
+thal telix:52
+tham telix:41
+thar telix:52
+thas telix:63
+thaw telix:34
+thay telix:34
+thee telix:35 | Ngươi/bạn (cổ ngữ)
+thei telix:13
+thel telix:52
+thep telix:41
+ther telix:52
+thet telix:52
+thez telix:23
+thid telix:41
+thii telix:9
+thik telix:23
+thir telix:52
+thit telix:52
+thls telix:3
+thos telix:63
+thre telix:7
+thro telix:7
+thrt telix:3
+thru telix:30 | Qua, xuyên qua (through, viết tắt)
+thse telix:7
+thun telix:41
+thus telix:96 | Do đó, vì vậy
+tiba telix:88
+tice telix:88
+tich telix:55
+tics telix:76
+tidu telix:83
+tieh telix:52
+tier telix:95 | Tầng, hạng, cấp bậc
+ties telix:96 | Cà vạt; mối quan hệ; hoà
+tieu telix:11
+tifu telix:79
+tige telix:88
+tigh telix:55
+tihu telix:79
+tila telix:89
+tind telix:68
+tins telix:80
+tint telix:74
+tipu telix:83
+tiqu telix:71
+tire telix:96 | Lốp xe; mệt
+tisi telix:89
+tiss telix:56
+tive telix:84
+tixi telix:76
+tiye telix:84
+tjme telix:4
+tlak telix:35
+tlat telix:66
+tlhe telix:7
+tlne telix:10
+tmat telix:59
+tode telix:88
+toed telix:59
+toei telix:12
+toes telix:74
+toey telix:52
+toft telix:63
+togs telix:76
+toil telix:66
+toit telix:66
+tojo telix:76
+toke telix:76
+tola telix:90
+told telix:97 | Đã nói/kể
+tomb telix:61
+tonk telix:46
+tons telix:96 | Tấn; rất nhiều
+tope telix:89
+topi telix:89
+tord telix:68
+tore telix:90
+torg telix:68
+torn telix:74
+torp telix:68
+tort telix:74
+tose telix:90
+toti telix:90
+tout telix:59
+tows telix:72
+toxo telix:76
+toye telix:84
+trac telix:59
+trag telix:59
+trak telix:35
+tres telix:74
+trib telix:59
+tric telix:59
+troc telix:59
+trog telix:59
+trom telix:59
+trop telix:59
+trot telix:66
+trou telix:14
+trow telix:52
+trud telix:50
+truk telix:28
+trun telix:59
+tsks telix:3
+tthe telix:4
+ttle telix:5
+tuam telix:50
+tubu telix:78
+tuco telix:83
+tude telix:83
+tudi telix:83
+tuen telix:59
+tufo telix:79
+tuft telix:55
+tugs telix:71
+tulu telix:83
+tunc telix:61
+tuns telix:76
+tunt telix:68
+tupa telix:83
+tuqi telix:72
+tura telix:89
+turi telix:89
+tuts telix:76
+tutt telix:35
+tuum telix:17
+tuur telix:21
+tuya telix:79
+twas telix:63
+twee telix:9
+twwo telix:3
+tybo telix:6
+tyce telix:6
+tyke telix:4
+tyko telix:4
+tylo telix:7
+tyne telix:7
+tyno telix:7
+tyou telix:12
+tyro telix:7
+tzar telix:35

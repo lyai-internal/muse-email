@@ -1,162 +1,162 @@
 # 4-letter @muse.ai — H (160)
 
-haaa
-haag
-haah
-haan
-haas
-hace
-haci
-hada
-hade
-hadj
-haff
-hags
-hahn
-haie
-haig
-hajj
-haka
-hake
-hala
-halt
-hame
-hamo
-hanm
-happ
-haps
-haqi
-harl
-hasa
-hasn
-haso
-hasp
-haud
-hauk
-haut
-hawa
-hawn
-hazu
-hdtv
-heai
-heav
-hede
-hedu
-heen
-heep
-heey
-heft
-hege
-hegu
-hehu
-heid
-heim
-heip
-heir
-heka
-hemp
-hems
-hene
-henk
-heon
-hepc
-herd
-herk
-hern
-hese
-hesh
-hesi
-heth
-heti
-heve
-hewn
-hewu
-heyl
-heyo
-hezi
-hhey
-hhhe
-hhow
-hhuh
-hick
-hier
-hiho
-hiim
-hija
-hils
-hilt
-himl
-hirl
-hiss
-hist
-hits
-hizb
-hmas
-hmos
-hmpf
-hoag
-hobb
-hoca
-hoch
-hock
-hoda
-hoff
-hogg
-hogs
-hojo
-holm
-hols
-hood
-hoog
-hops
-hore
-hors
-hoth
-hots
-hott
-hotu
-hotz
-houk
-houn
-hous
-hove
-hovv
-hows
-hrer
-hria
-hrve
-huah
-huar
-huat
-huay
-hubs
-huer
-huff
-hufu
-huhh
-huit
-hult
-humm
-hund
-hunh
-hunm
-huns
-huqi
-hurd
-hurl
-hurr
-hury
-huta
-huts
-hutt
-hutu
-huub
-hvad
-hvam
-hvar
-hwah
-hwan
-hyou
-hyuh
-hyuk
-hyup
+haaa telix:1
+haag telix:18
+haah telix:16
+haan telix:21
+haas telix:29
+hace telix:78
+haci telix:78
+hada telix:78
+hade telix:78
+hadj telix:24
+haff telix:16
+hags telix:64
+hahn telix:45
+haie telix:10
+haig telix:40
+hajj telix:14
+haka telix:64
+hake telix:64
+hala telix:83
+halt telix:62
+hame telix:78
+hamo telix:79
+hanm telix:54
+happ telix:18
+haps telix:64
+haqi telix:64
+harl telix:62
+hasa telix:84
+hasn telix:62
+haso telix:84
+hasp telix:54
+haud telix:31
+hauk telix:18
+haut telix:40
+hawa telix:74
+hawn telix:45
+hazu telix:55
+hdtv telix:13 | Truyền hình độ nét cao (HDTV)
+heai telix:10
+heav telix:33
+hede telix:79
+hedu telix:73
+heen telix:21
+heep telix:18
+heey telix:16
+heft telix:45
+hege telix:79
+hegu telix:73
+hehu telix:70
+heid telix:40
+heim telix:40
+heip telix:40
+heir telix:51
+heka telix:64
+hemp telix:43
+hems telix:64
+hene telix:84
+henk telix:30
+heon telix:51
+hepc telix:43
+herd telix:54
+herk telix:30
+hern telix:62
+hese telix:84
+hesh telix:45
+hesi telix:84
+heth telix:45
+heti telix:84
+heve telix:74
+hewn telix:45
+hewu telix:70
+heyl telix:45
+heyo telix:74
+hezi telix:64
+hhey telix:15
+hhhe telix:0
+hhow telix:15
+hhuh telix:14
+hick telix:24
+hier telix:51
+hiho telix:74
+hiim telix:18
+hija telix:64
+hils telix:72
+hilt telix:62
+himl telix:54
+hirl telix:62
+hiss telix:38
+hist telix:96 | Lịch sử (history, viết tắt)
+hits telix:97 | Lượt truy cập; bản hit
+hizb telix:24
+hmas telix:54
+hmos telix:54
+hmpf telix:1
+hoag telix:40
+hobb telix:18
+hoca telix:79
+hoch telix:36
+hock telix:24
+hoda telix:79
+hoff telix:16
+hogg telix:18
+hogs telix:64
+hojo telix:64
+holm telix:54
+hols telix:72
+hood telix:90 | Mũ trùm; khu phố (slang)
+hoog telix:18
+hops telix:64
+hore telix:84
+hors telix:72
+hoth telix:45
+hots telix:72
+hott telix:29
+hotu telix:79
+hotz telix:30
+houk telix:18
+houn telix:40
+hous telix:54
+hove telix:74
+hovv telix:16
+hows telix:57
+hrer telix:51
+hria telix:13
+hrve telix:5
+huah telix:26
+huar telix:40
+huat telix:40
+huay telix:26
+hubs telix:55
+huer telix:40
+huff telix:15
+hufu telix:62
+huhh telix:15
+huit telix:40
+hult telix:54
+humm telix:16
+hund telix:43
+hunh telix:36
+hunm telix:43
+huns telix:64
+huqi telix:55
+hurd telix:43
+hurl telix:54
+hurr telix:23
+hury telix:36
+huta telix:79
+huts telix:64
+hutt telix:23
+hutu telix:73
+huub telix:15
+hvad telix:26
+hvam telix:26
+hvar telix:33
+hwah telix:23
+hwan telix:33
+hyou telix:10
+hyuh telix:18
+hyuk telix:15
+hyup telix:21

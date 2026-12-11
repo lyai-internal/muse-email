@@ -1,61 +1,61 @@
 # 4-letter @muse.ai — Z (59)
 
-zaer
-zahl
-zahn
-zant
-zapa
-zaps
-zarb
-zasi
-zawu
-zaya
-zazz
-zemo
-zeos
-zepp
-zexu
-zhir
-zhur
-zhus
-zici
-zidi
-zifa
-ziff
-zifu
-zigi
-zijn
-zika
-zinn
-zips
-ziti
-zito
-zits
-ziza
-zize
-znap
-zogo
-zoki
-zoll
-zolo
-zonk
-zook
-zoon
-zoos
-zoot
-zord
-zori
-zort
-zosi
-zotz
-zouk
-zour
-zpms
-zuba
-zuji
-zuke
-zuna
-zuni
-zuoe
-zyga
-zzzt
+zaer telix:35
+zahl telix:30
+zahn telix:30
+zant telix:47
+zapa telix:72
+zaps telix:50
+zarb telix:37
+zasi telix:77
+zawu telix:56
+zaya telix:65
+zazz telix:14
+zemo telix:72
+zeos telix:47
+zepp telix:16
+zexu telix:39
+zhir telix:24
+zhur telix:19
+zhus telix:24
+zici telix:72
+zidi telix:72
+zifa telix:65
+ziff telix:14
+zifu telix:56
+zigi telix:72
+zijn telix:21
+zika telix:50
+zinn telix:20
+zips telix:50
+ziti telix:77
+zito telix:77
+zits telix:59
+ziza telix:50
+zize telix:50
+znap telix:28
+zogo telix:72
+zoki telix:50
+zoll telix:20
+zolo telix:77
+zonk telix:21
+zook telix:14
+zoon telix:16
+zoos telix:20
+zoot telix:16
+zord telix:37
+zori telix:77
+zort telix:47
+zosi telix:77
+zotz telix:21
+zouk telix:16
+zour telix:28
+zpms telix:2
+zuba telix:64
+zuji telix:39
+zuke telix:39
+zuna telix:72
+zuni telix:72
+zuoe telix:7
+zyga telix:4
+zzzt telix:0

@@ -1,162 +1,162 @@
 # 4-letter @muse.ai — C (160)
 
-caan
-cabe
-cabs
-cace
-cack
-cada
-cads
-cady
-caen
-caid
-cair
-caja
-caje
-caki
-cama
-camo
-cana
-cang
-cann
-capa
-capp
-carb
-carn
-carv
-caso
-caul
-caus
-caws
-caxi
-cayo
-caza
-cbgb
-ccan
-ccpd
-cdos
-cebu
-cede
-cege
-ceil
-ceja
-ceku
-celt
-cena
-cenk
-cent
-ceos
-cept
-ceri
-cess
-ceti
-ceto
-ceyi
-chav
-chaw
-chbb
-chce
-chdf
-ched
-chek
-chep
-chew
-chig
-chis
-choe
-chor
-chos
-chul
-chuo
-chut
-ciai
-cida
-cier
-cifu
-cigs
-cigu
-ciju
-cili
-cill
-cima
-ciqi
-ciqu
-ciru
-cite
-cixu
-cker
-clad
-clag
-clew
-clog
-clop
-clos
-clow
-cluj
-clum
-cmct
-cmdr
-cmon
-cnow
-cnst
-coax
-cobe
-cobs
-cocq
-codo
-coed
-coff
-cogs
-cohn
-coho
-coif
-coil
-colm
-comf
-cond
-conk
-coos
-coot
-copi
-cord
-corr
-cosl
-cote
-cots
-coud
-coug
-coul
-coun
-cour
-cous
-cowl
-cpic
-cpsu
-craw
-cric
-crip
-crit
-crni
-cros
-crue
-crys
-csru
-ctoc
-ctor
-cuan
-cued
-cues
-cuke
-culd
-cull
-cuma
-cume
-curd
-curs
-cush
-cusp
-cuss
-cusu
-cuts
-cuye
-cyst
+caan telix:24
+cabe telix:81
+cabs telix:69
+cace telix:81
+cack telix:28
+cada telix:81
+cads telix:69
+cady telix:42
+caen telix:56
+caid telix:47
+cair telix:56
+caja telix:69
+caje telix:69
+caki telix:69
+cama telix:81
+camo telix:81
+cana telix:85
+cang telix:60
+cann telix:32
+capa telix:81
+capp telix:21
+carb telix:94 | Tinh bột (carb); bộ chế hoà khí
+carn telix:66
+carv telix:53
+caso telix:85
+caul telix:47
+caus telix:60
+caws telix:64
+caxi telix:69
+cayo telix:78
+caza telix:69
+cbgb telix:2
+ccan telix:20
+ccpd telix:1
+cdos telix:60
+cebu telix:77
+cede telix:81
+cege telix:81
+ceil telix:56
+ceja telix:69
+ceku telix:61
+celt telix:66
+cena telix:85
+cenk telix:35
+cent telix:97 | Xu (cent); phần trăm (percent)
+ceos telix:66
+cept telix:60
+ceri telix:85
+cess telix:44
+ceti telix:86
+ceto telix:86
+ceyi telix:78
+chav telix:26
+chaw telix:26
+chbb telix:1
+chce telix:5
+chdf telix:1
+ched telix:31
+chek telix:18
+chep telix:31
+chew telix:26
+chig telix:31
+chis telix:53
+choe telix:12
+chor telix:39
+chos telix:53
+chul telix:31
+chuo telix:11
+chut telix:31
+ciai telix:11
+cida telix:81
+cier telix:56
+cifu telix:73
+cigs telix:69
+cigu telix:77
+ciju telix:61
+cili telix:86
+cill telix:32
+cima telix:81
+ciqi telix:69
+ciqu telix:61
+ciru telix:81
+cite telix:96 | Trích dẫn
+cixu telix:61
+cker telix:26
+clad telix:47
+clag telix:47
+clew telix:39
+clog telix:47
+clop telix:47
+clos telix:67
+clow telix:39
+cluj telix:21
+clum telix:37
+cmct telix:2
+cmdr telix:2
+cmon telix:47
+cnow telix:39
+cnst telix:3
+coax telix:26
+cobe telix:81
+cobs telix:69
+cocq telix:28
+codo telix:81
+coed telix:47
+coff telix:17
+cogs telix:69
+cohn telix:53
+coho telix:78
+coif telix:39
+coil telix:56
+colm telix:60
+comf telix:42
+cond telix:60
+conk telix:35
+coos telix:32
+coot telix:24
+copi telix:81
+cord telix:95 | Dây, cáp
+corr telix:32
+cosl telix:67
+cote telix:86
+cots telix:74
+coud telix:37
+coug telix:37
+coul telix:47
+coun telix:47
+cour telix:47
+cous telix:60
+cowl telix:53
+cpic telix:37
+cpsu telix:5
+craw telix:39
+cric telix:47
+crip telix:47
+crit telix:56
+crni telix:8
+cros telix:67
+crue telix:12
+crys telix:3
+csru telix:6
+ctoc telix:47
+ctor telix:56
+cuan telix:47
+cued telix:37
+cues telix:60
+cuke telix:61
+culd telix:50
+cull telix:26
+cuma telix:77
+cume telix:77
+curd telix:51
+curs telix:69
+cush telix:42
+cusp telix:51
+cuss telix:35
+cusu telix:77
+cuts telix:96 | Cắt; vết cắt; cắt giảm
+cuye telix:73
+cyst telix:2

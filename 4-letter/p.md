@@ -1,188 +1,188 @@
 # 4-letter @muse.ai — P (186)
 
-paar
-pabu
-pacs
-padd
-pagh
-pago
-pail
-paja
-pake
-pali
-palp
-pane
-pant
-panu
-paon
-paps
-paqi
-parc
-pard
-pare
-parn
-parp
-parr
-pars
-pasc
-paso
-pate
-pati
-pave
-pavi
-paye
-payn
-pays
-pbbt
-pbht
-pcbs
-pdas
-pead
-peal
-pean
-peat
-peca
-pecs
-pedi
-peds
-peen
-pees
-pegg
-pegs
-pelo
-pelt
-pena
-penh
-pent
-peop
-perc
-perd
-pere
-perf
-pert
-perv
-pesi
-peus
-peut
-peux
-pews
-pfff
-pflp
-phds
-phet
-phon
-phyl
-phys
-piaf
-piak
-pibe
-pice
-pics
-pied
-piel
-piet
-piff
-pihl
-pila
-pile
-pilo
-pilu
-pimm
-pims
-piri
-pirx
-pish
-piso
-piti
-pius
-plas
-plat
-pleb
-pled
-plie
-plod
-plow
-ploy
-plse
-pobu
-pode
-poer
-pogs
-pohl
-pois
-poit
-pole
-polk
-poms
-poos
-pore
-porp
-pott
-pouf
-poul
-poum
-pout
-powe
-pows
-poxi
-poxy
-pozo
-pput
-prae
-pram
-prat
-prea
-pree
-prek
-prep
-pres
-pret
-prey
-pria
-prie
-prig
-prix
-prob
-prok
-prom
-prov
-prow
-psat
-psdh
-pshh
-psit
-pssh
-psss
-ptoo
-puak
-puan
-pube
-pubs
-puce
-pudd
-puen
-puer
-pues
-puft
-pugh
-puhe
-puhi
-puiu
-puja
-pums
-puna
-puns
-punt
-puny
-pupa
-pura
-purl
-puro
-pusi
-puts
-putt
-putz
-puxi
-pvcs
-pyar
-pyle
+paar telix:25
+pabu telix:78
+pacs telix:71
+padd telix:22
+pagh telix:43
+pago telix:83
+pail telix:58
+paja telix:71
+pake telix:71
+pali telix:87
+palp telix:60
+pane telix:87
+pant telix:68
+panu telix:83
+paon telix:58
+paps telix:71
+paqi telix:71
+parc telix:60
+pard telix:60
+pare telix:87
+parn telix:68
+parp telix:60
+parr telix:34
+pars telix:75
+pasc telix:61
+paso telix:96 | Bước (tiếng Tây Ban Nha); điệu Paso Doble
+pate telix:87
+pati telix:87
+pave telix:79
+pavi telix:79
+paye telix:79
+payn telix:54
+pays telix:95 | Trả tiền; lương
+pbbt telix:1
+pbht telix:2
+pcbs telix:3
+pdas telix:95 | Thiết bị PDA (số nhiều)
+pead telix:49
+peal telix:58
+pean telix:58
+peat telix:58
+peca telix:83
+pecs telix:71
+pedi telix:83
+peds telix:71
+peen telix:25
+pees telix:34
+pegg telix:22
+pegs telix:71
+pelo telix:87
+pelt telix:68
+pena telix:87
+penh telix:54
+pent telix:68
+peop telix:49
+perc telix:61
+perd telix:61
+pere telix:87
+perf telix:54
+pert telix:68
+perv telix:54
+pesi telix:87
+peus telix:61
+peut telix:49
+peux telix:22
+pews telix:65
+pfff telix:0
+pflp telix:2
+phds telix:2
+phet telix:40
+phon telix:40
+phyl telix:2
+phys telix:12 | Vật lý (physics, viết tắt)
+piaf telix:40
+piak telix:27
+pibe telix:83
+pice telix:83
+pics telix:97 | Ảnh (pictures, viết tắt)
+pied telix:49
+piel telix:58
+piet telix:58
+piff telix:17
+pihl telix:54
+pila telix:87
+pile telix:87
+pilo telix:87
+pilu telix:83
+pimm telix:22
+pims telix:71
+piri telix:87
+pirx telix:36
+pish telix:54
+piso telix:87
+piti telix:87
+pius telix:61
+plas telix:68
+plat telix:58
+pleb telix:49
+pled telix:49
+plie telix:13
+plod telix:49
+plow telix:40
+ploy telix:41
+plse telix:8
+pobu telix:78
+pode telix:83
+poer telix:58
+pogs telix:71
+pohl telix:54
+pois telix:68
+poit telix:58
+pole telix:96 | Cột, cực
+polk telix:37
+poms telix:71
+poos telix:34
+pore telix:87
+porp telix:61
+pott telix:34
+pouf telix:31
+poul telix:49
+poum telix:38
+pout telix:49
+powe telix:79
+pows telix:65
+poxi telix:71
+poxy telix:24
+pozo telix:71
+pput telix:17
+prae telix:13
+pram telix:49
+prat telix:58
+prea telix:13
+pree telix:10
+prek telix:27
+prep telix:94 | Chuẩn bị (preparation, viết tắt)
+pres telix:68
+pret telix:58
+prey telix:41
+pria telix:13
+prie telix:13
+prig telix:49
+prix telix:91 | Giải thưởng (tiếng Pháp, Grand Prix)
+prob telix:49
+prok telix:27
+prom telix:49
+prov telix:41
+prow telix:41
+psat telix:58
+psdh telix:2
+pshh telix:1
+psit telix:58
+pssh telix:1
+psss telix:0
+ptoo telix:10
+puak telix:22
+puan telix:49
+pube telix:78
+pubs telix:94 | Quán rượu bia (số nhiều)
+puce telix:78
+pudd telix:18
+puen telix:49
+puer telix:49
+pues telix:61
+puft telix:43
+pugh telix:34
+puhe telix:73
+puhi telix:73
+puiu telix:9
+puja telix:62
+pums telix:62
+puna telix:83
+puns telix:71
+punt telix:61
+puny telix:43
+pupa telix:78
+pura telix:83
+purl telix:61
+puro telix:83
+pusi telix:83
+puts telix:94 | Đặt, để
+putt telix:27
+putz telix:29
+puxi telix:62
+pvcs telix:3
+pyar telix:41
+pyle telix:6

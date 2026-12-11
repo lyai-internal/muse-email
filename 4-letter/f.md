@@ -1,145 +1,145 @@
 # 4-letter @muse.ai — F (143)
 
-fado
-fads
-faer
-faff
-fahy
-faii
-faik
-fain
-fais
-fali
-falk
-fane
-fano
-fanu
-farc
-farr
-fash
-faso
-fath
-fati
-fats
-fatt
-fauj
-faun
-faut
-faux
-fawz
-fazi
-fdle
-feck
-feda
-feds
-feeb
-feie
-fela
-feld
-fell
-felt
-fely
-fene
-fenr
-fens
-feor
-ferd
-fere
-fess
-feta
-fete
-feyd
-ffor
-fibs
-fief
-fife
-figg
-fiit
-fils
-fima
-fira
-fisa
-fite
-fiti
-fits
-fiyo
-fiza
-flak
-flam
-flav
-flay
-fled
-flee
-fleg
-flem
-flew
-flik
-flim
-flir
-flit
-floe
-floy
-flue
-fmri
-fnom
-fobs
-foch
-foes
-fogg
-fogs
-fogy
-foie
-foil
-fois
-foix
-folk
-foma
-fonz
-foom
-foop
-fors
-foti
-foto
-foul
-fous
-fowl
-frag
-frak
-fras
-frei
-frej
-frig
-frik
-frip
-friz
-frol
-fron
-frou
-froy
-frst
-frum
-frye
-fscx
-fscy
-fter
-fuad
-fuat
-fudd
-fuer
-fufa
-fuko
-fula
-fuld
-fume
-funf
-funt
-furi
-furs
-fusa
-fuss
-futi
-fuun
-fuyi
-fuzu
-fynd
-fyne
+fado telix:78
+fads telix:64
+faer telix:51
+faff telix:16
+fahy telix:30
+faii telix:5
+faik telix:22
+fain telix:51
+fais telix:61
+fali telix:83
+falk telix:30
+fane telix:83
+fano telix:83
+fanu telix:78
+farc telix:53
+farr telix:29
+fash telix:44
+faso telix:83
+fath telix:44
+fati telix:83
+fats telix:72
+fatt telix:29
+fauj telix:18
+faun telix:39
+faut telix:39
+faux telix:18
+fawz telix:20
+fazi telix:64
+fdle telix:5
+feck telix:24
+feda telix:78
+feds telix:64
+feeb telix:18
+feie telix:10
+fela telix:83
+feld telix:53
+fell telix:91 | Đã ngã; đốn hạ
+felt telix:96 | Đã cảm thấy; nỉ
+fely telix:44
+fene telix:83
+fenr telix:61
+fens telix:72
+feor telix:51
+ferd telix:53
+fere telix:83
+fess telix:38
+feta telix:83
+fete telix:83
+feyd telix:36
+ffor telix:16
+fibs telix:64
+fief telix:33
+fife telix:74
+figg telix:18
+fiit telix:21
+fils telix:72
+fima telix:78
+fira telix:83
+fisa telix:83
+fite telix:83
+fiti telix:83
+fits telix:96 | Vừa vặn; cơn co giật
+fiyo telix:74
+fiza telix:64
+flak telix:22
+flam telix:39
+flav telix:33
+flay telix:33
+fled telix:39
+flee telix:8
+fleg telix:39
+flem telix:39
+flew telix:33
+flik telix:22
+flim telix:40
+flir telix:51
+flit telix:51
+floe telix:13
+floy telix:33
+flue telix:12
+fmri telix:6
+fnom telix:40
+fobs telix:64
+foch telix:36
+foes telix:61
+fogg telix:18
+fogs telix:64
+fogy telix:36
+foie telix:10
+foil telix:51
+fois telix:61
+foix telix:22
+folk telix:94 | Dân gian; mọi người
+foma telix:78
+fonz telix:30
+foom telix:18
+foop telix:18
+fors telix:72
+foti telix:83
+foto telix:97 | Ảnh (photo, cách viết quốc tế)
+foul telix:90 | Phạm lỗi; hôi, bẩn
+fous telix:53
+fowl telix:44
+frag telix:40
+frak telix:22
+fras telix:61
+frei telix:13
+frej telix:23
+frig telix:40
+frik telix:23
+frip telix:40
+friz telix:23
+frol telix:51
+fron telix:51
+frou telix:12
+froy telix:33
+frst telix:3
+frum telix:31
+frye telix:5
+fscx telix:1
+fscy telix:2
+fter telix:51
+fuad telix:31
+fuat telix:40
+fudd telix:16
+fuer telix:40
+fufa telix:69
+fuko telix:55
+fula telix:78
+fuld telix:43
+fume telix:73
+funf telix:36
+funt telix:53
+furi telix:78
+furs telix:64
+fusa telix:78
+fuss telix:30
+futi telix:78
+fuun telix:16
+fuyi telix:69
+fuzu telix:44
+fynd telix:2
+fyne telix:5

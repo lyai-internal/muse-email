@@ -1,110 +1,651 @@
 # 4-letter @muse.ai — M (108)
 
-maad telix:20
-maam telix:20
-maas telix:34
-macu telix:78
-macv telix:43
-madh telix:43
-maek telix:27
-maer telix:57
-maes telix:67
-maim telix:49
-maju telix:62
-malc telix:60
-malm telix:60
-manc telix:60
-mank telix:36
-mant telix:67
-manx telix:36
-mapo telix:82
-mapp telix:21
-maqi telix:70
-marm telix:60
-marn telix:67
-maso telix:87
-maum telix:38
-mawr telix:54
-mayn telix:54
-mays telix:65
-mbas telix:60
-mbbs telix:1
-mcrn telix:3
-mdpd telix:2
-mead telix:49
-meam telix:49
-meas telix:67
-meck telix:29
-mede telix:82
-meed telix:21
-meen telix:25
-meio telix:11
-meit telix:57
-meju telix:62
-mels telix:75
-mene telix:87
-ment telix:93 | Hậu tố -ment; đọc dễ
-merr telix:34
-mers telix:75
-mery telix:54
-meza telix:70
-mhge telix:5
-mhhm telix:1
-mhmm telix:1
-mias telix:67
-mibs telix:70
-mibu telix:78
-mide telix:82
-mids telix:70
-miep telix:49
-mies telix:67
-mige telix:82
-migs telix:70
-mihi telix:79
-miji telix:71
-mitt telix:34
-mlas telix:67
-mlle telix:4
-mmhh telix:0
-mmhm telix:1
-mmmh telix:0
-mmmy telix:0
-mmom telix:17
-mmph telix:1
-mney telix:40
-moab telix:49
-mobs telix:71
-mods telix:94 | Bản mod; điều hành viên
-mogh telix:43
-mohs telix:65
-molk telix:36
-moll telix:34
-momy telix:43
-mope telix:82
-mops telix:71
-moqi telix:71
-moun telix:49
-mown telix:54
-mows telix:65
-mpaa telix:8
-mpla telix:6
-mres telix:67
-mris telix:67
-mrph telix:2
-mrsa telix:8
-msab telix:49
-mtac telix:49
-muad telix:38
-muek telix:21
-muir telix:49
-mull telix:27
-mult telix:60
-mums telix:62
-munk telix:29
-munn telix:27
-muoi telix:10
-murd telix:51
-murr telix:27
-myrl telix:2
-myrr telix:1
-myrt telix:2
+## maad
+
+### telix
+
+percentile: 20
+
+## maam
+
+### telix
+
+percentile: 20
+
+## maas
+
+### telix
+
+percentile: 34
+
+## macu
+
+### telix
+
+percentile: 78
+
+## macv
+
+### telix
+
+percentile: 43
+
+## madh
+
+### telix
+
+percentile: 43
+
+## maek
+
+### telix
+
+percentile: 27
+
+## maer
+
+### telix
+
+percentile: 57
+
+## maes
+
+### telix
+
+percentile: 67
+
+## maim
+
+### telix
+
+percentile: 49
+
+## maju
+
+### telix
+
+percentile: 62
+
+## malc
+
+### telix
+
+percentile: 60
+
+## malm
+
+### telix
+
+percentile: 60
+
+## manc
+
+### telix
+
+percentile: 60
+
+## mank
+
+### telix
+
+percentile: 36
+
+## mant
+
+### telix
+
+percentile: 67
+
+## manx
+
+### telix
+
+percentile: 36
+
+## mapo
+
+### telix
+
+percentile: 82
+
+## mapp
+
+### telix
+
+percentile: 21
+
+## maqi
+
+### telix
+
+percentile: 70
+
+## marm
+
+### telix
+
+percentile: 60
+
+## marn
+
+### telix
+
+percentile: 67
+
+## maso
+
+### telix
+
+percentile: 87
+
+## maum
+
+### telix
+
+percentile: 38
+
+## mawr
+
+### telix
+
+percentile: 54
+
+## mayn
+
+### telix
+
+percentile: 54
+
+## mays
+
+### telix
+
+percentile: 65
+
+## mbas
+
+### telix
+
+percentile: 60
+
+## mbbs
+
+### telix
+
+percentile: 1
+
+## mcrn
+
+### telix
+
+percentile: 3
+
+## mdpd
+
+### telix
+
+percentile: 2
+
+## mead
+
+### telix
+
+percentile: 49
+
+## meam
+
+### telix
+
+percentile: 49
+
+## meas
+
+### telix
+
+percentile: 67
+
+## meck
+
+### telix
+
+percentile: 29
+
+## mede
+
+### telix
+
+percentile: 82
+
+## meed
+
+### telix
+
+percentile: 21
+
+## meen
+
+### telix
+
+percentile: 25
+
+## meio
+
+### telix
+
+percentile: 11
+
+## meit
+
+### telix
+
+percentile: 57
+
+## meju
+
+### telix
+
+percentile: 62
+
+## mels
+
+### telix
+
+percentile: 75
+
+## mene
+
+### telix
+
+percentile: 87
+
+## ment
+
+### telix
+
+percentile: 93
+meaning: Hậu tố -ment; đọc dễ
+
+## merr
+
+### telix
+
+percentile: 34
+
+## mers
+
+### telix
+
+percentile: 75
+
+## mery
+
+### telix
+
+percentile: 54
+
+## meza
+
+### telix
+
+percentile: 70
+
+## mhge
+
+### telix
+
+percentile: 5
+
+## mhhm
+
+### telix
+
+percentile: 1
+
+## mhmm
+
+### telix
+
+percentile: 1
+
+## mias
+
+### telix
+
+percentile: 67
+
+## mibs
+
+### telix
+
+percentile: 70
+
+## mibu
+
+### telix
+
+percentile: 78
+
+## mide
+
+### telix
+
+percentile: 82
+
+## mids
+
+### telix
+
+percentile: 70
+
+## miep
+
+### telix
+
+percentile: 49
+
+## mies
+
+### telix
+
+percentile: 67
+
+## mige
+
+### telix
+
+percentile: 82
+
+## migs
+
+### telix
+
+percentile: 70
+
+## mihi
+
+### telix
+
+percentile: 79
+
+## miji
+
+### telix
+
+percentile: 71
+
+## mitt
+
+### telix
+
+percentile: 34
+
+## mlas
+
+### telix
+
+percentile: 67
+
+## mlle
+
+### telix
+
+percentile: 4
+
+## mmhh
+
+### telix
+
+percentile: 0
+
+## mmhm
+
+### telix
+
+percentile: 1
+
+## mmmh
+
+### telix
+
+percentile: 0
+
+## mmmy
+
+### telix
+
+percentile: 0
+
+## mmom
+
+### telix
+
+percentile: 17
+
+## mmph
+
+### telix
+
+percentile: 1
+
+## mney
+
+### telix
+
+percentile: 40
+
+## moab
+
+### telix
+
+percentile: 49
+
+## mobs
+
+### telix
+
+percentile: 71
+
+## mods
+
+### telix
+
+percentile: 94
+meaning: Bản mod; điều hành viên
+
+## mogh
+
+### telix
+
+percentile: 43
+
+## mohs
+
+### telix
+
+percentile: 65
+
+## molk
+
+### telix
+
+percentile: 36
+
+## moll
+
+### telix
+
+percentile: 34
+
+## momy
+
+### telix
+
+percentile: 43
+
+## mope
+
+### telix
+
+percentile: 82
+
+## mops
+
+### telix
+
+percentile: 71
+
+## moqi
+
+### telix
+
+percentile: 71
+
+## moun
+
+### telix
+
+percentile: 49
+
+## mown
+
+### telix
+
+percentile: 54
+
+## mows
+
+### telix
+
+percentile: 65
+
+## mpaa
+
+### telix
+
+percentile: 8
+
+## mpla
+
+### telix
+
+percentile: 6
+
+## mres
+
+### telix
+
+percentile: 67
+
+## mris
+
+### telix
+
+percentile: 67
+
+## mrph
+
+### telix
+
+percentile: 2
+
+## mrsa
+
+### telix
+
+percentile: 8
+
+## msab
+
+### telix
+
+percentile: 49
+
+## mtac
+
+### telix
+
+percentile: 49
+
+## muad
+
+### telix
+
+percentile: 38
+
+## muek
+
+### telix
+
+percentile: 21
+
+## muir
+
+### telix
+
+percentile: 49
+
+## mull
+
+### telix
+
+percentile: 27
+
+## mult
+
+### telix
+
+percentile: 60
+
+## mums
+
+### telix
+
+percentile: 62
+
+## munk
+
+### telix
+
+percentile: 29
+
+## munn
+
+### telix
+
+percentile: 27
+
+## muoi
+
+### telix
+
+percentile: 10
+
+## murd
+
+### telix
+
+percentile: 51
+
+## murr
+
+### telix
+
+percentile: 27
+
+## myrl
+
+### telix
+
+percentile: 2
+
+## myrr
+
+### telix
+
+percentile: 1
+
+## myrt
+
+### telix
+
+percentile: 2

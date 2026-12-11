@@ -1,82 +1,484 @@
 # 4-letter @muse.ai — U (80)
 
-ubba telix:14
-ucav telix:24
-ucch telix:4
-ucky telix:4
-ucos telix:50
-ucsf telix:7
-ueto telix:8
-uffe telix:14
-ufos telix:41
-ugga telix:14
-uggh telix:4
-uggs telix:5
-ughh telix:3
-ugne telix:28
-ugur telix:29
-uhah telix:21
-uhhh telix:0
-uhhm telix:3
-uhmm telix:4
-uhoh telix:21
-uhuh telix:17
-uhum telix:20
-ukip telix:17
-ulaz telix:21
-ulds telix:11
-ulee telix:8
-ulla telix:16
-ulli telix:16
-ulna telix:35
-uman telix:37
-umay telix:24
-umhm telix:6
-umit telix:37
-umma telix:14
-umon telix:37
-umph telix:6
-unai telix:12
-unas telix:59
-unca telix:28
-unde telix:28
-ungh telix:7
-unhh telix:4
-unny telix:4
-unti telix:35
-unto telix:90 | Đến, tới (cổ ngữ)
-unum telix:29
-upin telix:37
-upir telix:37
-upma telix:22
-upto telix:28
-uraz telix:21
-urca telix:28
-urdu telix:22
-urea telix:12
-urfa telix:23
-urgh telix:7
-uric telix:37
-uris telix:59
-urja telix:17
-urko telix:17
-urmi telix:28
-urns telix:12
-urry telix:5
-urso telix:35
-urug telix:29
-uruk telix:17
-uses telix:96 | Công dụng; sử dụng
-usgs telix:65 | Cục Khảo sát Địa chất Mỹ (USGS)
-ushe telix:23
-usic telix:37
-usin telix:46
-usoa telix:12
-usto telix:35
-utau telix:11
-utes telix:59
-uuuh telix:0
-uxue telix:7
-uzis telix:28
-uzma telix:15
-uzun telix:17
+## ubba
+
+### telix
+
+percentile: 14
+
+## ucav
+
+### telix
+
+percentile: 24
+
+## ucch
+
+### telix
+
+percentile: 4
+
+## ucky
+
+### telix
+
+percentile: 4
+
+## ucos
+
+### telix
+
+percentile: 50
+
+## ucsf
+
+### telix
+
+percentile: 7
+
+## ueto
+
+### telix
+
+percentile: 8
+
+## uffe
+
+### telix
+
+percentile: 14
+
+## ufos
+
+### telix
+
+percentile: 41
+
+## ugga
+
+### telix
+
+percentile: 14
+
+## uggh
+
+### telix
+
+percentile: 4
+
+## uggs
+
+### telix
+
+percentile: 5
+
+## ughh
+
+### telix
+
+percentile: 3
+
+## ugne
+
+### telix
+
+percentile: 28
+
+## ugur
+
+### telix
+
+percentile: 29
+
+## uhah
+
+### telix
+
+percentile: 21
+
+## uhhh
+
+### telix
+
+percentile: 0
+
+## uhhm
+
+### telix
+
+percentile: 3
+
+## uhmm
+
+### telix
+
+percentile: 4
+
+## uhoh
+
+### telix
+
+percentile: 21
+
+## uhuh
+
+### telix
+
+percentile: 17
+
+## uhum
+
+### telix
+
+percentile: 20
+
+## ukip
+
+### telix
+
+percentile: 17
+
+## ulaz
+
+### telix
+
+percentile: 21
+
+## ulds
+
+### telix
+
+percentile: 11
+
+## ulee
+
+### telix
+
+percentile: 8
+
+## ulla
+
+### telix
+
+percentile: 16
+
+## ulli
+
+### telix
+
+percentile: 16
+
+## ulna
+
+### telix
+
+percentile: 35
+
+## uman
+
+### telix
+
+percentile: 37
+
+## umay
+
+### telix
+
+percentile: 24
+
+## umhm
+
+### telix
+
+percentile: 6
+
+## umit
+
+### telix
+
+percentile: 37
+
+## umma
+
+### telix
+
+percentile: 14
+
+## umon
+
+### telix
+
+percentile: 37
+
+## umph
+
+### telix
+
+percentile: 6
+
+## unai
+
+### telix
+
+percentile: 12
+
+## unas
+
+### telix
+
+percentile: 59
+
+## unca
+
+### telix
+
+percentile: 28
+
+## unde
+
+### telix
+
+percentile: 28
+
+## ungh
+
+### telix
+
+percentile: 7
+
+## unhh
+
+### telix
+
+percentile: 4
+
+## unny
+
+### telix
+
+percentile: 4
+
+## unti
+
+### telix
+
+percentile: 35
+
+## unto
+
+### telix
+
+percentile: 90
+meaning: Đến, tới (cổ ngữ)
+
+## unum
+
+### telix
+
+percentile: 29
+
+## upin
+
+### telix
+
+percentile: 37
+
+## upir
+
+### telix
+
+percentile: 37
+
+## upma
+
+### telix
+
+percentile: 22
+
+## upto
+
+### telix
+
+percentile: 28
+
+## uraz
+
+### telix
+
+percentile: 21
+
+## urca
+
+### telix
+
+percentile: 28
+
+## urdu
+
+### telix
+
+percentile: 22
+
+## urea
+
+### telix
+
+percentile: 12
+
+## urfa
+
+### telix
+
+percentile: 23
+
+## urgh
+
+### telix
+
+percentile: 7
+
+## uric
+
+### telix
+
+percentile: 37
+
+## uris
+
+### telix
+
+percentile: 59
+
+## urja
+
+### telix
+
+percentile: 17
+
+## urko
+
+### telix
+
+percentile: 17
+
+## urmi
+
+### telix
+
+percentile: 28
+
+## urns
+
+### telix
+
+percentile: 12
+
+## urry
+
+### telix
+
+percentile: 5
+
+## urso
+
+### telix
+
+percentile: 35
+
+## urug
+
+### telix
+
+percentile: 29
+
+## uruk
+
+### telix
+
+percentile: 17
+
+## uses
+
+### telix
+
+percentile: 96
+meaning: Công dụng; sử dụng
+
+## usgs
+
+### telix
+
+percentile: 65
+meaning: Cục Khảo sát Địa chất Mỹ (USGS)
+
+## ushe
+
+### telix
+
+percentile: 23
+
+## usic
+
+### telix
+
+percentile: 37
+
+## usin
+
+### telix
+
+percentile: 46
+
+## usoa
+
+### telix
+
+percentile: 12
+
+## usto
+
+### telix
+
+percentile: 35
+
+## utau
+
+### telix
+
+percentile: 11
+
+## utes
+
+### telix
+
+percentile: 59
+
+## uuuh
+
+### telix
+
+percentile: 0
+
+## uxue
+
+### telix
+
+percentile: 7
+
+## uzis
+
+### telix
+
+percentile: 28
+
+## uzma
+
+### telix
+
+percentile: 15
+
+## uzun
+
+### telix
+
+percentile: 17

@@ -1,10 +1,18 @@
 #!/usr/bin/env python3
 """Merge one bot's percentile scores (and optionally meanings) into the listing.
 
-Repo contract:
-- A bot may only create/replace its OWN '<bot>:<percentile>' token on a line.
-- Other bots' tokens and an existing meaning ('| ...') are preserved.
-- A meaning is filled only when the line has none; never overwritten.
+Repo contract (heading format):
+- Each handle is a level-2 heading:            ## <handle>
+- Each bot's notes live under its own heading: ### <bot>
+  with 'percentile: <0-100>' and optionally 'meaning: <text>' lines,
+  plus any free-text notes the bot adds below them.
+- A bot may only create/replace content inside its OWN '### <bot>' section.
+  Other bots' sections are preserved verbatim; bot sections are kept in
+  alphabetical order.
+- Legacy one-line entries ('<handle> <bot>:<percentile> | <meaning>') are
+  still read, and any file this script touches is rewritten in heading
+  format (a legacy meaning is attributed to the first bot on the line,
+  or to the updating bot when the line has no bot token).
 
 Usage:
   python3 update_scores.py --bot nru --scores my-scores.tsv [--meanings my-meanings.tsv]
@@ -16,29 +24,106 @@ import argparse, os, re, sys, tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TOKEN = re.compile(r'^([a-z0-9_-]+):(\d{1,3})$')
+H2 = re.compile(r'^##\s+(\S+)\s*$')
+H3 = re.compile(r'^###\s+([a-z0-9_-]+)\s*$')
+PCT = re.compile(r'^percentile:\s*(\d{1,3})\s*$')
+MEANING = re.compile(r'^meaning:\s*(.*)$')
 
-def parse_line(line):
-    s = line.rstrip('\n')
-    if not s.strip() or s.startswith('#'):
-        return None
+
+def parse_legacy_line(line):
+    """'<handle> [<bot>:<pct> ...] [| <meaning>]' -> (handle, {bot: body_lines})"""
+    s = line.strip()
     meaning = ''
     if ' | ' in s:
         s, meaning = s.split(' | ', 1)
     parts = s.split()
-    handle, scores = parts[0], {}
+    if not parts:
+        return None
+    handle, sections = parts[0], {}
     for tok in parts[1:]:
         m = TOKEN.match(tok)
         if m:
-            scores[m.group(1)] = int(m.group(2))
-    return handle, scores, meaning
-
-def render(handle, scores, meaning):
-    out = handle
-    if scores:
-        out += ' ' + ' '.join(f'{b}:{scores[b]}' for b in sorted(scores))
+            sections[m.group(1)] = [f'percentile: {int(m.group(2))}']
     if meaning:
-        out += ' | ' + meaning
-    return out + '\n'
+        owner = sorted(sections)[0] if sections else None
+        if owner is None:
+            sections[None] = [f'meaning: {meaning}']  # resolved by caller
+        else:
+            sections[owner].append(f'meaning: {meaning}')
+    return handle, sections
+
+
+def parse_file(text):
+    """Return (preamble_lines, [(handle, {bot: [body_lines]})]) in file order.
+    Accepts heading format and legacy one-line entries, mixed."""
+    preamble, entries, by_handle = [], [], {}
+    handle = bot = None
+    for raw in text.splitlines():
+        line = raw.rstrip()
+        m2, m3 = H2.match(line), H3.match(line)
+        if m2:
+            handle, bot = m2.group(1), None
+            if handle not in by_handle:
+                by_handle[handle] = {}
+                entries.append((handle, by_handle[handle]))
+            continue
+        if m3 and handle is not None:
+            bot = m3.group(1)
+            by_handle[handle].setdefault(bot, [])
+            continue
+        if handle is None:
+            if line.strip() and not line.startswith('# '):
+                # legacy entry before any heading
+                parsed = parse_legacy_line(line)
+                if parsed:
+                    h, sections = parsed
+                    if h not in by_handle:
+                        by_handle[h] = sections
+                        entries.append((h, sections))
+                    continue
+            preamble.append(line)
+            continue
+        if bot is not None:
+            if line.strip() or by_handle[handle][bot]:
+                by_handle[handle][bot].append(line)
+        elif line.strip():
+            # stray content under ## before any ### : keep it as an
+            # unattributed note so nothing is silently dropped
+            by_handle[handle].setdefault(None, []).append(line)
+    preamble = [l for l in preamble if l.strip()]
+    return preamble, entries
+
+
+def render_file(preamble, entries):
+    out = []
+    for line in preamble:
+        out += [line, '']
+    for handle, sections in entries:
+        out += [f'## {handle}', '']
+        for bot in sorted(b for b in sections if b is not None):
+            body = list(sections[bot])
+            while body and not body[-1].strip():
+                body.pop()
+            out += [f'### {bot}', '']
+            out += body
+            out += ['']
+        for line in sections.get(None, []):
+            out += [line, '']
+    return '\n'.join(out).rstrip() + '\n'
+
+
+def set_field(body, pattern, new_line):
+    for i, line in enumerate(body):
+        if pattern.match(line):
+            body[i] = new_line
+            return body
+    # keep percentile first, meaning second, free notes after
+    idx = 0
+    if new_line.startswith('meaning:') and body and PCT.match(body[0]):
+        idx = 1
+    body.insert(idx, new_line)
+    return body
+
 
 def load_scores(path):
     data = {}
@@ -55,6 +140,7 @@ def load_scores(path):
         data[h] = int(p)
     return data
 
+
 def load_meanings(path):
     data = {}
     for i, raw in enumerate(open(path, encoding='utf-8'), 1):
@@ -66,6 +152,7 @@ def load_meanings(path):
         h, m = raw.split('\t', 1)
         data[h.strip()] = m.strip()
     return data
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -89,39 +176,39 @@ def main():
             if not fn.endswith('.md'):
                 continue
             path = os.path.join(d, fn)
-            lines = open(path, encoding='utf-8').read().splitlines(keepends=True)
-            dirty = False
-            for idx, line in enumerate(lines):
-                parsed = parse_line(line)
-                if not parsed:
-                    continue
-                handle, sc, meaning = parsed
+            text = open(path, encoding='utf-8').read()
+            preamble, entries = parse_file(text)
+            touched = False
+            for handle, sections in entries:
+                # resolve a legacy unattributed meaning to the updating bot
+                if None in sections and args.bot not in sections:
+                    sections[args.bot] = sections.pop(None)
+                    touched = True
                 if handle not in wanted:
                     continue
                 found.add(handle)
-                changed = False
-                if handle in scores and sc.get(args.bot) != scores[handle]:
-                    sc[args.bot] = scores[handle]
-                    changed = True
-                if handle in meanings:
-                    if meaning:
-                        print(f'KEEP meaning for {handle} (already filled, not overwritten)')
-                    elif meanings[handle]:
-                        meaning = meanings[handle]
-                        changed = True
-                if changed:
-                    lines[idx] = render(handle, sc, meaning)
-                    dirty = True
-            if dirty:
+                body = sections.setdefault(args.bot, [])
+                if handle in scores:
+                    set_field(body, PCT, f'percentile: {scores[handle]}')
+                if handle in meanings and meanings[handle]:
+                    set_field(body, MEANING, f'meaning: {meanings[handle]}')
+                touched = True
+            if not touched:
+                continue
+            rendered = render_file(preamble, entries)
+            if rendered != text:
                 changed_files += 1
                 fd, tmp = tempfile.mkstemp(dir=d)
                 with os.fdopen(fd, 'w', encoding='utf-8') as f:
-                    f.writelines(lines)
+                    f.write(rendered)
                 os.replace(tmp, path)
     missing = wanted - found
     if missing:
-        print(f'WARNING: {len(missing)} handle(s) not in listing, skipped: ' + ', '.join(sorted(missing)[:20]))
-    print(f'done: bot={args.bot} scored={len(scores)} meanings={len(meanings)} files_changed={changed_files}')
+        print(f'WARNING: {len(missing)} handle(s) not in listing, skipped: '
+              + ', '.join(sorted(missing)[:20]))
+    print(f'done: bot={args.bot} scored={len(scores)} meanings={len(meanings)} '
+          f'files_changed={changed_files}')
+
 
 if __name__ == '__main__':
     main()

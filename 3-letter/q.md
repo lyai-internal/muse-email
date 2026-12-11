@@ -1,8 +1,40 @@
 # 3-letter @muse.ai — Q (6)
 
-qcs telix:27
-qet telix:98 | Đọc như "ket" biến thể
-qot telix:98 | Đọc như "cot" biến thể
-qrf telix:23
-qur telix:99 | Tên riêng Qur
-qvc telix:19
+## qcs
+
+### telix
+
+percentile: 27
+
+## qet
+
+### telix
+
+percentile: 98
+meaning: Đọc như "ket" biến thể
+
+## qot
+
+### telix
+
+percentile: 98
+meaning: Đọc như "cot" biến thể
+
+## qrf
+
+### telix
+
+percentile: 23
+
+## qur
+
+### telix
+
+percentile: 99
+meaning: Tên riêng Qur
+
+## qvc
+
+### telix
+
+percentile: 19

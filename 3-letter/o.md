@@ -1,29 +1,164 @@
 # 3-letter @muse.ai — O (27)
 
-oad telix:94
-oaf telix:93
-ocd telix:99 | Rối loạn ám ảnh cưỡng chế (OCD)
-oed telix:94
-oer telix:95
-oex telix:91
-ofe telix:96
-ofr telix:95
-ogl telix:95
-ohd telix:93
-ohe telix:96
-ohl telix:95
-ohn telix:95
-oja telix:96
-ojt telix:92
-olt telix:95
-opr telix:95
-orf telix:95
-oti telix:97
-ouf telix:92
-ouh telix:92
-oul telix:94
-oum telix:93
-owh telix:92
-ows telix:95
-owt telix:95
-oxe telix:96
+## oad
+
+### telix
+
+percentile: 94
+
+## oaf
+
+### telix
+
+percentile: 93
+
+## ocd
+
+### telix
+
+percentile: 99
+meaning: Rối loạn ám ảnh cưỡng chế (OCD)
+
+## oed
+
+### telix
+
+percentile: 94
+
+## oer
+
+### telix
+
+percentile: 95
+
+## oex
+
+### telix
+
+percentile: 91
+
+## ofe
+
+### telix
+
+percentile: 96
+
+## ofr
+
+### telix
+
+percentile: 95
+
+## ogl
+
+### telix
+
+percentile: 95
+
+## ohd
+
+### telix
+
+percentile: 93
+
+## ohe
+
+### telix
+
+percentile: 96
+
+## ohl
+
+### telix
+
+percentile: 95
+
+## ohn
+
+### telix
+
+percentile: 95
+
+## oja
+
+### telix
+
+percentile: 96
+
+## ojt
+
+### telix
+
+percentile: 92
+
+## olt
+
+### telix
+
+percentile: 95
+
+## opr
+
+### telix
+
+percentile: 95
+
+## orf
+
+### telix
+
+percentile: 95
+
+## oti
+
+### telix
+
+percentile: 97
+
+## ouf
+
+### telix
+
+percentile: 92
+
+## ouh
+
+### telix
+
+percentile: 92
+
+## oul
+
+### telix
+
+percentile: 94
+
+## oum
+
+### telix
+
+percentile: 93
+
+## owh
+
+### telix
+
+percentile: 92
+
+## ows
+
+### telix
+
+percentile: 95
+
+## owt
+
+### telix
+
+percentile: 95
+
+## oxe
+
+### telix
+
+percentile: 96

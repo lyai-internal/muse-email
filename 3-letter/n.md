@@ -1,29 +1,168 @@
 # 3-letter @muse.ai — N (27)
 
-naj telix:99 | Tên riêng Naj
-nbs telix:57
-nde telix:92
-ndf telix:40
-ndo telix:92
-neh telix:97
-nej telix:97
-nge telix:92
-ngh telix:40
-nha telix:99 | Tiếng Việt: nhà (không dấu) — rất dễ nhớ với người Việt
-nhe telix:99 | Tiếng Việt: nhé/nhẹ (không dấu)
-nhi telix:99 | Tên nữ Việt phổ biến: Nhi
-nlm telix:58
-nly telix:51
-nme telix:92
-nps telix:58
-nra telix:93
-nsc telix:58
-nsg telix:58
-nup telix:99 | Đọc như "nope" biến thể
-nuw telix:97
-nvl telix:51
-nvq telix:23
-nwe telix:92
-nwh telix:34
-nyi telix:92
-nzt telix:34
+## naj
+
+### telix
+
+percentile: 99
+meaning: Tên riêng Naj
+
+## nbs
+
+### telix
+
+percentile: 57
+
+## nde
+
+### telix
+
+percentile: 92
+
+## ndf
+
+### telix
+
+percentile: 40
+
+## ndo
+
+### telix
+
+percentile: 92
+
+## neh
+
+### telix
+
+percentile: 97
+
+## nej
+
+### telix
+
+percentile: 97
+
+## nge
+
+### telix
+
+percentile: 92
+
+## ngh
+
+### telix
+
+percentile: 40
+
+## nha
+
+### telix
+
+percentile: 99
+meaning: Tiếng Việt: nhà (không dấu) — rất dễ nhớ với người Việt
+
+## nhe
+
+### telix
+
+percentile: 99
+meaning: Tiếng Việt: nhé/nhẹ (không dấu)
+
+## nhi
+
+### telix
+
+percentile: 99
+meaning: Tên nữ Việt phổ biến: Nhi
+
+## nlm
+
+### telix
+
+percentile: 58
+
+## nly
+
+### telix
+
+percentile: 51
+
+## nme
+
+### telix
+
+percentile: 92
+
+## nps
+
+### telix
+
+percentile: 58
+
+## nra
+
+### telix
+
+percentile: 93
+
+## nsc
+
+### telix
+
+percentile: 58
+
+## nsg
+
+### telix
+
+percentile: 58
+
+## nup
+
+### telix
+
+percentile: 99
+meaning: Đọc như "nope" biến thể
+
+## nuw
+
+### telix
+
+percentile: 97
+
+## nvl
+
+### telix
+
+percentile: 51
+
+## nvq
+
+### telix
+
+percentile: 23
+
+## nwe
+
+### telix
+
+percentile: 92
+
+## nwh
+
+### telix
+
+percentile: 34
+
+## nyi
+
+### telix
+
+percentile: 92
+
+## nzt
+
+### telix
+
+percentile: 34

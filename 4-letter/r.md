@@ -1,159 +1,945 @@
 # 4-letter @muse.ai — R (157)
 
-raab telix:25
-raah telix:22
-raam telix:25
-raar telix:31
-rabb telix:27
-rabe telix:87
-racy telix:54
-rada telix:88
-radu telix:83
-raff telix:20
-rage telix:96 | Cơn giận dữ; trào lưu
-rahl telix:63
-rahn telix:63
-rahr telix:63
-rahu telix:79
-raif telix:52
-raim telix:58
-raje telix:75
-raji telix:75
-rall telix:43
-rane telix:89
-rant telix:73
-rapa telix:88
-rapp telix:27
-raps telix:75
-raro telix:89
-rarr telix:43
-rary telix:63
-rash telix:63
-rask telix:46
-rasp telix:68
-rass telix:56
-rata telix:89
-rauf telix:41
-raus telix:68
-ravn telix:63
-ravu telix:79
-rawi telix:84
-rawk telix:30
-rawr telix:63
-ream telix:58
-reat telix:66
-reay telix:52
-rebs telix:75
-reck telix:37
-recs telix:75
-redl telix:68
-redo telix:88
-redu telix:83
-reem telix:25
-reen telix:31
-rees telix:43
-refa telix:84
-refs telix:72
-rego telix:88
-regs telix:75
-rela telix:89
-relu telix:88
-renr telix:73
-renu telix:88
-repo telix:88
-repp telix:27
-reps telix:75
-reqi telix:75
-resi telix:89
-resp telix:68
-retz telix:46
-reum telix:50
-reup telix:50
-reus telix:68
-rezo telix:76
-rfid telix:41
-rght telix:2
-rhat telix:52
-rhee telix:9
-rhib telix:41
-rhis telix:63
-rhod telix:41
-rhum telix:31
-ribs telix:76
-rids telix:76
-rien telix:66
-ries telix:73
-rife telix:84
-rigg telix:27
-righ telix:54
-rigs telix:76
-rigt telix:68
-riht telix:63
-riis telix:43
-rild telix:68
-rile telix:89
-rima telix:88
-rims telix:76
-rind telix:68
-ripa telix:88
-ripp telix:27
-riye telix:84
-riyi telix:84
-roat telix:66
-roch telix:54
-roda telix:88
-rodg telix:61
-rodi telix:88
-rohe telix:84
-rohm telix:54
-rohr telix:63
-roke telix:76
-roly telix:63
-roms telix:76
-ronk telix:46
-rono telix:89
-ront telix:73
-rood telix:25
-roos telix:43
-ropa telix:88
-rotc telix:68
-rots telix:80
-rotu telix:88
-roun telix:58
-rout telix:58
-rowf telix:46
-rowr telix:63
-royd telix:54
-rozi telix:76
-rozz telix:14
-rpgs telix:3
-rpms telix:3
-rrgh telix:1
-rrow telix:22
-rsvp telix:2
-rubs telix:71
-ruda telix:83
-rudd telix:22
-ruel telix:58
-rues telix:68
-rufe telix:79
-rugs telix:94 | Thảm (số nhiều)
-ruhi telix:79
-ruhr telix:54
-rula telix:88
-rump telix:52
-rums telix:71
-runt telix:68
-ruqi telix:71
-rusi telix:88
-ruso telix:88
-rusy telix:54
-ruts telix:76
-rutu telix:83
-ruud telix:17
-ruwu telix:73
-ruye telix:79
-ryce telix:6
-ryma telix:6
-ryul telix:41
-rzmi telix:4
+## raab
+
+### telix
+
+percentile: 25
+
+## raah
+
+### telix
+
+percentile: 22
+
+## raam
+
+### telix
+
+percentile: 25
+
+## raar
+
+### telix
+
+percentile: 31
+
+## rabb
+
+### telix
+
+percentile: 27
+
+## rabe
+
+### telix
+
+percentile: 87
+
+## racy
+
+### telix
+
+percentile: 54
+
+## rada
+
+### telix
+
+percentile: 88
+
+## radu
+
+### telix
+
+percentile: 83
+
+## raff
+
+### telix
+
+percentile: 20
+
+## rage
+
+### telix
+
+percentile: 96
+meaning: Cơn giận dữ; trào lưu
+
+## rahl
+
+### telix
+
+percentile: 63
+
+## rahn
+
+### telix
+
+percentile: 63
+
+## rahr
+
+### telix
+
+percentile: 63
+
+## rahu
+
+### telix
+
+percentile: 79
+
+## raif
+
+### telix
+
+percentile: 52
+
+## raim
+
+### telix
+
+percentile: 58
+
+## raje
+
+### telix
+
+percentile: 75
+
+## raji
+
+### telix
+
+percentile: 75
+
+## rall
+
+### telix
+
+percentile: 43
+
+## rane
+
+### telix
+
+percentile: 89
+
+## rant
+
+### telix
+
+percentile: 73
+
+## rapa
+
+### telix
+
+percentile: 88
+
+## rapp
+
+### telix
+
+percentile: 27
+
+## raps
+
+### telix
+
+percentile: 75
+
+## raro
+
+### telix
+
+percentile: 89
+
+## rarr
+
+### telix
+
+percentile: 43
+
+## rary
+
+### telix
+
+percentile: 63
+
+## rash
+
+### telix
+
+percentile: 63
+
+## rask
+
+### telix
+
+percentile: 46
+
+## rasp
+
+### telix
+
+percentile: 68
+
+## rass
+
+### telix
+
+percentile: 56
+
+## rata
+
+### telix
+
+percentile: 89
+
+## rauf
+
+### telix
+
+percentile: 41
+
+## raus
+
+### telix
+
+percentile: 68
+
+## ravn
+
+### telix
+
+percentile: 63
+
+## ravu
+
+### telix
+
+percentile: 79
+
+## rawi
+
+### telix
+
+percentile: 84
+
+## rawk
+
+### telix
+
+percentile: 30
+
+## rawr
+
+### telix
+
+percentile: 63
+
+## ream
+
+### telix
+
+percentile: 58
+
+## reat
+
+### telix
+
+percentile: 66
+
+## reay
+
+### telix
+
+percentile: 52
+
+## rebs
+
+### telix
+
+percentile: 75
+
+## reck
+
+### telix
+
+percentile: 37
+
+## recs
+
+### telix
+
+percentile: 75
+
+## redl
+
+### telix
+
+percentile: 68
+
+## redo
+
+### telix
+
+percentile: 88
+
+## redu
+
+### telix
+
+percentile: 83
+
+## reem
+
+### telix
+
+percentile: 25
+
+## reen
+
+### telix
+
+percentile: 31
+
+## rees
+
+### telix
+
+percentile: 43
+
+## refa
+
+### telix
+
+percentile: 84
+
+## refs
+
+### telix
+
+percentile: 72
+
+## rego
+
+### telix
+
+percentile: 88
+
+## regs
+
+### telix
+
+percentile: 75
+
+## rela
+
+### telix
+
+percentile: 89
+
+## relu
+
+### telix
+
+percentile: 88
+
+## renr
+
+### telix
+
+percentile: 73
+
+## renu
+
+### telix
+
+percentile: 88
+
+## repo
+
+### telix
+
+percentile: 88
+
+## repp
+
+### telix
+
+percentile: 27
+
+## reps
+
+### telix
+
+percentile: 75
+
+## reqi
+
+### telix
+
+percentile: 75
+
+## resi
+
+### telix
+
+percentile: 89
+
+## resp
+
+### telix
+
+percentile: 68
+
+## retz
+
+### telix
+
+percentile: 46
+
+## reum
+
+### telix
+
+percentile: 50
+
+## reup
+
+### telix
+
+percentile: 50
+
+## reus
+
+### telix
+
+percentile: 68
+
+## rezo
+
+### telix
+
+percentile: 76
+
+## rfid
+
+### telix
+
+percentile: 41
+
+## rght
+
+### telix
+
+percentile: 2
+
+## rhat
+
+### telix
+
+percentile: 52
+
+## rhee
+
+### telix
+
+percentile: 9
+
+## rhib
+
+### telix
+
+percentile: 41
+
+## rhis
+
+### telix
+
+percentile: 63
+
+## rhod
+
+### telix
+
+percentile: 41
+
+## rhum
+
+### telix
+
+percentile: 31
+
+## ribs
+
+### telix
+
+percentile: 76
+
+## rids
+
+### telix
+
+percentile: 76
+
+## rien
+
+### telix
+
+percentile: 66
+
+## ries
+
+### telix
+
+percentile: 73
+
+## rife
+
+### telix
+
+percentile: 84
+
+## rigg
+
+### telix
+
+percentile: 27
+
+## righ
+
+### telix
+
+percentile: 54
+
+## rigs
+
+### telix
+
+percentile: 76
+
+## rigt
+
+### telix
+
+percentile: 68
+
+## riht
+
+### telix
+
+percentile: 63
+
+## riis
+
+### telix
+
+percentile: 43
+
+## rild
+
+### telix
+
+percentile: 68
+
+## rile
+
+### telix
+
+percentile: 89
+
+## rima
+
+### telix
+
+percentile: 88
+
+## rims
+
+### telix
+
+percentile: 76
+
+## rind
+
+### telix
+
+percentile: 68
+
+## ripa
+
+### telix
+
+percentile: 88
+
+## ripp
+
+### telix
+
+percentile: 27
+
+## riye
+
+### telix
+
+percentile: 84
+
+## riyi
+
+### telix
+
+percentile: 84
+
+## roat
+
+### telix
+
+percentile: 66
+
+## roch
+
+### telix
+
+percentile: 54
+
+## roda
+
+### telix
+
+percentile: 88
+
+## rodg
+
+### telix
+
+percentile: 61
+
+## rodi
+
+### telix
+
+percentile: 88
+
+## rohe
+
+### telix
+
+percentile: 84
+
+## rohm
+
+### telix
+
+percentile: 54
+
+## rohr
+
+### telix
+
+percentile: 63
+
+## roke
+
+### telix
+
+percentile: 76
+
+## roly
+
+### telix
+
+percentile: 63
+
+## roms
+
+### telix
+
+percentile: 76
+
+## ronk
+
+### telix
+
+percentile: 46
+
+## rono
+
+### telix
+
+percentile: 89
+
+## ront
+
+### telix
+
+percentile: 73
+
+## rood
+
+### telix
+
+percentile: 25
+
+## roos
+
+### telix
+
+percentile: 43
+
+## ropa
+
+### telix
+
+percentile: 88
+
+## rotc
+
+### telix
+
+percentile: 68
+
+## rots
+
+### telix
+
+percentile: 80
+
+## rotu
+
+### telix
+
+percentile: 88
+
+## roun
+
+### telix
+
+percentile: 58
+
+## rout
+
+### telix
+
+percentile: 58
+
+## rowf
+
+### telix
+
+percentile: 46
+
+## rowr
+
+### telix
+
+percentile: 63
+
+## royd
+
+### telix
+
+percentile: 54
+
+## rozi
+
+### telix
+
+percentile: 76
+
+## rozz
+
+### telix
+
+percentile: 14
+
+## rpgs
+
+### telix
+
+percentile: 3
+
+## rpms
+
+### telix
+
+percentile: 3
+
+## rrgh
+
+### telix
+
+percentile: 1
+
+## rrow
+
+### telix
+
+percentile: 22
+
+## rsvp
+
+### telix
+
+percentile: 2
+
+## rubs
+
+### telix
+
+percentile: 71
+
+## ruda
+
+### telix
+
+percentile: 83
+
+## rudd
+
+### telix
+
+percentile: 22
+
+## ruel
+
+### telix
+
+percentile: 58
+
+## rues
+
+### telix
+
+percentile: 68
+
+## rufe
+
+### telix
+
+percentile: 79
+
+## rugs
+
+### telix
+
+percentile: 94
+meaning: Thảm (số nhiều)
+
+## ruhi
+
+### telix
+
+percentile: 79
+
+## ruhr
+
+### telix
+
+percentile: 54
+
+## rula
+
+### telix
+
+percentile: 88
+
+## rump
+
+### telix
+
+percentile: 52
+
+## rums
+
+### telix
+
+percentile: 71
+
+## runt
+
+### telix
+
+percentile: 68
+
+## ruqi
+
+### telix
+
+percentile: 71
+
+## rusi
+
+### telix
+
+percentile: 88
+
+## ruso
+
+### telix
+
+percentile: 88
+
+## rusy
+
+### telix
+
+percentile: 54
+
+## ruts
+
+### telix
+
+percentile: 76
+
+## rutu
+
+### telix
+
+percentile: 83
+
+## ruud
+
+### telix
+
+percentile: 17
+
+## ruwu
+
+### telix
+
+percentile: 73
+
+## ruye
+
+### telix
+
+percentile: 79
+
+## ryce
+
+### telix
+
+percentile: 6
+
+## ryma
+
+### telix
+
+percentile: 6
+
+## ryul
+
+### telix
+
+percentile: 41
+
+## rzmi
+
+### telix
+
+percentile: 4

@@ -1,12 +1,67 @@
 # 3-letter @muse.ai — J (10)
 
-jaq telix:99 | Tên riêng Jaq
-jeh telix:98 | Tên riêng Jeh
-jep telix:99 | Tên riêng Jep
-jih telix:98 | Tên riêng Jih
-jip telix:99 | Đọc như "jeep" biến thể
-jlb telix:26
-jmo telix:90
-jrn telix:33
-jsa telix:90
-juh telix:98 | Âm đọc dễ, kiểu tên riêng
+## jaq
+
+### telix
+
+percentile: 99
+meaning: Tên riêng Jaq
+
+## jeh
+
+### telix
+
+percentile: 98
+meaning: Tên riêng Jeh
+
+## jep
+
+### telix
+
+percentile: 99
+meaning: Tên riêng Jep
+
+## jih
+
+### telix
+
+percentile: 98
+meaning: Tên riêng Jih
+
+## jip
+
+### telix
+
+percentile: 99
+meaning: Đọc như "jeep" biến thể
+
+## jlb
+
+### telix
+
+percentile: 26
+
+## jmo
+
+### telix
+
+percentile: 90
+
+## jrn
+
+### telix
+
+percentile: 33
+
+## jsa
+
+### telix
+
+percentile: 90
+
+## juh
+
+### telix
+
+percentile: 98
+meaning: Âm đọc dễ, kiểu tên riêng

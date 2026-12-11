@@ -1,21 +1,116 @@
 # 3-letter @muse.ai — T (19)
 
-tbe telix:93
-tbi telix:93
-tbm telix:50
-tbo telix:93
-tcu telix:91
-tdf telix:41
-tdi telix:93
-tdy telix:41
-tgv telix:41
-thw telix:35
-tje telix:90
-tld telix:59
-tle telix:94
-tmj telix:28
-tne telix:94
-toq telix:97
-tsv telix:52
-tua telix:99 | Tên riêng Tua; tiếng Bồ Đào Nha: của bạn
-tup telix:97
+## tbe
+
+### telix
+
+percentile: 93
+
+## tbi
+
+### telix
+
+percentile: 93
+
+## tbm
+
+### telix
+
+percentile: 50
+
+## tbo
+
+### telix
+
+percentile: 93
+
+## tcu
+
+### telix
+
+percentile: 91
+
+## tdf
+
+### telix
+
+percentile: 41
+
+## tdi
+
+### telix
+
+percentile: 93
+
+## tdy
+
+### telix
+
+percentile: 41
+
+## tgv
+
+### telix
+
+percentile: 41
+
+## thw
+
+### telix
+
+percentile: 35
+
+## tje
+
+### telix
+
+percentile: 90
+
+## tld
+
+### telix
+
+percentile: 59
+
+## tle
+
+### telix
+
+percentile: 94
+
+## tmj
+
+### telix
+
+percentile: 28
+
+## tne
+
+### telix
+
+percentile: 94
+
+## toq
+
+### telix
+
+percentile: 97
+
+## tsv
+
+### telix
+
+percentile: 52
+
+## tua
+
+### telix
+
+percentile: 99
+meaning: Tên riêng Tua; tiếng Bồ Đào Nha: của bạn
+
+## tup
+
+### telix
+
+percentile: 97

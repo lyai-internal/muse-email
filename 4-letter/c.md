@@ -1,162 +1,966 @@
 # 4-letter @muse.ai — C (160)
 
-caan telix:24
-cabe telix:81
-cabs telix:69
-cace telix:81
-cack telix:28
-cada telix:81
-cads telix:69
-cady telix:42
-caen telix:56
-caid telix:47
-cair telix:56
-caja telix:69
-caje telix:69
-caki telix:69
-cama telix:81
-camo telix:81
-cana telix:85
-cang telix:60
-cann telix:32
-capa telix:81
-capp telix:21
-carb telix:94 | Tinh bột (carb); bộ chế hoà khí
-carn telix:66
-carv telix:53
-caso telix:85
-caul telix:47
-caus telix:60
-caws telix:64
-caxi telix:69
-cayo telix:78
-caza telix:69
-cbgb telix:2
-ccan telix:20
-ccpd telix:1
-cdos telix:60
-cebu telix:77
-cede telix:81
-cege telix:81
-ceil telix:56
-ceja telix:69
-ceku telix:61
-celt telix:66
-cena telix:85
-cenk telix:35
-cent telix:97 | Xu (cent); phần trăm (percent)
-ceos telix:66
-cept telix:60
-ceri telix:85
-cess telix:44
-ceti telix:86
-ceto telix:86
-ceyi telix:78
-chav telix:26
-chaw telix:26
-chbb telix:1
-chce telix:5
-chdf telix:1
-ched telix:31
-chek telix:18
-chep telix:31
-chew telix:26
-chig telix:31
-chis telix:53
-choe telix:12
-chor telix:39
-chos telix:53
-chul telix:31
-chuo telix:11
-chut telix:31
-ciai telix:11
-cida telix:81
-cier telix:56
-cifu telix:73
-cigs telix:69
-cigu telix:77
-ciju telix:61
-cili telix:86
-cill telix:32
-cima telix:81
-ciqi telix:69
-ciqu telix:61
-ciru telix:81
-cite telix:96 | Trích dẫn
-cixu telix:61
-cker telix:26
-clad telix:47
-clag telix:47
-clew telix:39
-clog telix:47
-clop telix:47
-clos telix:67
-clow telix:39
-cluj telix:21
-clum telix:37
-cmct telix:2
-cmdr telix:2
-cmon telix:47
-cnow telix:39
-cnst telix:3
-coax telix:26
-cobe telix:81
-cobs telix:69
-cocq telix:28
-codo telix:81
-coed telix:47
-coff telix:17
-cogs telix:69
-cohn telix:53
-coho telix:78
-coif telix:39
-coil telix:56
-colm telix:60
-comf telix:42
-cond telix:60
-conk telix:35
-coos telix:32
-coot telix:24
-copi telix:81
-cord telix:95 | Dây, cáp
-corr telix:32
-cosl telix:67
-cote telix:86
-cots telix:74
-coud telix:37
-coug telix:37
-coul telix:47
-coun telix:47
-cour telix:47
-cous telix:60
-cowl telix:53
-cpic telix:37
-cpsu telix:5
-craw telix:39
-cric telix:47
-crip telix:47
-crit telix:56
-crni telix:8
-cros telix:67
-crue telix:12
-crys telix:3
-csru telix:6
-ctoc telix:47
-ctor telix:56
-cuan telix:47
-cued telix:37
-cues telix:60
-cuke telix:61
-culd telix:50
-cull telix:26
-cuma telix:77
-cume telix:77
-curd telix:51
-curs telix:69
-cush telix:42
-cusp telix:51
-cuss telix:35
-cusu telix:77
-cuts telix:96 | Cắt; vết cắt; cắt giảm
-cuye telix:73
-cyst telix:2
+## caan
+
+### telix
+
+percentile: 24
+
+## cabe
+
+### telix
+
+percentile: 81
+
+## cabs
+
+### telix
+
+percentile: 69
+
+## cace
+
+### telix
+
+percentile: 81
+
+## cack
+
+### telix
+
+percentile: 28
+
+## cada
+
+### telix
+
+percentile: 81
+
+## cads
+
+### telix
+
+percentile: 69
+
+## cady
+
+### telix
+
+percentile: 42
+
+## caen
+
+### telix
+
+percentile: 56
+
+## caid
+
+### telix
+
+percentile: 47
+
+## cair
+
+### telix
+
+percentile: 56
+
+## caja
+
+### telix
+
+percentile: 69
+
+## caje
+
+### telix
+
+percentile: 69
+
+## caki
+
+### telix
+
+percentile: 69
+
+## cama
+
+### telix
+
+percentile: 81
+
+## camo
+
+### telix
+
+percentile: 81
+
+## cana
+
+### telix
+
+percentile: 85
+
+## cang
+
+### telix
+
+percentile: 60
+
+## cann
+
+### telix
+
+percentile: 32
+
+## capa
+
+### telix
+
+percentile: 81
+
+## capp
+
+### telix
+
+percentile: 21
+
+## carb
+
+### telix
+
+percentile: 94
+meaning: Tinh bột (carb); bộ chế hoà khí
+
+## carn
+
+### telix
+
+percentile: 66
+
+## carv
+
+### telix
+
+percentile: 53
+
+## caso
+
+### telix
+
+percentile: 85
+
+## caul
+
+### telix
+
+percentile: 47
+
+## caus
+
+### telix
+
+percentile: 60
+
+## caws
+
+### telix
+
+percentile: 64
+
+## caxi
+
+### telix
+
+percentile: 69
+
+## cayo
+
+### telix
+
+percentile: 78
+
+## caza
+
+### telix
+
+percentile: 69
+
+## cbgb
+
+### telix
+
+percentile: 2
+
+## ccan
+
+### telix
+
+percentile: 20
+
+## ccpd
+
+### telix
+
+percentile: 1
+
+## cdos
+
+### telix
+
+percentile: 60
+
+## cebu
+
+### telix
+
+percentile: 77
+
+## cede
+
+### telix
+
+percentile: 81
+
+## cege
+
+### telix
+
+percentile: 81
+
+## ceil
+
+### telix
+
+percentile: 56
+
+## ceja
+
+### telix
+
+percentile: 69
+
+## ceku
+
+### telix
+
+percentile: 61
+
+## celt
+
+### telix
+
+percentile: 66
+
+## cena
+
+### telix
+
+percentile: 85
+
+## cenk
+
+### telix
+
+percentile: 35
+
+## cent
+
+### telix
+
+percentile: 97
+meaning: Xu (cent); phần trăm (percent)
+
+## ceos
+
+### telix
+
+percentile: 66
+
+## cept
+
+### telix
+
+percentile: 60
+
+## ceri
+
+### telix
+
+percentile: 85
+
+## cess
+
+### telix
+
+percentile: 44
+
+## ceti
+
+### telix
+
+percentile: 86
+
+## ceto
+
+### telix
+
+percentile: 86
+
+## ceyi
+
+### telix
+
+percentile: 78
+
+## chav
+
+### telix
+
+percentile: 26
+
+## chaw
+
+### telix
+
+percentile: 26
+
+## chbb
+
+### telix
+
+percentile: 1
+
+## chce
+
+### telix
+
+percentile: 5
+
+## chdf
+
+### telix
+
+percentile: 1
+
+## ched
+
+### telix
+
+percentile: 31
+
+## chek
+
+### telix
+
+percentile: 18
+
+## chep
+
+### telix
+
+percentile: 31
+
+## chew
+
+### telix
+
+percentile: 26
+
+## chig
+
+### telix
+
+percentile: 31
+
+## chis
+
+### telix
+
+percentile: 53
+
+## choe
+
+### telix
+
+percentile: 12
+
+## chor
+
+### telix
+
+percentile: 39
+
+## chos
+
+### telix
+
+percentile: 53
+
+## chul
+
+### telix
+
+percentile: 31
+
+## chuo
+
+### telix
+
+percentile: 11
+
+## chut
+
+### telix
+
+percentile: 31
+
+## ciai
+
+### telix
+
+percentile: 11
+
+## cida
+
+### telix
+
+percentile: 81
+
+## cier
+
+### telix
+
+percentile: 56
+
+## cifu
+
+### telix
+
+percentile: 73
+
+## cigs
+
+### telix
+
+percentile: 69
+
+## cigu
+
+### telix
+
+percentile: 77
+
+## ciju
+
+### telix
+
+percentile: 61
+
+## cili
+
+### telix
+
+percentile: 86
+
+## cill
+
+### telix
+
+percentile: 32
+
+## cima
+
+### telix
+
+percentile: 81
+
+## ciqi
+
+### telix
+
+percentile: 69
+
+## ciqu
+
+### telix
+
+percentile: 61
+
+## ciru
+
+### telix
+
+percentile: 81
+
+## cite
+
+### telix
+
+percentile: 96
+meaning: Trích dẫn
+
+## cixu
+
+### telix
+
+percentile: 61
+
+## cker
+
+### telix
+
+percentile: 26
+
+## clad
+
+### telix
+
+percentile: 47
+
+## clag
+
+### telix
+
+percentile: 47
+
+## clew
+
+### telix
+
+percentile: 39
+
+## clog
+
+### telix
+
+percentile: 47
+
+## clop
+
+### telix
+
+percentile: 47
+
+## clos
+
+### telix
+
+percentile: 67
+
+## clow
+
+### telix
+
+percentile: 39
+
+## cluj
+
+### telix
+
+percentile: 21
+
+## clum
+
+### telix
+
+percentile: 37
+
+## cmct
+
+### telix
+
+percentile: 2
+
+## cmdr
+
+### telix
+
+percentile: 2
+
+## cmon
+
+### telix
+
+percentile: 47
+
+## cnow
+
+### telix
+
+percentile: 39
+
+## cnst
+
+### telix
+
+percentile: 3
+
+## coax
+
+### telix
+
+percentile: 26
+
+## cobe
+
+### telix
+
+percentile: 81
+
+## cobs
+
+### telix
+
+percentile: 69
+
+## cocq
+
+### telix
+
+percentile: 28
+
+## codo
+
+### telix
+
+percentile: 81
+
+## coed
+
+### telix
+
+percentile: 47
+
+## coff
+
+### telix
+
+percentile: 17
+
+## cogs
+
+### telix
+
+percentile: 69
+
+## cohn
+
+### telix
+
+percentile: 53
+
+## coho
+
+### telix
+
+percentile: 78
+
+## coif
+
+### telix
+
+percentile: 39
+
+## coil
+
+### telix
+
+percentile: 56
+
+## colm
+
+### telix
+
+percentile: 60
+
+## comf
+
+### telix
+
+percentile: 42
+
+## cond
+
+### telix
+
+percentile: 60
+
+## conk
+
+### telix
+
+percentile: 35
+
+## coos
+
+### telix
+
+percentile: 32
+
+## coot
+
+### telix
+
+percentile: 24
+
+## copi
+
+### telix
+
+percentile: 81
+
+## cord
+
+### telix
+
+percentile: 95
+meaning: Dây, cáp
+
+## corr
+
+### telix
+
+percentile: 32
+
+## cosl
+
+### telix
+
+percentile: 67
+
+## cote
+
+### telix
+
+percentile: 86
+
+## cots
+
+### telix
+
+percentile: 74
+
+## coud
+
+### telix
+
+percentile: 37
+
+## coug
+
+### telix
+
+percentile: 37
+
+## coul
+
+### telix
+
+percentile: 47
+
+## coun
+
+### telix
+
+percentile: 47
+
+## cour
+
+### telix
+
+percentile: 47
+
+## cous
+
+### telix
+
+percentile: 60
+
+## cowl
+
+### telix
+
+percentile: 53
+
+## cpic
+
+### telix
+
+percentile: 37
+
+## cpsu
+
+### telix
+
+percentile: 5
+
+## craw
+
+### telix
+
+percentile: 39
+
+## cric
+
+### telix
+
+percentile: 47
+
+## crip
+
+### telix
+
+percentile: 47
+
+## crit
+
+### telix
+
+percentile: 56
+
+## crni
+
+### telix
+
+percentile: 8
+
+## cros
+
+### telix
+
+percentile: 67
+
+## crue
+
+### telix
+
+percentile: 12
+
+## crys
+
+### telix
+
+percentile: 3
+
+## csru
+
+### telix
+
+percentile: 6
+
+## ctoc
+
+### telix
+
+percentile: 47
+
+## ctor
+
+### telix
+
+percentile: 56
+
+## cuan
+
+### telix
+
+percentile: 47
+
+## cued
+
+### telix
+
+percentile: 37
+
+## cues
+
+### telix
+
+percentile: 60
+
+## cuke
+
+### telix
+
+percentile: 61
+
+## culd
+
+### telix
+
+percentile: 50
+
+## cull
+
+### telix
+
+percentile: 26
+
+## cuma
+
+### telix
+
+percentile: 77
+
+## cume
+
+### telix
+
+percentile: 77
+
+## curd
+
+### telix
+
+percentile: 51
+
+## curs
+
+### telix
+
+percentile: 69
+
+## cush
+
+### telix
+
+percentile: 42
+
+## cusp
+
+### telix
+
+percentile: 51
+
+## cuss
+
+### telix
+
+percentile: 35
+
+## cusu
+
+### telix
+
+percentile: 77
+
+## cuts
+
+### telix
+
+percentile: 96
+meaning: Cắt; vết cắt; cắt giảm
+
+## cuye
+
+### telix
+
+percentile: 73
+
+## cyst
+
+### telix
+
+percentile: 2

@@ -1,112 +1,663 @@
 # 4-letter @muse.ai — J (110)
 
-jaap telix:15
-jabs telix:48
-jaeu telix:6
-jaha telix:64
-jahe telix:64
-jahn telix:30
-jaku telix:38
-jale telix:74
-jami telix:70
-jams telix:48
-jank telix:20
-jano telix:74
-jape telix:70
-japp telix:15
-jare telix:74
-jari telix:74
-jarl telix:45
-jaro telix:74
-jate telix:74
-jatt telix:20
-jaxi telix:48
-jayo telix:64
-jcdr telix:1
-jdog telix:21
-jeab telix:26
-jeer telix:16
-jees telix:20
-jega telix:70
-jela telix:74
-jeom telix:26
-jest telix:45
-jeux telix:15
-jews telix:90 | Người Do Thái (số nhiều)
-jewy telix:20
-jiah telix:23
-jiau telix:6
-jibe telix:70
-jibi telix:70
-jibu telix:62
-jice telix:70
-jicu telix:62
-jidi telix:70
-jieb telix:26
-jifa telix:64
-jifu telix:55
-jiha telix:64
-jiho telix:64
-jiku telix:38
-jilt telix:45
-jima telix:70
-jipe telix:70
-jipu telix:62
-jiqu telix:38
-jisi telix:74
-jist telix:45
-jite telix:74
-jizi telix:48
-jizu telix:38
-joad telix:26
-joax telix:17
-jobe telix:70
-jodl telix:36
-joep telix:26
-joff telix:14
-jogi telix:70
-jogo telix:70
-jogs telix:48
-johs telix:40
-joja telix:49
-jola telix:74
-jool telix:16
-joom telix:15
-joop telix:15
-jora telix:74
-jorg telix:36
-josi telix:74
-jost telix:45
-joue telix:6
-jour telix:26
-jova telix:64
-jowl telix:30
-joza telix:49
-jroc telix:26
-jsoc telix:26
-jtro telix:5
-juat telix:26
-jube telix:62
-juca telix:62
-judt telix:29
-judu telix:54
-jued telix:21
-juge telix:62
-jugs telix:38
-juha telix:55
-juhi telix:56
-juhu telix:45
-juit telix:27
-juke telix:38
-jumo telix:62
-junk telix:90 | Đồ bỏ đi, rác; thư rác
-jupa telix:62
-jupp telix:15
-jure telix:70
-juro telix:70
-jusy telix:24
-jute telix:70
-juts telix:49
-juvy telix:17
-juzo telix:38
-juzu telix:30
+## jaap
+
+### telix
+
+percentile: 15
+
+## jabs
+
+### telix
+
+percentile: 48
+
+## jaeu
+
+### telix
+
+percentile: 6
+
+## jaha
+
+### telix
+
+percentile: 64
+
+## jahe
+
+### telix
+
+percentile: 64
+
+## jahn
+
+### telix
+
+percentile: 30
+
+## jaku
+
+### telix
+
+percentile: 38
+
+## jale
+
+### telix
+
+percentile: 74
+
+## jami
+
+### telix
+
+percentile: 70
+
+## jams
+
+### telix
+
+percentile: 48
+
+## jank
+
+### telix
+
+percentile: 20
+
+## jano
+
+### telix
+
+percentile: 74
+
+## jape
+
+### telix
+
+percentile: 70
+
+## japp
+
+### telix
+
+percentile: 15
+
+## jare
+
+### telix
+
+percentile: 74
+
+## jari
+
+### telix
+
+percentile: 74
+
+## jarl
+
+### telix
+
+percentile: 45
+
+## jaro
+
+### telix
+
+percentile: 74
+
+## jate
+
+### telix
+
+percentile: 74
+
+## jatt
+
+### telix
+
+percentile: 20
+
+## jaxi
+
+### telix
+
+percentile: 48
+
+## jayo
+
+### telix
+
+percentile: 64
+
+## jcdr
+
+### telix
+
+percentile: 1
+
+## jdog
+
+### telix
+
+percentile: 21
+
+## jeab
+
+### telix
+
+percentile: 26
+
+## jeer
+
+### telix
+
+percentile: 16
+
+## jees
+
+### telix
+
+percentile: 20
+
+## jega
+
+### telix
+
+percentile: 70
+
+## jela
+
+### telix
+
+percentile: 74
+
+## jeom
+
+### telix
+
+percentile: 26
+
+## jest
+
+### telix
+
+percentile: 45
+
+## jeux
+
+### telix
+
+percentile: 15
+
+## jews
+
+### telix
+
+percentile: 90
+meaning: Người Do Thái (số nhiều)
+
+## jewy
+
+### telix
+
+percentile: 20
+
+## jiah
+
+### telix
+
+percentile: 23
+
+## jiau
+
+### telix
+
+percentile: 6
+
+## jibe
+
+### telix
+
+percentile: 70
+
+## jibi
+
+### telix
+
+percentile: 70
+
+## jibu
+
+### telix
+
+percentile: 62
+
+## jice
+
+### telix
+
+percentile: 70
+
+## jicu
+
+### telix
+
+percentile: 62
+
+## jidi
+
+### telix
+
+percentile: 70
+
+## jieb
+
+### telix
+
+percentile: 26
+
+## jifa
+
+### telix
+
+percentile: 64
+
+## jifu
+
+### telix
+
+percentile: 55
+
+## jiha
+
+### telix
+
+percentile: 64
+
+## jiho
+
+### telix
+
+percentile: 64
+
+## jiku
+
+### telix
+
+percentile: 38
+
+## jilt
+
+### telix
+
+percentile: 45
+
+## jima
+
+### telix
+
+percentile: 70
+
+## jipe
+
+### telix
+
+percentile: 70
+
+## jipu
+
+### telix
+
+percentile: 62
+
+## jiqu
+
+### telix
+
+percentile: 38
+
+## jisi
+
+### telix
+
+percentile: 74
+
+## jist
+
+### telix
+
+percentile: 45
+
+## jite
+
+### telix
+
+percentile: 74
+
+## jizi
+
+### telix
+
+percentile: 48
+
+## jizu
+
+### telix
+
+percentile: 38
+
+## joad
+
+### telix
+
+percentile: 26
+
+## joax
+
+### telix
+
+percentile: 17
+
+## jobe
+
+### telix
+
+percentile: 70
+
+## jodl
+
+### telix
+
+percentile: 36
+
+## joep
+
+### telix
+
+percentile: 26
+
+## joff
+
+### telix
+
+percentile: 14
+
+## jogi
+
+### telix
+
+percentile: 70
+
+## jogo
+
+### telix
+
+percentile: 70
+
+## jogs
+
+### telix
+
+percentile: 48
+
+## johs
+
+### telix
+
+percentile: 40
+
+## joja
+
+### telix
+
+percentile: 49
+
+## jola
+
+### telix
+
+percentile: 74
+
+## jool
+
+### telix
+
+percentile: 16
+
+## joom
+
+### telix
+
+percentile: 15
+
+## joop
+
+### telix
+
+percentile: 15
+
+## jora
+
+### telix
+
+percentile: 74
+
+## jorg
+
+### telix
+
+percentile: 36
+
+## josi
+
+### telix
+
+percentile: 74
+
+## jost
+
+### telix
+
+percentile: 45
+
+## joue
+
+### telix
+
+percentile: 6
+
+## jour
+
+### telix
+
+percentile: 26
+
+## jova
+
+### telix
+
+percentile: 64
+
+## jowl
+
+### telix
+
+percentile: 30
+
+## joza
+
+### telix
+
+percentile: 49
+
+## jroc
+
+### telix
+
+percentile: 26
+
+## jsoc
+
+### telix
+
+percentile: 26
+
+## jtro
+
+### telix
+
+percentile: 5
+
+## juat
+
+### telix
+
+percentile: 26
+
+## jube
+
+### telix
+
+percentile: 62
+
+## juca
+
+### telix
+
+percentile: 62
+
+## judt
+
+### telix
+
+percentile: 29
+
+## judu
+
+### telix
+
+percentile: 54
+
+## jued
+
+### telix
+
+percentile: 21
+
+## juge
+
+### telix
+
+percentile: 62
+
+## jugs
+
+### telix
+
+percentile: 38
+
+## juha
+
+### telix
+
+percentile: 55
+
+## juhi
+
+### telix
+
+percentile: 56
+
+## juhu
+
+### telix
+
+percentile: 45
+
+## juit
+
+### telix
+
+percentile: 27
+
+## juke
+
+### telix
+
+percentile: 38
+
+## jumo
+
+### telix
+
+percentile: 62
+
+## junk
+
+### telix
+
+percentile: 90
+meaning: Đồ bỏ đi, rác; thư rác
+
+## jupa
+
+### telix
+
+percentile: 62
+
+## jupp
+
+### telix
+
+percentile: 15
+
+## jure
+
+### telix
+
+percentile: 70
+
+## juro
+
+### telix
+
+percentile: 70
+
+## jusy
+
+### telix
+
+percentile: 24
+
+## jute
+
+### telix
+
+percentile: 70
+
+## juts
+
+### telix
+
+percentile: 49
+
+## juvy
+
+### telix
+
+percentile: 17
+
+## juzo
+
+### telix
+
+percentile: 38
+
+## juzu
+
+### telix
+
+percentile: 30

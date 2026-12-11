@@ -1,159 +1,948 @@
 # 4-letter @muse.ai — W (157)
 
-waah telix:16
-waal telix:22
-wabe telix:80
-waco telix:80
-wadi telix:80
-wads telix:65
-waen telix:52
-waer telix:52
-waew telix:35
-waft telix:46
-waga telix:80
-wahb telix:37
-wahl telix:46
-waht telix:46
-waif telix:35
-wain telix:52
-walz telix:30
-wana telix:85
-wari telix:85
-warr telix:29
-wars telix:96 | Chiến tranh (số nhiều)
-wart telix:63
-waru telix:80
-wary telix:46
-wasn telix:63
-wass telix:39
-wast telix:63
-wath telix:46
-wawk telix:21
-waxi telix:65
-waxy telix:21
-wayl telix:46
-wbat telix:41
-wead telix:41
-wean telix:52
-wear telix:96 | Mặc, đeo; đồ mặc
-weds telix:65
-weel telix:22
-ween telix:22
-weet telix:22
-wegg telix:19
-weir telix:53
-weld telix:55
-weli telix:85
-welk telix:30
-welp telix:55
-welt telix:63
-wept telix:55
-were telix:98 | Đã là / đã ở (quá khứ của be)
-wery telix:46
-wesa telix:85
-wess telix:39
-weta telix:85
-wets telix:72
-weve telix:76
-weyy telix:16
-wgbh telix:1
-whaa telix:6
-whah telix:23
-whap telix:28
-whas telix:46
-whay telix:23
-wher telix:35
-whet telix:35
-whew telix:23
-whig telix:28
-whir telix:35
-whoa telix:11
-whol telix:35
-whop telix:28
-whow telix:23
-whrt telix:2
-whup telix:22
-whut telix:28
-whyi telix:4
-whyl telix:1
-whys telix:2
-wich telix:37
-wide telix:97 | Rộng
-wiee telix:5
-wigs telix:65
-wiii telix:1
-wiil telix:22
-wilf telix:46
-wilk telix:30
-wipe telix:80
-wird telix:55
-wirt telix:63
-wiry telix:46
-wist telix:63
-wive telix:76
-wlll telix:0
-wlth telix:2
-wlvu telix:4
-wman telix:41
-wmap telix:32
-wmds telix:3
-woci telix:80
-woda telix:80
-woen telix:53
-woer telix:53
-woes telix:63
-wofa telix:76
-woge telix:80
-wogs telix:65
-wohl telix:46
-woji telix:65
-woju telix:56
-woli telix:85
-woll telix:29
-wolu telix:80
-womi telix:80
-womp telix:44
-wona telix:85
-wond telix:55
-wons telix:72
-wooh telix:16
-woon telix:22
-woos telix:29
-woqi telix:65
-woqu telix:56
-wore telix:85
-worl telix:63
-worn telix:91 | Đã mòn, đã mặc
-worr telix:29
-wort telix:63
-woru telix:80
-wory telix:46
-wosi telix:85
-woud telix:32
-woul telix:41
-wove telix:77
-woxi telix:65
-wozu telix:56
-writ telix:53
-wrng telix:2
-wrnt telix:3
-wuci telix:74
-wuer telix:41
-wuhe telix:72
-wuju telix:46
-wuke telix:56
-wuld telix:44
-wulf telix:37
-wunu telix:74
-wusi telix:80
-wuss telix:30
-wust telix:55
-wwas telix:20
-wwho telix:3
-wwhy telix:0
-wwii telix:4
-wwwe telix:0
-wyck telix:1
-wyke telix:3
-wyld telix:2
-wyms telix:2
+## waah
+
+### telix
+
+percentile: 16
+
+## waal
+
+### telix
+
+percentile: 22
+
+## wabe
+
+### telix
+
+percentile: 80
+
+## waco
+
+### telix
+
+percentile: 80
+
+## wadi
+
+### telix
+
+percentile: 80
+
+## wads
+
+### telix
+
+percentile: 65
+
+## waen
+
+### telix
+
+percentile: 52
+
+## waer
+
+### telix
+
+percentile: 52
+
+## waew
+
+### telix
+
+percentile: 35
+
+## waft
+
+### telix
+
+percentile: 46
+
+## waga
+
+### telix
+
+percentile: 80
+
+## wahb
+
+### telix
+
+percentile: 37
+
+## wahl
+
+### telix
+
+percentile: 46
+
+## waht
+
+### telix
+
+percentile: 46
+
+## waif
+
+### telix
+
+percentile: 35
+
+## wain
+
+### telix
+
+percentile: 52
+
+## walz
+
+### telix
+
+percentile: 30
+
+## wana
+
+### telix
+
+percentile: 85
+
+## wari
+
+### telix
+
+percentile: 85
+
+## warr
+
+### telix
+
+percentile: 29
+
+## wars
+
+### telix
+
+percentile: 96
+meaning: Chiến tranh (số nhiều)
+
+## wart
+
+### telix
+
+percentile: 63
+
+## waru
+
+### telix
+
+percentile: 80
+
+## wary
+
+### telix
+
+percentile: 46
+
+## wasn
+
+### telix
+
+percentile: 63
+
+## wass
+
+### telix
+
+percentile: 39
+
+## wast
+
+### telix
+
+percentile: 63
+
+## wath
+
+### telix
+
+percentile: 46
+
+## wawk
+
+### telix
+
+percentile: 21
+
+## waxi
+
+### telix
+
+percentile: 65
+
+## waxy
+
+### telix
+
+percentile: 21
+
+## wayl
+
+### telix
+
+percentile: 46
+
+## wbat
+
+### telix
+
+percentile: 41
+
+## wead
+
+### telix
+
+percentile: 41
+
+## wean
+
+### telix
+
+percentile: 52
+
+## wear
+
+### telix
+
+percentile: 96
+meaning: Mặc, đeo; đồ mặc
+
+## weds
+
+### telix
+
+percentile: 65
+
+## weel
+
+### telix
+
+percentile: 22
+
+## ween
+
+### telix
+
+percentile: 22
+
+## weet
+
+### telix
+
+percentile: 22
+
+## wegg
+
+### telix
+
+percentile: 19
+
+## weir
+
+### telix
+
+percentile: 53
+
+## weld
+
+### telix
+
+percentile: 55
+
+## weli
+
+### telix
+
+percentile: 85
+
+## welk
+
+### telix
+
+percentile: 30
+
+## welp
+
+### telix
+
+percentile: 55
+
+## welt
+
+### telix
+
+percentile: 63
+
+## wept
+
+### telix
+
+percentile: 55
+
+## were
+
+### telix
+
+percentile: 98
+meaning: Đã là / đã ở (quá khứ của be)
+
+## wery
+
+### telix
+
+percentile: 46
+
+## wesa
+
+### telix
+
+percentile: 85
+
+## wess
+
+### telix
+
+percentile: 39
+
+## weta
+
+### telix
+
+percentile: 85
+
+## wets
+
+### telix
+
+percentile: 72
+
+## weve
+
+### telix
+
+percentile: 76
+
+## weyy
+
+### telix
+
+percentile: 16
+
+## wgbh
+
+### telix
+
+percentile: 1
+
+## whaa
+
+### telix
+
+percentile: 6
+
+## whah
+
+### telix
+
+percentile: 23
+
+## whap
+
+### telix
+
+percentile: 28
+
+## whas
+
+### telix
+
+percentile: 46
+
+## whay
+
+### telix
+
+percentile: 23
+
+## wher
+
+### telix
+
+percentile: 35
+
+## whet
+
+### telix
+
+percentile: 35
+
+## whew
+
+### telix
+
+percentile: 23
+
+## whig
+
+### telix
+
+percentile: 28
+
+## whir
+
+### telix
+
+percentile: 35
+
+## whoa
+
+### telix
+
+percentile: 11
+
+## whol
+
+### telix
+
+percentile: 35
+
+## whop
+
+### telix
+
+percentile: 28
+
+## whow
+
+### telix
+
+percentile: 23
+
+## whrt
+
+### telix
+
+percentile: 2
+
+## whup
+
+### telix
+
+percentile: 22
+
+## whut
+
+### telix
+
+percentile: 28
+
+## whyi
+
+### telix
+
+percentile: 4
+
+## whyl
+
+### telix
+
+percentile: 1
+
+## whys
+
+### telix
+
+percentile: 2
+
+## wich
+
+### telix
+
+percentile: 37
+
+## wide
+
+### telix
+
+percentile: 97
+meaning: Rộng
+
+## wiee
+
+### telix
+
+percentile: 5
+
+## wigs
+
+### telix
+
+percentile: 65
+
+## wiii
+
+### telix
+
+percentile: 1
+
+## wiil
+
+### telix
+
+percentile: 22
+
+## wilf
+
+### telix
+
+percentile: 46
+
+## wilk
+
+### telix
+
+percentile: 30
+
+## wipe
+
+### telix
+
+percentile: 80
+
+## wird
+
+### telix
+
+percentile: 55
+
+## wirt
+
+### telix
+
+percentile: 63
+
+## wiry
+
+### telix
+
+percentile: 46
+
+## wist
+
+### telix
+
+percentile: 63
+
+## wive
+
+### telix
+
+percentile: 76
+
+## wlll
+
+### telix
+
+percentile: 0
+
+## wlth
+
+### telix
+
+percentile: 2
+
+## wlvu
+
+### telix
+
+percentile: 4
+
+## wman
+
+### telix
+
+percentile: 41
+
+## wmap
+
+### telix
+
+percentile: 32
+
+## wmds
+
+### telix
+
+percentile: 3
+
+## woci
+
+### telix
+
+percentile: 80
+
+## woda
+
+### telix
+
+percentile: 80
+
+## woen
+
+### telix
+
+percentile: 53
+
+## woer
+
+### telix
+
+percentile: 53
+
+## woes
+
+### telix
+
+percentile: 63
+
+## wofa
+
+### telix
+
+percentile: 76
+
+## woge
+
+### telix
+
+percentile: 80
+
+## wogs
+
+### telix
+
+percentile: 65
+
+## wohl
+
+### telix
+
+percentile: 46
+
+## woji
+
+### telix
+
+percentile: 65
+
+## woju
+
+### telix
+
+percentile: 56
+
+## woli
+
+### telix
+
+percentile: 85
+
+## woll
+
+### telix
+
+percentile: 29
+
+## wolu
+
+### telix
+
+percentile: 80
+
+## womi
+
+### telix
+
+percentile: 80
+
+## womp
+
+### telix
+
+percentile: 44
+
+## wona
+
+### telix
+
+percentile: 85
+
+## wond
+
+### telix
+
+percentile: 55
+
+## wons
+
+### telix
+
+percentile: 72
+
+## wooh
+
+### telix
+
+percentile: 16
+
+## woon
+
+### telix
+
+percentile: 22
+
+## woos
+
+### telix
+
+percentile: 29
+
+## woqi
+
+### telix
+
+percentile: 65
+
+## woqu
+
+### telix
+
+percentile: 56
+
+## wore
+
+### telix
+
+percentile: 85
+
+## worl
+
+### telix
+
+percentile: 63
+
+## worn
+
+### telix
+
+percentile: 91
+meaning: Đã mòn, đã mặc
+
+## worr
+
+### telix
+
+percentile: 29
+
+## wort
+
+### telix
+
+percentile: 63
+
+## woru
+
+### telix
+
+percentile: 80
+
+## wory
+
+### telix
+
+percentile: 46
+
+## wosi
+
+### telix
+
+percentile: 85
+
+## woud
+
+### telix
+
+percentile: 32
+
+## woul
+
+### telix
+
+percentile: 41
+
+## wove
+
+### telix
+
+percentile: 77
+
+## woxi
+
+### telix
+
+percentile: 65
+
+## wozu
+
+### telix
+
+percentile: 56
+
+## writ
+
+### telix
+
+percentile: 53
+
+## wrng
+
+### telix
+
+percentile: 2
+
+## wrnt
+
+### telix
+
+percentile: 3
+
+## wuci
+
+### telix
+
+percentile: 74
+
+## wuer
+
+### telix
+
+percentile: 41
+
+## wuhe
+
+### telix
+
+percentile: 72
+
+## wuju
+
+### telix
+
+percentile: 46
+
+## wuke
+
+### telix
+
+percentile: 56
+
+## wuld
+
+### telix
+
+percentile: 44
+
+## wulf
+
+### telix
+
+percentile: 37
+
+## wunu
+
+### telix
+
+percentile: 74
+
+## wusi
+
+### telix
+
+percentile: 80
+
+## wuss
+
+### telix
+
+percentile: 30
+
+## wust
+
+### telix
+
+percentile: 55
+
+## wwas
+
+### telix
+
+percentile: 20
+
+## wwho
+
+### telix
+
+percentile: 3
+
+## wwhy
+
+### telix
+
+percentile: 0
+
+## wwii
+
+### telix
+
+percentile: 4
+
+## wwwe
+
+### telix
+
+percentile: 0
+
+## wyck
+
+### telix
+
+percentile: 1
+
+## wyke
+
+### telix
+
+percentile: 3
+
+## wyld
+
+### telix
+
+percentile: 2
+
+## wyms
+
+### telix
+
+percentile: 2

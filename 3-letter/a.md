@@ -1,22 +1,125 @@
 # 3-letter @muse.ai — A (20)
 
-aek telix:91
-aey telix:93
-afb telix:93
-afe telix:98 | Âm đọc dễ, kiểu tên riêng
-afr telix:94
-agh telix:93
-ahf telix:92
-alk telix:98 | Gốc alk- trong hoá học (alkane/alkaline)
-alw telix:94
-aof telix:93
-aow telix:98 | Thán từ đau (ow, biến thể)
-asg telix:95
-atd telix:95
-auf telix:92
-auh telix:92
-avm telix:93
-avr telix:94
-awf telix:92
-awh telix:92
-ays telix:98 | Đọc như "ace" biến thể
+## aek
+
+### telix
+
+percentile: 91
+
+## aey
+
+### telix
+
+percentile: 93
+
+## afb
+
+### telix
+
+percentile: 93
+
+## afe
+
+### telix
+
+percentile: 98
+meaning: Âm đọc dễ, kiểu tên riêng
+
+## afr
+
+### telix
+
+percentile: 94
+
+## agh
+
+### telix
+
+percentile: 93
+
+## ahf
+
+### telix
+
+percentile: 92
+
+## alk
+
+### telix
+
+percentile: 98
+meaning: Gốc alk- trong hoá học (alkane/alkaline)
+
+## alw
+
+### telix
+
+percentile: 94
+
+## aof
+
+### telix
+
+percentile: 93
+
+## aow
+
+### telix
+
+percentile: 98
+meaning: Thán từ đau (ow, biến thể)
+
+## asg
+
+### telix
+
+percentile: 95
+
+## atd
+
+### telix
+
+percentile: 95
+
+## auf
+
+### telix
+
+percentile: 92
+
+## auh
+
+### telix
+
+percentile: 92
+
+## avm
+
+### telix
+
+percentile: 93
+
+## avr
+
+### telix
+
+percentile: 94
+
+## awf
+
+### telix
+
+percentile: 92
+
+## awh
+
+### telix
+
+percentile: 92
+
+## ays
+
+### telix
+
+percentile: 98
+meaning: Đọc như "ace" biến thể

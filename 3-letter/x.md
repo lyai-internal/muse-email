@@ -1,7 +1,32 @@
 # 3-letter @muse.ai — X (5)
 
-xgp telix:22
-xhp telix:19
-xlr telix:35
-xpj telix:16
-xur telix:98 | Tên riêng Xur
+## xgp
+
+### telix
+
+percentile: 22
+
+## xhp
+
+### telix
+
+percentile: 19
+
+## xlr
+
+### telix
+
+percentile: 35
+
+## xpj
+
+### telix
+
+percentile: 16
+
+## xur
+
+### telix
+
+percentile: 98
+meaning: Tên riêng Xur

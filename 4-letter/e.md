@@ -1,150 +1,891 @@
 # 4-letter @muse.ai — E (148)
 
-eady telix:12
-earp telix:13
-eart telix:14
-eary telix:13
-eats telix:14
-eave telix:7
-ebba telix:15
-ebbe telix:15
-ebbs telix:6
-ebdb telix:8
-ebro telix:32
-ebru telix:26
-ecce telix:15
-ecch telix:4
-echt telix:9
-ecki telix:17
-ecmo telix:26
-edam telix:36
-edek telix:20
-edel telix:44
-eder telix:44
-edik telix:20
-ediz telix:20
-edta telix:33
-eduo telix:11
-eeeh telix:1
-eeew telix:1
-eels telix:12
-eeny telix:8
-eery telix:8
-eesh telix:8
-eeyo telix:4
-effi telix:14
-efit telix:38
-efsa telix:29
-eful telix:30
-egad telix:36
-egil telix:44
-egle telix:33
-egos telix:57
-egri telix:33
-egui telix:11
-ehao telix:11
-eheh telix:24
-ehhh telix:1
-ehmm telix:4
-ehud telix:24
-eike telix:5
-eino telix:9
-eire telix:9
-eirl telix:14
-eith telix:13
-eius telix:10
-ejun telix:20
-ekta telix:19
-elba telix:33
-elby telix:9
-elek telix:24
-eles telix:65
-elfs telix:11
-elif telix:38
-elke telix:19
-elko telix:19
-elks telix:10
-ello telix:18
-elms telix:12
-elof telix:38
-eloy telix:38
-elvl telix:10
-eman telix:44
-emdr telix:10
-emin telix:44
-emit telix:44
-emps telix:11
-emts telix:12
-enad telix:44
-ence telix:33
-enci telix:33
-ende telix:33
-enea telix:13
-enhu telix:22
-enim telix:44
-enke telix:19
-enma telix:33
-enno telix:18
-enry telix:10
-ents telix:13
-enys telix:11
-enza telix:19
-eove telix:7
-epps telix:6
-eppy telix:4
-erde telix:33
-ered telix:44
-erep telix:44
-erer telix:55
-eres telix:65
-erez telix:24
-ergh telix:9
-erie telix:13
-erji telix:19
-erma telix:33
-ermu telix:26
-erna telix:42
-erno telix:42
-errr telix:1
-errs telix:9
-erru telix:16
-erta telix:42
-erte telix:42
-ertz telix:8
-eryk telix:5
-eryu telix:22
-eshi telix:29
-esko telix:19
-esma telix:33
-espo telix:33
-esra telix:42
-essa telix:18
-esti telix:42
-estn telix:12
-esto telix:42
-esty telix:10
-esus telix:57
-etan telix:55
-etat telix:55
-etch telix:9
-etes telix:65
-etna telix:42
-etre telix:43
-etty telix:5
-euge telix:6
-eugh telix:11
-eura telix:8
-evas telix:51
-evos telix:51
-ewes telix:51
-exam telix:95 | Kỳ thi, bài kiểm tra
-excu telix:15
-exes telix:33
-expe telix:17
-eyal telix:38
-eyed telix:90 | Có mắt; đã nhìn
-eyou telix:11
-eyre telix:29
-eyun telix:30
-eyup telix:24
-ezhi telix:16
+## eady
+
+### telix
+
+percentile: 12
+
+## earp
+
+### telix
+
+percentile: 13
+
+## eart
+
+### telix
+
+percentile: 14
+
+## eary
+
+### telix
+
+percentile: 13
+
+## eats
+
+### telix
+
+percentile: 14
+
+## eave
+
+### telix
+
+percentile: 7
+
+## ebba
+
+### telix
+
+percentile: 15
+
+## ebbe
+
+### telix
+
+percentile: 15
+
+## ebbs
+
+### telix
+
+percentile: 6
+
+## ebdb
+
+### telix
+
+percentile: 8
+
+## ebro
+
+### telix
+
+percentile: 32
+
+## ebru
+
+### telix
+
+percentile: 26
+
+## ecce
+
+### telix
+
+percentile: 15
+
+## ecch
+
+### telix
+
+percentile: 4
+
+## echt
+
+### telix
+
+percentile: 9
+
+## ecki
+
+### telix
+
+percentile: 17
+
+## ecmo
+
+### telix
+
+percentile: 26
+
+## edam
+
+### telix
+
+percentile: 36
+
+## edek
+
+### telix
+
+percentile: 20
+
+## edel
+
+### telix
+
+percentile: 44
+
+## eder
+
+### telix
+
+percentile: 44
+
+## edik
+
+### telix
+
+percentile: 20
+
+## ediz
+
+### telix
+
+percentile: 20
+
+## edta
+
+### telix
+
+percentile: 33
+
+## eduo
+
+### telix
+
+percentile: 11
+
+## eeeh
+
+### telix
+
+percentile: 1
+
+## eeew
+
+### telix
+
+percentile: 1
+
+## eels
+
+### telix
+
+percentile: 12
+
+## eeny
+
+### telix
+
+percentile: 8
+
+## eery
+
+### telix
+
+percentile: 8
+
+## eesh
+
+### telix
+
+percentile: 8
+
+## eeyo
+
+### telix
+
+percentile: 4
+
+## effi
+
+### telix
+
+percentile: 14
+
+## efit
+
+### telix
+
+percentile: 38
+
+## efsa
+
+### telix
+
+percentile: 29
+
+## eful
+
+### telix
+
+percentile: 30
+
+## egad
+
+### telix
+
+percentile: 36
+
+## egil
+
+### telix
+
+percentile: 44
+
+## egle
+
+### telix
+
+percentile: 33
+
+## egos
+
+### telix
+
+percentile: 57
+
+## egri
+
+### telix
+
+percentile: 33
+
+## egui
+
+### telix
+
+percentile: 11
+
+## ehao
+
+### telix
+
+percentile: 11
+
+## eheh
+
+### telix
+
+percentile: 24
+
+## ehhh
+
+### telix
+
+percentile: 1
+
+## ehmm
+
+### telix
+
+percentile: 4
+
+## ehud
+
+### telix
+
+percentile: 24
+
+## eike
+
+### telix
+
+percentile: 5
+
+## eino
+
+### telix
+
+percentile: 9
+
+## eire
+
+### telix
+
+percentile: 9
+
+## eirl
+
+### telix
+
+percentile: 14
+
+## eith
+
+### telix
+
+percentile: 13
+
+## eius
+
+### telix
+
+percentile: 10
+
+## ejun
+
+### telix
+
+percentile: 20
+
+## ekta
+
+### telix
+
+percentile: 19
+
+## elba
+
+### telix
+
+percentile: 33
+
+## elby
+
+### telix
+
+percentile: 9
+
+## elek
+
+### telix
+
+percentile: 24
+
+## eles
+
+### telix
+
+percentile: 65
+
+## elfs
+
+### telix
+
+percentile: 11
+
+## elif
+
+### telix
+
+percentile: 38
+
+## elke
+
+### telix
+
+percentile: 19
+
+## elko
+
+### telix
+
+percentile: 19
+
+## elks
+
+### telix
+
+percentile: 10
+
+## ello
+
+### telix
+
+percentile: 18
+
+## elms
+
+### telix
+
+percentile: 12
+
+## elof
+
+### telix
+
+percentile: 38
+
+## eloy
+
+### telix
+
+percentile: 38
+
+## elvl
+
+### telix
+
+percentile: 10
+
+## eman
+
+### telix
+
+percentile: 44
+
+## emdr
+
+### telix
+
+percentile: 10
+
+## emin
+
+### telix
+
+percentile: 44
+
+## emit
+
+### telix
+
+percentile: 44
+
+## emps
+
+### telix
+
+percentile: 11
+
+## emts
+
+### telix
+
+percentile: 12
+
+## enad
+
+### telix
+
+percentile: 44
+
+## ence
+
+### telix
+
+percentile: 33
+
+## enci
+
+### telix
+
+percentile: 33
+
+## ende
+
+### telix
+
+percentile: 33
+
+## enea
+
+### telix
+
+percentile: 13
+
+## enhu
+
+### telix
+
+percentile: 22
+
+## enim
+
+### telix
+
+percentile: 44
+
+## enke
+
+### telix
+
+percentile: 19
+
+## enma
+
+### telix
+
+percentile: 33
+
+## enno
+
+### telix
+
+percentile: 18
+
+## enry
+
+### telix
+
+percentile: 10
+
+## ents
+
+### telix
+
+percentile: 13
+
+## enys
+
+### telix
+
+percentile: 11
+
+## enza
+
+### telix
+
+percentile: 19
+
+## eove
+
+### telix
+
+percentile: 7
+
+## epps
+
+### telix
+
+percentile: 6
+
+## eppy
+
+### telix
+
+percentile: 4
+
+## erde
+
+### telix
+
+percentile: 33
+
+## ered
+
+### telix
+
+percentile: 44
+
+## erep
+
+### telix
+
+percentile: 44
+
+## erer
+
+### telix
+
+percentile: 55
+
+## eres
+
+### telix
+
+percentile: 65
+
+## erez
+
+### telix
+
+percentile: 24
+
+## ergh
+
+### telix
+
+percentile: 9
+
+## erie
+
+### telix
+
+percentile: 13
+
+## erji
+
+### telix
+
+percentile: 19
+
+## erma
+
+### telix
+
+percentile: 33
+
+## ermu
+
+### telix
+
+percentile: 26
+
+## erna
+
+### telix
+
+percentile: 42
+
+## erno
+
+### telix
+
+percentile: 42
+
+## errr
+
+### telix
+
+percentile: 1
+
+## errs
+
+### telix
+
+percentile: 9
+
+## erru
+
+### telix
+
+percentile: 16
+
+## erta
+
+### telix
+
+percentile: 42
+
+## erte
+
+### telix
+
+percentile: 42
+
+## ertz
+
+### telix
+
+percentile: 8
+
+## eryk
+
+### telix
+
+percentile: 5
+
+## eryu
+
+### telix
+
+percentile: 22
+
+## eshi
+
+### telix
+
+percentile: 29
+
+## esko
+
+### telix
+
+percentile: 19
+
+## esma
+
+### telix
+
+percentile: 33
+
+## espo
+
+### telix
+
+percentile: 33
+
+## esra
+
+### telix
+
+percentile: 42
+
+## essa
+
+### telix
+
+percentile: 18
+
+## esti
+
+### telix
+
+percentile: 42
+
+## estn
+
+### telix
+
+percentile: 12
+
+## esto
+
+### telix
+
+percentile: 42
+
+## esty
+
+### telix
+
+percentile: 10
+
+## esus
+
+### telix
+
+percentile: 57
+
+## etan
+
+### telix
+
+percentile: 55
+
+## etat
+
+### telix
+
+percentile: 55
+
+## etch
+
+### telix
+
+percentile: 9
+
+## etes
+
+### telix
+
+percentile: 65
+
+## etna
+
+### telix
+
+percentile: 42
+
+## etre
+
+### telix
+
+percentile: 43
+
+## etty
+
+### telix
+
+percentile: 5
+
+## euge
+
+### telix
+
+percentile: 6
+
+## eugh
+
+### telix
+
+percentile: 11
+
+## eura
+
+### telix
+
+percentile: 8
+
+## evas
+
+### telix
+
+percentile: 51
+
+## evos
+
+### telix
+
+percentile: 51
+
+## ewes
+
+### telix
+
+percentile: 51
+
+## exam
+
+### telix
+
+percentile: 95
+meaning: Kỳ thi, bài kiểm tra
+
+## excu
+
+### telix
+
+percentile: 15
+
+## exes
+
+### telix
+
+percentile: 33
+
+## expe
+
+### telix
+
+percentile: 17
+
+## eyal
+
+### telix
+
+percentile: 38
+
+## eyed
+
+### telix
+
+percentile: 90
+meaning: Có mắt; đã nhìn
+
+## eyou
+
+### telix
+
+percentile: 11
+
+## eyre
+
+### telix
+
+percentile: 29
+
+## eyun
+
+### telix
+
+percentile: 30
+
+## eyup
+
+### telix
+
+percentile: 24
+
+## ezhi
+
+### telix
+
+percentile: 16

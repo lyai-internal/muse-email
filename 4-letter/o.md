@@ -1,164 +1,975 @@
 # 4-letter @muse.ai — O (162)
 
-oafs telix:14
-oahu telix:6
-oaky telix:9
-oall telix:11
-oalm telix:13
-oana telix:10
-oars telix:14
-oban telix:45
-ober telix:45
-obvi telix:23
-obvs telix:11
-ocre telix:34
-octb telix:10
-oday telix:30
-odda telix:15
-oded telix:36
-oder telix:45
-odes telix:58
-odom telix:36
-odor telix:45
-odum telix:29
-odyn telix:9
-ofan telix:38
-ofer telix:38
-offi telix:14
-offs telix:5
-ofit telix:38
-ofka telix:16
-ofmy telix:6
-ofof telix:25
-ofus telix:40
-ogen telix:46
-ogie telix:12
-ogle telix:34
-ogri telix:34
-ohan telix:38
-ohat telix:38
-ohba telix:23
-oher telix:38
-ohey telix:25
-ohho telix:14
-ohis telix:51
-ohms telix:11
-ohyi telix:20
-oier telix:10
-oiga telix:8
-oils telix:89 | Dầu (số nhiều)
-oing telix:13
-oise telix:10
-ojai telix:10
-ojos telix:34
-ojyo telix:16
-okav telix:18
-okja telix:14
-okry telix:6
-okwe telix:16
-olav telix:38
-olda telix:34
-olde telix:34
-olds telix:12
-olek telix:25
-oley telix:38
-olha telix:29
-olin telix:56
-olja telix:20
-olle telix:19
-omec telix:36
-omei telix:12
-omit telix:46
-omri telix:34
-onao telix:13
-onde telix:34
-oneg telix:46
-oney telix:38
-onjo telix:20
-onlv telix:11
-onna telix:19
-onus telix:58
-onwe telix:29
-onzz telix:3
-ooea telix:5
-oohh telix:4
-oohs telix:11
-ooku telix:3
-ooky telix:4
-oola telix:5
-oolm telix:10
-oome telix:4
-oone telix:5
-ooof telix:1
-ooph telix:7
-ooro telix:5
-ooty telix:9
-oozy telix:4
-opah telix:30
-oped telix:36
-oper telix:46
-opry telix:9
-opts telix:12
-oram telix:46
-orbs telix:12
-orcs telix:12
-orel telix:56
-ores telix:66
-orli telix:43
-orme telix:34
-orna telix:43
-orri telix:19
-orry telix:5
-orsa telix:43
-orsi telix:43
-orso telix:43
-orte telix:43
-orth telix:11
-orwe telix:29
-oscy telix:9
-osei telix:13
-osen telix:56
-osia telix:13
-osip telix:46
-osku telix:17
-ossi telix:19
-osso telix:19
-ostk telix:8
-otar telix:56
-othe telix:29
-otik telix:25
-otra telix:43
-otro telix:43
-oubi telix:7
-ough telix:11
-oula telix:8
-ould telix:13
-oule telix:8
-ouna telix:8
-ound telix:13
-ouro telix:8
-ouse telix:8
-oust telix:13
-outa telix:8
-outl telix:13
-outs telix:14
-outt telix:10
-ouyu telix:5
-ovid telix:30
-ovni telix:29
-ovum telix:24
-owca telix:23
-owed telix:30
-ower telix:38
-owes telix:52
-owns telix:42 | Sở hữu
-oxen telix:25
-oxes telix:34
-oxly telix:6
-oyez telix:18
-oyku telix:15
-ozai telix:10
-ozal telix:25
-ozan telix:25
-ozil telix:25
-ozma telix:17
+## oafs
+
+### telix
+
+percentile: 14
+
+## oahu
+
+### telix
+
+percentile: 6
+
+## oaky
+
+### telix
+
+percentile: 9
+
+## oall
+
+### telix
+
+percentile: 11
+
+## oalm
+
+### telix
+
+percentile: 13
+
+## oana
+
+### telix
+
+percentile: 10
+
+## oars
+
+### telix
+
+percentile: 14
+
+## oban
+
+### telix
+
+percentile: 45
+
+## ober
+
+### telix
+
+percentile: 45
+
+## obvi
+
+### telix
+
+percentile: 23
+
+## obvs
+
+### telix
+
+percentile: 11
+
+## ocre
+
+### telix
+
+percentile: 34
+
+## octb
+
+### telix
+
+percentile: 10
+
+## oday
+
+### telix
+
+percentile: 30
+
+## odda
+
+### telix
+
+percentile: 15
+
+## oded
+
+### telix
+
+percentile: 36
+
+## oder
+
+### telix
+
+percentile: 45
+
+## odes
+
+### telix
+
+percentile: 58
+
+## odom
+
+### telix
+
+percentile: 36
+
+## odor
+
+### telix
+
+percentile: 45
+
+## odum
+
+### telix
+
+percentile: 29
+
+## odyn
+
+### telix
+
+percentile: 9
+
+## ofan
+
+### telix
+
+percentile: 38
+
+## ofer
+
+### telix
+
+percentile: 38
+
+## offi
+
+### telix
+
+percentile: 14
+
+## offs
+
+### telix
+
+percentile: 5
+
+## ofit
+
+### telix
+
+percentile: 38
+
+## ofka
+
+### telix
+
+percentile: 16
+
+## ofmy
+
+### telix
+
+percentile: 6
+
+## ofof
+
+### telix
+
+percentile: 25
+
+## ofus
+
+### telix
+
+percentile: 40
+
+## ogen
+
+### telix
+
+percentile: 46
+
+## ogie
+
+### telix
+
+percentile: 12
+
+## ogle
+
+### telix
+
+percentile: 34
+
+## ogri
+
+### telix
+
+percentile: 34
+
+## ohan
+
+### telix
+
+percentile: 38
+
+## ohat
+
+### telix
+
+percentile: 38
+
+## ohba
+
+### telix
+
+percentile: 23
+
+## oher
+
+### telix
+
+percentile: 38
+
+## ohey
+
+### telix
+
+percentile: 25
+
+## ohho
+
+### telix
+
+percentile: 14
+
+## ohis
+
+### telix
+
+percentile: 51
+
+## ohms
+
+### telix
+
+percentile: 11
+
+## ohyi
+
+### telix
+
+percentile: 20
+
+## oier
+
+### telix
+
+percentile: 10
+
+## oiga
+
+### telix
+
+percentile: 8
+
+## oils
+
+### telix
+
+percentile: 89
+meaning: Dầu (số nhiều)
+
+## oing
+
+### telix
+
+percentile: 13
+
+## oise
+
+### telix
+
+percentile: 10
+
+## ojai
+
+### telix
+
+percentile: 10
+
+## ojos
+
+### telix
+
+percentile: 34
+
+## ojyo
+
+### telix
+
+percentile: 16
+
+## okav
+
+### telix
+
+percentile: 18
+
+## okja
+
+### telix
+
+percentile: 14
+
+## okry
+
+### telix
+
+percentile: 6
+
+## okwe
+
+### telix
+
+percentile: 16
+
+## olav
+
+### telix
+
+percentile: 38
+
+## olda
+
+### telix
+
+percentile: 34
+
+## olde
+
+### telix
+
+percentile: 34
+
+## olds
+
+### telix
+
+percentile: 12
+
+## olek
+
+### telix
+
+percentile: 25
+
+## oley
+
+### telix
+
+percentile: 38
+
+## olha
+
+### telix
+
+percentile: 29
+
+## olin
+
+### telix
+
+percentile: 56
+
+## olja
+
+### telix
+
+percentile: 20
+
+## olle
+
+### telix
+
+percentile: 19
+
+## omec
+
+### telix
+
+percentile: 36
+
+## omei
+
+### telix
+
+percentile: 12
+
+## omit
+
+### telix
+
+percentile: 46
+
+## omri
+
+### telix
+
+percentile: 34
+
+## onao
+
+### telix
+
+percentile: 13
+
+## onde
+
+### telix
+
+percentile: 34
+
+## oneg
+
+### telix
+
+percentile: 46
+
+## oney
+
+### telix
+
+percentile: 38
+
+## onjo
+
+### telix
+
+percentile: 20
+
+## onlv
+
+### telix
+
+percentile: 11
+
+## onna
+
+### telix
+
+percentile: 19
+
+## onus
+
+### telix
+
+percentile: 58
+
+## onwe
+
+### telix
+
+percentile: 29
+
+## onzz
+
+### telix
+
+percentile: 3
+
+## ooea
+
+### telix
+
+percentile: 5
+
+## oohh
+
+### telix
+
+percentile: 4
+
+## oohs
+
+### telix
+
+percentile: 11
+
+## ooku
+
+### telix
+
+percentile: 3
+
+## ooky
+
+### telix
+
+percentile: 4
+
+## oola
+
+### telix
+
+percentile: 5
+
+## oolm
+
+### telix
+
+percentile: 10
+
+## oome
+
+### telix
+
+percentile: 4
+
+## oone
+
+### telix
+
+percentile: 5
+
+## ooof
+
+### telix
+
+percentile: 1
+
+## ooph
+
+### telix
+
+percentile: 7
+
+## ooro
+
+### telix
+
+percentile: 5
+
+## ooty
+
+### telix
+
+percentile: 9
+
+## oozy
+
+### telix
+
+percentile: 4
+
+## opah
+
+### telix
+
+percentile: 30
+
+## oped
+
+### telix
+
+percentile: 36
+
+## oper
+
+### telix
+
+percentile: 46
+
+## opry
+
+### telix
+
+percentile: 9
+
+## opts
+
+### telix
+
+percentile: 12
+
+## oram
+
+### telix
+
+percentile: 46
+
+## orbs
+
+### telix
+
+percentile: 12
+
+## orcs
+
+### telix
+
+percentile: 12
+
+## orel
+
+### telix
+
+percentile: 56
+
+## ores
+
+### telix
+
+percentile: 66
+
+## orli
+
+### telix
+
+percentile: 43
+
+## orme
+
+### telix
+
+percentile: 34
+
+## orna
+
+### telix
+
+percentile: 43
+
+## orri
+
+### telix
+
+percentile: 19
+
+## orry
+
+### telix
+
+percentile: 5
+
+## orsa
+
+### telix
+
+percentile: 43
+
+## orsi
+
+### telix
+
+percentile: 43
+
+## orso
+
+### telix
+
+percentile: 43
+
+## orte
+
+### telix
+
+percentile: 43
+
+## orth
+
+### telix
+
+percentile: 11
+
+## orwe
+
+### telix
+
+percentile: 29
+
+## oscy
+
+### telix
+
+percentile: 9
+
+## osei
+
+### telix
+
+percentile: 13
+
+## osen
+
+### telix
+
+percentile: 56
+
+## osia
+
+### telix
+
+percentile: 13
+
+## osip
+
+### telix
+
+percentile: 46
+
+## osku
+
+### telix
+
+percentile: 17
+
+## ossi
+
+### telix
+
+percentile: 19
+
+## osso
+
+### telix
+
+percentile: 19
+
+## ostk
+
+### telix
+
+percentile: 8
+
+## otar
+
+### telix
+
+percentile: 56
+
+## othe
+
+### telix
+
+percentile: 29
+
+## otik
+
+### telix
+
+percentile: 25
+
+## otra
+
+### telix
+
+percentile: 43
+
+## otro
+
+### telix
+
+percentile: 43
+
+## oubi
+
+### telix
+
+percentile: 7
+
+## ough
+
+### telix
+
+percentile: 11
+
+## oula
+
+### telix
+
+percentile: 8
+
+## ould
+
+### telix
+
+percentile: 13
+
+## oule
+
+### telix
+
+percentile: 8
+
+## ouna
+
+### telix
+
+percentile: 8
+
+## ound
+
+### telix
+
+percentile: 13
+
+## ouro
+
+### telix
+
+percentile: 8
+
+## ouse
+
+### telix
+
+percentile: 8
+
+## oust
+
+### telix
+
+percentile: 13
+
+## outa
+
+### telix
+
+percentile: 8
+
+## outl
+
+### telix
+
+percentile: 13
+
+## outs
+
+### telix
+
+percentile: 14
+
+## outt
+
+### telix
+
+percentile: 10
+
+## ouyu
+
+### telix
+
+percentile: 5
+
+## ovid
+
+### telix
+
+percentile: 30
+
+## ovni
+
+### telix
+
+percentile: 29
+
+## ovum
+
+### telix
+
+percentile: 24
+
+## owca
+
+### telix
+
+percentile: 23
+
+## owed
+
+### telix
+
+percentile: 30
+
+## ower
+
+### telix
+
+percentile: 38
+
+## owes
+
+### telix
+
+percentile: 52
+
+## owns
+
+### telix
+
+percentile: 42
+meaning: Sở hữu
+
+## oxen
+
+### telix
+
+percentile: 25
+
+## oxes
+
+### telix
+
+percentile: 34
+
+## oxly
+
+### telix
+
+percentile: 6
+
+## oyez
+
+### telix
+
+percentile: 18
+
+## oyku
+
+### telix
+
+percentile: 15
+
+## ozai
+
+### telix
+
+percentile: 10
+
+## ozal
+
+### telix
+
+percentile: 25
+
+## ozan
+
+### telix
+
+percentile: 25
+
+## ozil
+
+### telix
+
+percentile: 25
+
+## ozma
+
+### telix
+
+percentile: 17

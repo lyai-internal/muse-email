@@ -1,124 +1,735 @@
 # 4-letter @muse.ai — I (122)
 
-iaaf telix:4
-iadc telix:12
-iadg telix:13
-iaea telix:9
-iago telix:8
-iail telix:9
-iand telix:13
-iara telix:9
-ibai telix:12
-iban telix:45
-ical telix:45
-icbm telix:8
-icee telix:8
-icer telix:45
-icus telix:48
-idak telix:20
-ided telix:36
-idem telix:36
-ides telix:57
-idon telix:45
-ieds telix:14
-ieft telix:13
-ieji telix:5
-iffy telix:4
-ifhe telix:19
-ifit telix:38
-ifwe telix:19
-igby telix:7
-igel telix:45
-iger telix:45
-igot telix:45
-ihab telix:30
-ihre telix:29
-iiis telix:1
-iiit telix:1
-iike telix:3
-iive telix:4
-ijaz telix:15
-ijon telix:25
-ikka telix:14
-ikou telix:8
-ikuo telix:8
-ilbo telix:33
-ilho telix:29
-ilic telix:45
-ilie telix:13
-ilir telix:55
-illa telix:18
-ille telix:19
-illo telix:19
-ills telix:9
-ilpo telix:33
-ilse telix:43
-imam telix:36
-imex telix:20
-imii telix:8
-imma telix:15
-immy telix:4
-imps telix:11
-imre telix:33
-imus telix:48
-inba telix:33
-inca telix:33
-ince telix:33
-inch telix:90 | Đơn vị inch
-indu telix:26
-ingi telix:33
-ingu telix:26
-inha telix:29
-inho telix:29
-injo telix:19
-inju telix:17
-inks telix:10
-inmo telix:33
-inns telix:53 | Quán trọ, nhà nghỉ
-inuk telix:20
-inxs telix:10
-ioan telix:10
-iola telix:10
-iole telix:10
-iong telix:13
-ions telix:14
-iook telix:3
-ioud telix:6
-ious telix:10
-ipcc telix:4
-ipek telix:20
-ipso telix:33
-ique telix:8
-irak telix:25
-irby telix:9
-irem telix:45
-iren telix:55
-irig telix:45
-irks telix:10
-irst telix:12
-irzu telix:17
-ishq telix:6
-ishu telix:23
-isit telix:55
-ismo telix:33
-isms telix:12
-isnt telix:12
-isto telix:43
-ital telix:55
-itay telix:38
-itfc telix:9
-itll telix:7
-itsy telix:10
-itte telix:19
-itza telix:19
-iust telix:13
-ivak telix:18
-ivin telix:38
-ivko telix:16
-iwan telix:38
-iwao telix:12
-iwas telix:51
-ixta telix:19
-ixth telix:6
-iyer telix:38
-iyou telix:11
+## iaaf
+
+### telix
+
+percentile: 4
+
+## iadc
+
+### telix
+
+percentile: 12
+
+## iadg
+
+### telix
+
+percentile: 13
+
+## iaea
+
+### telix
+
+percentile: 9
+
+## iago
+
+### telix
+
+percentile: 8
+
+## iail
+
+### telix
+
+percentile: 9
+
+## iand
+
+### telix
+
+percentile: 13
+
+## iara
+
+### telix
+
+percentile: 9
+
+## ibai
+
+### telix
+
+percentile: 12
+
+## iban
+
+### telix
+
+percentile: 45
+
+## ical
+
+### telix
+
+percentile: 45
+
+## icbm
+
+### telix
+
+percentile: 8
+
+## icee
+
+### telix
+
+percentile: 8
+
+## icer
+
+### telix
+
+percentile: 45
+
+## icus
+
+### telix
+
+percentile: 48
+
+## idak
+
+### telix
+
+percentile: 20
+
+## ided
+
+### telix
+
+percentile: 36
+
+## idem
+
+### telix
+
+percentile: 36
+
+## ides
+
+### telix
+
+percentile: 57
+
+## idon
+
+### telix
+
+percentile: 45
+
+## ieds
+
+### telix
+
+percentile: 14
+
+## ieft
+
+### telix
+
+percentile: 13
+
+## ieji
+
+### telix
+
+percentile: 5
+
+## iffy
+
+### telix
+
+percentile: 4
+
+## ifhe
+
+### telix
+
+percentile: 19
+
+## ifit
+
+### telix
+
+percentile: 38
+
+## ifwe
+
+### telix
+
+percentile: 19
+
+## igby
+
+### telix
+
+percentile: 7
+
+## igel
+
+### telix
+
+percentile: 45
+
+## iger
+
+### telix
+
+percentile: 45
+
+## igot
+
+### telix
+
+percentile: 45
+
+## ihab
+
+### telix
+
+percentile: 30
+
+## ihre
+
+### telix
+
+percentile: 29
+
+## iiis
+
+### telix
+
+percentile: 1
+
+## iiit
+
+### telix
+
+percentile: 1
+
+## iike
+
+### telix
+
+percentile: 3
+
+## iive
+
+### telix
+
+percentile: 4
+
+## ijaz
+
+### telix
+
+percentile: 15
+
+## ijon
+
+### telix
+
+percentile: 25
+
+## ikka
+
+### telix
+
+percentile: 14
+
+## ikou
+
+### telix
+
+percentile: 8
+
+## ikuo
+
+### telix
+
+percentile: 8
+
+## ilbo
+
+### telix
+
+percentile: 33
+
+## ilho
+
+### telix
+
+percentile: 29
+
+## ilic
+
+### telix
+
+percentile: 45
+
+## ilie
+
+### telix
+
+percentile: 13
+
+## ilir
+
+### telix
+
+percentile: 55
+
+## illa
+
+### telix
+
+percentile: 18
+
+## ille
+
+### telix
+
+percentile: 19
+
+## illo
+
+### telix
+
+percentile: 19
+
+## ills
+
+### telix
+
+percentile: 9
+
+## ilpo
+
+### telix
+
+percentile: 33
+
+## ilse
+
+### telix
+
+percentile: 43
+
+## imam
+
+### telix
+
+percentile: 36
+
+## imex
+
+### telix
+
+percentile: 20
+
+## imii
+
+### telix
+
+percentile: 8
+
+## imma
+
+### telix
+
+percentile: 15
+
+## immy
+
+### telix
+
+percentile: 4
+
+## imps
+
+### telix
+
+percentile: 11
+
+## imre
+
+### telix
+
+percentile: 33
+
+## imus
+
+### telix
+
+percentile: 48
+
+## inba
+
+### telix
+
+percentile: 33
+
+## inca
+
+### telix
+
+percentile: 33
+
+## ince
+
+### telix
+
+percentile: 33
+
+## inch
+
+### telix
+
+percentile: 90
+meaning: Đơn vị inch
+
+## indu
+
+### telix
+
+percentile: 26
+
+## ingi
+
+### telix
+
+percentile: 33
+
+## ingu
+
+### telix
+
+percentile: 26
+
+## inha
+
+### telix
+
+percentile: 29
+
+## inho
+
+### telix
+
+percentile: 29
+
+## injo
+
+### telix
+
+percentile: 19
+
+## inju
+
+### telix
+
+percentile: 17
+
+## inks
+
+### telix
+
+percentile: 10
+
+## inmo
+
+### telix
+
+percentile: 33
+
+## inns
+
+### telix
+
+percentile: 53
+meaning: Quán trọ, nhà nghỉ
+
+## inuk
+
+### telix
+
+percentile: 20
+
+## inxs
+
+### telix
+
+percentile: 10
+
+## ioan
+
+### telix
+
+percentile: 10
+
+## iola
+
+### telix
+
+percentile: 10
+
+## iole
+
+### telix
+
+percentile: 10
+
+## iong
+
+### telix
+
+percentile: 13
+
+## ions
+
+### telix
+
+percentile: 14
+
+## iook
+
+### telix
+
+percentile: 3
+
+## ioud
+
+### telix
+
+percentile: 6
+
+## ious
+
+### telix
+
+percentile: 10
+
+## ipcc
+
+### telix
+
+percentile: 4
+
+## ipek
+
+### telix
+
+percentile: 20
+
+## ipso
+
+### telix
+
+percentile: 33
+
+## ique
+
+### telix
+
+percentile: 8
+
+## irak
+
+### telix
+
+percentile: 25
+
+## irby
+
+### telix
+
+percentile: 9
+
+## irem
+
+### telix
+
+percentile: 45
+
+## iren
+
+### telix
+
+percentile: 55
+
+## irig
+
+### telix
+
+percentile: 45
+
+## irks
+
+### telix
+
+percentile: 10
+
+## irst
+
+### telix
+
+percentile: 12
+
+## irzu
+
+### telix
+
+percentile: 17
+
+## ishq
+
+### telix
+
+percentile: 6
+
+## ishu
+
+### telix
+
+percentile: 23
+
+## isit
+
+### telix
+
+percentile: 55
+
+## ismo
+
+### telix
+
+percentile: 33
+
+## isms
+
+### telix
+
+percentile: 12
+
+## isnt
+
+### telix
+
+percentile: 12
+
+## isto
+
+### telix
+
+percentile: 43
+
+## ital
+
+### telix
+
+percentile: 55
+
+## itay
+
+### telix
+
+percentile: 38
+
+## itfc
+
+### telix
+
+percentile: 9
+
+## itll
+
+### telix
+
+percentile: 7
+
+## itsy
+
+### telix
+
+percentile: 10
+
+## itte
+
+### telix
+
+percentile: 19
+
+## itza
+
+### telix
+
+percentile: 19
+
+## iust
+
+### telix
+
+percentile: 13
+
+## ivak
+
+### telix
+
+percentile: 18
+
+## ivin
+
+### telix
+
+percentile: 38
+
+## ivko
+
+### telix
+
+percentile: 16
+
+## iwan
+
+### telix
+
+percentile: 38
+
+## iwao
+
+### telix
+
+percentile: 12
+
+## iwas
+
+### telix
+
+percentile: 51
+
+## ixta
+
+### telix
+
+percentile: 19
+
+## ixth
+
+### telix
+
+percentile: 6
+
+## iyer
+
+### telix
+
+percentile: 38
+
+## iyou
+
+### telix
+
+percentile: 11

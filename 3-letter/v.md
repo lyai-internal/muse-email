@@ -1,20 +1,112 @@
 # 3-letter @muse.ai — V (18)
 
-vad telix:99 | Tên riêng Vad
-vbu telix:90
-vcs telix:41
-vem telix:97
-vew telix:97
-vfb telix:28
-vfr telix:35
-vfw telix:23
-vhf telix:23
-vij telix:99 | Tên riêng Vij
-vou telix:98 | Âm đọc dễ kiểu Pháp
-vpd telix:32
-vra telix:92
-vse telix:92
-vsi telix:92
-vtg telix:41
-vtr telix:52
-vuh telix:97
+## vad
+
+### telix
+
+percentile: 99
+meaning: Tên riêng Vad
+
+## vbu
+
+### telix
+
+percentile: 90
+
+## vcs
+
+### telix
+
+percentile: 41
+
+## vem
+
+### telix
+
+percentile: 97
+
+## vew
+
+### telix
+
+percentile: 97
+
+## vfb
+
+### telix
+
+percentile: 28
+
+## vfr
+
+### telix
+
+percentile: 35
+
+## vfw
+
+### telix
+
+percentile: 23
+
+## vhf
+
+### telix
+
+percentile: 23
+
+## vij
+
+### telix
+
+percentile: 99
+meaning: Tên riêng Vij
+
+## vou
+
+### telix
+
+percentile: 98
+meaning: Âm đọc dễ kiểu Pháp
+
+## vpd
+
+### telix
+
+percentile: 32
+
+## vra
+
+### telix
+
+percentile: 92
+
+## vse
+
+### telix
+
+percentile: 92
+
+## vsi
+
+### telix
+
+percentile: 92
+
+## vtg
+
+### telix
+
+percentile: 41
+
+## vtr
+
+### telix
+
+percentile: 52
+
+## vuh
+
+### telix
+
+percentile: 97

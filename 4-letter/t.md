@@ -1,214 +1,1283 @@
 # 4-letter @muse.ai — T (212)
 
-tacs telix:76
-tacy telix:55
-tadd telix:28
-tade telix:88
-tadu telix:83
-taek telix:34
-tael telix:66
-tafe telix:84
-taff telix:20
-tafu telix:79
-tagi telix:88
-tahu telix:79
-taia telix:12
-tain telix:66
-tair telix:66
-tait telix:66
-taja telix:76
-talc telix:68
-taml telix:68
-tamm telix:28
-tamp telix:61
-tand telix:68
-tant telix:73
-targ telix:68
-tarp telix:68
-tase telix:89
-tatp telix:68
-taub telix:50
-taut telix:59
-tave telix:84
-taye telix:84
-taza telix:76
-tbag telix:50
-tbat telix:59
-tcha telix:6
-tcog telix:50
-tday telix:41
-tdog telix:50
-tdon telix:59
-teat telix:66
-teca telix:88
-teci telix:88
-teco telix:88
-teed telix:25
-teee telix:2
-teel telix:31
-teem telix:25
-tees telix:44
-teii telix:7
-teis telix:73
-teji telix:76
-teke telix:76
-tela telix:89
-telt telix:74
-teme telix:88
-tend telix:95 | Có xu hướng; chăm sóc
-tepe telix:88
-tepp telix:28
-tequ telix:71
-term telix:97 | Thuật ngữ; kỳ hạn; điều khoản
-tero telix:89
-tery telix:63
-tese telix:89
-tesi telix:89
-teun telix:59
-tewu telix:79
-texu telix:71
-tezo telix:76
-tget telix:59
-tgif telix:41
-thal telix:52
-tham telix:41
-thar telix:52
-thas telix:63
-thaw telix:34
-thay telix:34
-thee telix:35 | Ngươi/bạn (cổ ngữ)
-thei telix:13
-thel telix:52
-thep telix:41
-ther telix:52
-thet telix:52
-thez telix:23
-thid telix:41
-thii telix:9
-thik telix:23
-thir telix:52
-thit telix:52
-thls telix:3
-thos telix:63
-thre telix:7
-thro telix:7
-thrt telix:3
-thru telix:30 | Qua, xuyên qua (through, viết tắt)
-thse telix:7
-thun telix:41
-thus telix:96 | Do đó, vì vậy
-tiba telix:88
-tice telix:88
-tich telix:55
-tics telix:76
-tidu telix:83
-tieh telix:52
-tier telix:95 | Tầng, hạng, cấp bậc
-ties telix:96 | Cà vạt; mối quan hệ; hoà
-tieu telix:11
-tifu telix:79
-tige telix:88
-tigh telix:55
-tihu telix:79
-tila telix:89
-tind telix:68
-tins telix:80
-tint telix:74
-tipu telix:83
-tiqu telix:71
-tire telix:96 | Lốp xe; mệt
-tisi telix:89
-tiss telix:56
-tive telix:84
-tixi telix:76
-tiye telix:84
-tjme telix:4
-tlak telix:35
-tlat telix:66
-tlhe telix:7
-tlne telix:10
-tmat telix:59
-tode telix:88
-toed telix:59
-toei telix:12
-toes telix:74
-toey telix:52
-toft telix:63
-togs telix:76
-toil telix:66
-toit telix:66
-tojo telix:76
-toke telix:76
-tola telix:90
-told telix:97 | Đã nói/kể
-tomb telix:61
-tonk telix:46
-tons telix:96 | Tấn; rất nhiều
-tope telix:89
-topi telix:89
-tord telix:68
-tore telix:90
-torg telix:68
-torn telix:74
-torp telix:68
-tort telix:74
-tose telix:90
-toti telix:90
-tout telix:59
-tows telix:72
-toxo telix:76
-toye telix:84
-trac telix:59
-trag telix:59
-trak telix:35
-tres telix:74
-trib telix:59
-tric telix:59
-troc telix:59
-trog telix:59
-trom telix:59
-trop telix:59
-trot telix:66
-trou telix:14
-trow telix:52
-trud telix:50
-truk telix:28
-trun telix:59
-tsks telix:3
-tthe telix:4
-ttle telix:5
-tuam telix:50
-tubu telix:78
-tuco telix:83
-tude telix:83
-tudi telix:83
-tuen telix:59
-tufo telix:79
-tuft telix:55
-tugs telix:71
-tulu telix:83
-tunc telix:61
-tuns telix:76
-tunt telix:68
-tupa telix:83
-tuqi telix:72
-tura telix:89
-turi telix:89
-tuts telix:76
-tutt telix:35
-tuum telix:17
-tuur telix:21
-tuya telix:79
-twas telix:63
-twee telix:9
-twwo telix:3
-tybo telix:6
-tyce telix:6
-tyke telix:4
-tyko telix:4
-tylo telix:7
-tyne telix:7
-tyno telix:7
-tyou telix:12
-tyro telix:7
-tzar telix:35
+## tacs
+
+### telix
+
+percentile: 76
+
+## tacy
+
+### telix
+
+percentile: 55
+
+## tadd
+
+### telix
+
+percentile: 28
+
+## tade
+
+### telix
+
+percentile: 88
+
+## tadu
+
+### telix
+
+percentile: 83
+
+## taek
+
+### telix
+
+percentile: 34
+
+## tael
+
+### telix
+
+percentile: 66
+
+## tafe
+
+### telix
+
+percentile: 84
+
+## taff
+
+### telix
+
+percentile: 20
+
+## tafu
+
+### telix
+
+percentile: 79
+
+## tagi
+
+### telix
+
+percentile: 88
+
+## tahu
+
+### telix
+
+percentile: 79
+
+## taia
+
+### telix
+
+percentile: 12
+
+## tain
+
+### telix
+
+percentile: 66
+
+## tair
+
+### telix
+
+percentile: 66
+
+## tait
+
+### telix
+
+percentile: 66
+
+## taja
+
+### telix
+
+percentile: 76
+
+## talc
+
+### telix
+
+percentile: 68
+
+## taml
+
+### telix
+
+percentile: 68
+
+## tamm
+
+### telix
+
+percentile: 28
+
+## tamp
+
+### telix
+
+percentile: 61
+
+## tand
+
+### telix
+
+percentile: 68
+
+## tant
+
+### telix
+
+percentile: 73
+
+## targ
+
+### telix
+
+percentile: 68
+
+## tarp
+
+### telix
+
+percentile: 68
+
+## tase
+
+### telix
+
+percentile: 89
+
+## tatp
+
+### telix
+
+percentile: 68
+
+## taub
+
+### telix
+
+percentile: 50
+
+## taut
+
+### telix
+
+percentile: 59
+
+## tave
+
+### telix
+
+percentile: 84
+
+## taye
+
+### telix
+
+percentile: 84
+
+## taza
+
+### telix
+
+percentile: 76
+
+## tbag
+
+### telix
+
+percentile: 50
+
+## tbat
+
+### telix
+
+percentile: 59
+
+## tcha
+
+### telix
+
+percentile: 6
+
+## tcog
+
+### telix
+
+percentile: 50
+
+## tday
+
+### telix
+
+percentile: 41
+
+## tdog
+
+### telix
+
+percentile: 50
+
+## tdon
+
+### telix
+
+percentile: 59
+
+## teat
+
+### telix
+
+percentile: 66
+
+## teca
+
+### telix
+
+percentile: 88
+
+## teci
+
+### telix
+
+percentile: 88
+
+## teco
+
+### telix
+
+percentile: 88
+
+## teed
+
+### telix
+
+percentile: 25
+
+## teee
+
+### telix
+
+percentile: 2
+
+## teel
+
+### telix
+
+percentile: 31
+
+## teem
+
+### telix
+
+percentile: 25
+
+## tees
+
+### telix
+
+percentile: 44
+
+## teii
+
+### telix
+
+percentile: 7
+
+## teis
+
+### telix
+
+percentile: 73
+
+## teji
+
+### telix
+
+percentile: 76
+
+## teke
+
+### telix
+
+percentile: 76
+
+## tela
+
+### telix
+
+percentile: 89
+
+## telt
+
+### telix
+
+percentile: 74
+
+## teme
+
+### telix
+
+percentile: 88
+
+## tend
+
+### telix
+
+percentile: 95
+meaning: Có xu hướng; chăm sóc
+
+## tepe
+
+### telix
+
+percentile: 88
+
+## tepp
+
+### telix
+
+percentile: 28
+
+## tequ
+
+### telix
+
+percentile: 71
+
+## term
+
+### telix
+
+percentile: 97
+meaning: Thuật ngữ; kỳ hạn; điều khoản
+
+## tero
+
+### telix
+
+percentile: 89
+
+## tery
+
+### telix
+
+percentile: 63
+
+## tese
+
+### telix
+
+percentile: 89
+
+## tesi
+
+### telix
+
+percentile: 89
+
+## teun
+
+### telix
+
+percentile: 59
+
+## tewu
+
+### telix
+
+percentile: 79
+
+## texu
+
+### telix
+
+percentile: 71
+
+## tezo
+
+### telix
+
+percentile: 76
+
+## tget
+
+### telix
+
+percentile: 59
+
+## tgif
+
+### telix
+
+percentile: 41
+
+## thal
+
+### telix
+
+percentile: 52
+
+## tham
+
+### telix
+
+percentile: 41
+
+## thar
+
+### telix
+
+percentile: 52
+
+## thas
+
+### telix
+
+percentile: 63
+
+## thaw
+
+### telix
+
+percentile: 34
+
+## thay
+
+### telix
+
+percentile: 34
+
+## thee
+
+### telix
+
+percentile: 35
+meaning: Ngươi/bạn (cổ ngữ)
+
+## thei
+
+### telix
+
+percentile: 13
+
+## thel
+
+### telix
+
+percentile: 52
+
+## thep
+
+### telix
+
+percentile: 41
+
+## ther
+
+### telix
+
+percentile: 52
+
+## thet
+
+### telix
+
+percentile: 52
+
+## thez
+
+### telix
+
+percentile: 23
+
+## thid
+
+### telix
+
+percentile: 41
+
+## thii
+
+### telix
+
+percentile: 9
+
+## thik
+
+### telix
+
+percentile: 23
+
+## thir
+
+### telix
+
+percentile: 52
+
+## thit
+
+### telix
+
+percentile: 52
+
+## thls
+
+### telix
+
+percentile: 3
+
+## thos
+
+### telix
+
+percentile: 63
+
+## thre
+
+### telix
+
+percentile: 7
+
+## thro
+
+### telix
+
+percentile: 7
+
+## thrt
+
+### telix
+
+percentile: 3
+
+## thru
+
+### telix
+
+percentile: 30
+meaning: Qua, xuyên qua (through, viết tắt)
+
+## thse
+
+### telix
+
+percentile: 7
+
+## thun
+
+### telix
+
+percentile: 41
+
+## thus
+
+### telix
+
+percentile: 96
+meaning: Do đó, vì vậy
+
+## tiba
+
+### telix
+
+percentile: 88
+
+## tice
+
+### telix
+
+percentile: 88
+
+## tich
+
+### telix
+
+percentile: 55
+
+## tics
+
+### telix
+
+percentile: 76
+
+## tidu
+
+### telix
+
+percentile: 83
+
+## tieh
+
+### telix
+
+percentile: 52
+
+## tier
+
+### telix
+
+percentile: 95
+meaning: Tầng, hạng, cấp bậc
+
+## ties
+
+### telix
+
+percentile: 96
+meaning: Cà vạt; mối quan hệ; hoà
+
+## tieu
+
+### telix
+
+percentile: 11
+
+## tifu
+
+### telix
+
+percentile: 79
+
+## tige
+
+### telix
+
+percentile: 88
+
+## tigh
+
+### telix
+
+percentile: 55
+
+## tihu
+
+### telix
+
+percentile: 79
+
+## tila
+
+### telix
+
+percentile: 89
+
+## tind
+
+### telix
+
+percentile: 68
+
+## tins
+
+### telix
+
+percentile: 80
+
+## tint
+
+### telix
+
+percentile: 74
+
+## tipu
+
+### telix
+
+percentile: 83
+
+## tiqu
+
+### telix
+
+percentile: 71
+
+## tire
+
+### telix
+
+percentile: 96
+meaning: Lốp xe; mệt
+
+## tisi
+
+### telix
+
+percentile: 89
+
+## tiss
+
+### telix
+
+percentile: 56
+
+## tive
+
+### telix
+
+percentile: 84
+
+## tixi
+
+### telix
+
+percentile: 76
+
+## tiye
+
+### telix
+
+percentile: 84
+
+## tjme
+
+### telix
+
+percentile: 4
+
+## tlak
+
+### telix
+
+percentile: 35
+
+## tlat
+
+### telix
+
+percentile: 66
+
+## tlhe
+
+### telix
+
+percentile: 7
+
+## tlne
+
+### telix
+
+percentile: 10
+
+## tmat
+
+### telix
+
+percentile: 59
+
+## tode
+
+### telix
+
+percentile: 88
+
+## toed
+
+### telix
+
+percentile: 59
+
+## toei
+
+### telix
+
+percentile: 12
+
+## toes
+
+### telix
+
+percentile: 74
+
+## toey
+
+### telix
+
+percentile: 52
+
+## toft
+
+### telix
+
+percentile: 63
+
+## togs
+
+### telix
+
+percentile: 76
+
+## toil
+
+### telix
+
+percentile: 66
+
+## toit
+
+### telix
+
+percentile: 66
+
+## tojo
+
+### telix
+
+percentile: 76
+
+## toke
+
+### telix
+
+percentile: 76
+
+## tola
+
+### telix
+
+percentile: 90
+
+## told
+
+### telix
+
+percentile: 97
+meaning: Đã nói/kể
+
+## tomb
+
+### telix
+
+percentile: 61
+
+## tonk
+
+### telix
+
+percentile: 46
+
+## tons
+
+### telix
+
+percentile: 96
+meaning: Tấn; rất nhiều
+
+## tope
+
+### telix
+
+percentile: 89
+
+## topi
+
+### telix
+
+percentile: 89
+
+## tord
+
+### telix
+
+percentile: 68
+
+## tore
+
+### telix
+
+percentile: 90
+
+## torg
+
+### telix
+
+percentile: 68
+
+## torn
+
+### telix
+
+percentile: 74
+
+## torp
+
+### telix
+
+percentile: 68
+
+## tort
+
+### telix
+
+percentile: 74
+
+## tose
+
+### telix
+
+percentile: 90
+
+## toti
+
+### telix
+
+percentile: 90
+
+## tout
+
+### telix
+
+percentile: 59
+
+## tows
+
+### telix
+
+percentile: 72
+
+## toxo
+
+### telix
+
+percentile: 76
+
+## toye
+
+### telix
+
+percentile: 84
+
+## trac
+
+### telix
+
+percentile: 59
+
+## trag
+
+### telix
+
+percentile: 59
+
+## trak
+
+### telix
+
+percentile: 35
+
+## tres
+
+### telix
+
+percentile: 74
+
+## trib
+
+### telix
+
+percentile: 59
+
+## tric
+
+### telix
+
+percentile: 59
+
+## troc
+
+### telix
+
+percentile: 59
+
+## trog
+
+### telix
+
+percentile: 59
+
+## trom
+
+### telix
+
+percentile: 59
+
+## trop
+
+### telix
+
+percentile: 59
+
+## trot
+
+### telix
+
+percentile: 66
+
+## trou
+
+### telix
+
+percentile: 14
+
+## trow
+
+### telix
+
+percentile: 52
+
+## trud
+
+### telix
+
+percentile: 50
+
+## truk
+
+### telix
+
+percentile: 28
+
+## trun
+
+### telix
+
+percentile: 59
+
+## tsks
+
+### telix
+
+percentile: 3
+
+## tthe
+
+### telix
+
+percentile: 4
+
+## ttle
+
+### telix
+
+percentile: 5
+
+## tuam
+
+### telix
+
+percentile: 50
+
+## tubu
+
+### telix
+
+percentile: 78
+
+## tuco
+
+### telix
+
+percentile: 83
+
+## tude
+
+### telix
+
+percentile: 83
+
+## tudi
+
+### telix
+
+percentile: 83
+
+## tuen
+
+### telix
+
+percentile: 59
+
+## tufo
+
+### telix
+
+percentile: 79
+
+## tuft
+
+### telix
+
+percentile: 55
+
+## tugs
+
+### telix
+
+percentile: 71
+
+## tulu
+
+### telix
+
+percentile: 83
+
+## tunc
+
+### telix
+
+percentile: 61
+
+## tuns
+
+### telix
+
+percentile: 76
+
+## tunt
+
+### telix
+
+percentile: 68
+
+## tupa
+
+### telix
+
+percentile: 83
+
+## tuqi
+
+### telix
+
+percentile: 72
+
+## tura
+
+### telix
+
+percentile: 89
+
+## turi
+
+### telix
+
+percentile: 89
+
+## tuts
+
+### telix
+
+percentile: 76
+
+## tutt
+
+### telix
+
+percentile: 35
+
+## tuum
+
+### telix
+
+percentile: 17
+
+## tuur
+
+### telix
+
+percentile: 21
+
+## tuya
+
+### telix
+
+percentile: 79
+
+## twas
+
+### telix
+
+percentile: 63
+
+## twee
+
+### telix
+
+percentile: 9
+
+## twwo
+
+### telix
+
+percentile: 3
+
+## tybo
+
+### telix
+
+percentile: 6
+
+## tyce
+
+### telix
+
+percentile: 6
+
+## tyke
+
+### telix
+
+percentile: 4
+
+## tyko
+
+### telix
+
+percentile: 4
+
+## tylo
+
+### telix
+
+percentile: 7
+
+## tyne
+
+### telix
+
+percentile: 7
+
+## tyno
+
+### telix
+
+percentile: 7
+
+## tyou
+
+### telix
+
+percentile: 12
+
+## tyro
+
+### telix
+
+percentile: 7
+
+## tzar
+
+### telix
+
+percentile: 35

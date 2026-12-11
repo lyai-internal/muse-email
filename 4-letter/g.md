@@ -1,193 +1,1152 @@
 # 4-letter @muse.ai — G (191)
 
-gaad telix:20
-gaah telix:18
-gaal telix:25
-gacy telix:43
-gadd telix:21
-gagh telix:43
-gair telix:57
-gait telix:57
-gaja telix:69
-gaju telix:61
-gald telix:60
-gall telix:33
-galu telix:82
-gamp telix:51
-gams telix:69
-gamy telix:43
-gand telix:60
-gane telix:86
-gank telix:36
-gans telix:74
-gaol telix:57
-gape telix:82
-gaps telix:94 | Khoảng trống, kẽ hở
-gard telix:60
-gari telix:86
-garr telix:33
-gasa telix:86
-gash telix:53
-gasp telix:60
-gass telix:44
-gast telix:67
-gath telix:53
-gats telix:74
-gatz telix:36
-gaul telix:48
-gave telix:96 | Đã cho
-gawd telix:43
-gawk telix:24
-gawp telix:43
-gaye telix:78
-gcms telix:3
-gcpd telix:2
-gcse telix:6
-gean telix:57
-geer telix:25
-gehe telix:78
-geht telix:53
-gein telix:57
-geir telix:57
-geje telix:70
-geki telix:70
-gela telix:86
-geld telix:60
-gelf telix:53
-gels telix:74
-gelt telix:67
-gelu telix:82
-gema telix:82
-geol telix:57
-geon telix:57
-gepo telix:82
-gery telix:53
-gesa telix:86
-gesu telix:82
-gete telix:86
-geti telix:86
-gets telix:97 | Nhận được, lấy được
-getz telix:36
-geun telix:48
-gewu telix:73
-geza telix:70
-gget telix:20
-ggfm telix:1
-gggo telix:1
-ggot telix:20
-ghat telix:40
-ghee telix:7
-ghez telix:18
-ghul telix:31
-giap telix:48
-gibb telix:21
-gica telix:82
-gide telix:82
-gies telix:67
-gifs telix:64
-gijs telix:48
-gild telix:60
-gili telix:86
-ging telix:60
-gins telix:74
-gisa telix:86
-gish telix:54
-gisu telix:82
-gits telix:74
-gitu telix:82
-gizi telix:70
-glib telix:48
-glob telix:48
-glom telix:48
-gloy telix:40
-glub telix:38
-glug telix:38
-glum telix:38
-glut telix:48
-glve telix:6
-gmen telix:48
-gmer telix:48
-gmos telix:60
-gnat telix:57
-gnaw telix:40
-goad telix:48
-goan telix:57
-gobs telix:70
-goca telix:82
-godl telix:60
-goer telix:57
-goes telix:96 | Đi
-goff telix:17
-gogu telix:77
-goir telix:57
-gois telix:67
-gola telix:86
-goli telix:86
-goni telix:86
-gonk telix:36
-gora telix:86
-gorg telix:60
-gorm telix:60
-gorn telix:67
-gory telix:54
-goti telix:86
-gots telix:74
-gotu telix:82
-gout telix:48
-gove telix:78
-goys telix:64
-gral telix:57
-grap telix:48
-grat telix:57
-grau telix:12
-grav telix:40
-grea telix:13
-gret telix:57
-grga telix:6
-grig telix:48
-grog telix:48
-groo telix:10
-grop telix:48
-gros telix:67
-grrr telix:0
-grun telix:48
-gsdf telix:2
-gsws telix:3
-gual telix:48
-guar telix:48
-guck telix:23
-guei telix:10
-guen telix:48
-guez telix:21
-guff telix:15
-gufu telix:67
-gums telix:61
-guna telix:82
-gung telix:51
-gunk telix:29
-gupi telix:77
-guqi telix:61
-gurn telix:60
-gusi telix:82
-gute telix:82
-guth telix:43
-guti telix:82
-guto telix:82
-gutu telix:77
-guwu telix:67
-guxu telix:54
-guys telix:96 | Các bạn / mọi người (thân mật)
-guzo telix:62
-gwak telix:18
-gwon telix:40
-gwyn telix:2
-gyal telix:40
-gyda telix:5
-gyms telix:2
-gyno telix:6
-gyoi telix:12
-gyoo telix:7
-gypo telix:5
-gyul telix:31
-gyum telix:25
-gyun telix:31
+## gaad
+
+### telix
+
+percentile: 20
+
+## gaah
+
+### telix
+
+percentile: 18
+
+## gaal
+
+### telix
+
+percentile: 25
+
+## gacy
+
+### telix
+
+percentile: 43
+
+## gadd
+
+### telix
+
+percentile: 21
+
+## gagh
+
+### telix
+
+percentile: 43
+
+## gair
+
+### telix
+
+percentile: 57
+
+## gait
+
+### telix
+
+percentile: 57
+
+## gaja
+
+### telix
+
+percentile: 69
+
+## gaju
+
+### telix
+
+percentile: 61
+
+## gald
+
+### telix
+
+percentile: 60
+
+## gall
+
+### telix
+
+percentile: 33
+
+## galu
+
+### telix
+
+percentile: 82
+
+## gamp
+
+### telix
+
+percentile: 51
+
+## gams
+
+### telix
+
+percentile: 69
+
+## gamy
+
+### telix
+
+percentile: 43
+
+## gand
+
+### telix
+
+percentile: 60
+
+## gane
+
+### telix
+
+percentile: 86
+
+## gank
+
+### telix
+
+percentile: 36
+
+## gans
+
+### telix
+
+percentile: 74
+
+## gaol
+
+### telix
+
+percentile: 57
+
+## gape
+
+### telix
+
+percentile: 82
+
+## gaps
+
+### telix
+
+percentile: 94
+meaning: Khoảng trống, kẽ hở
+
+## gard
+
+### telix
+
+percentile: 60
+
+## gari
+
+### telix
+
+percentile: 86
+
+## garr
+
+### telix
+
+percentile: 33
+
+## gasa
+
+### telix
+
+percentile: 86
+
+## gash
+
+### telix
+
+percentile: 53
+
+## gasp
+
+### telix
+
+percentile: 60
+
+## gass
+
+### telix
+
+percentile: 44
+
+## gast
+
+### telix
+
+percentile: 67
+
+## gath
+
+### telix
+
+percentile: 53
+
+## gats
+
+### telix
+
+percentile: 74
+
+## gatz
+
+### telix
+
+percentile: 36
+
+## gaul
+
+### telix
+
+percentile: 48
+
+## gave
+
+### telix
+
+percentile: 96
+meaning: Đã cho
+
+## gawd
+
+### telix
+
+percentile: 43
+
+## gawk
+
+### telix
+
+percentile: 24
+
+## gawp
+
+### telix
+
+percentile: 43
+
+## gaye
+
+### telix
+
+percentile: 78
+
+## gcms
+
+### telix
+
+percentile: 3
+
+## gcpd
+
+### telix
+
+percentile: 2
+
+## gcse
+
+### telix
+
+percentile: 6
+
+## gean
+
+### telix
+
+percentile: 57
+
+## geer
+
+### telix
+
+percentile: 25
+
+## gehe
+
+### telix
+
+percentile: 78
+
+## geht
+
+### telix
+
+percentile: 53
+
+## gein
+
+### telix
+
+percentile: 57
+
+## geir
+
+### telix
+
+percentile: 57
+
+## geje
+
+### telix
+
+percentile: 70
+
+## geki
+
+### telix
+
+percentile: 70
+
+## gela
+
+### telix
+
+percentile: 86
+
+## geld
+
+### telix
+
+percentile: 60
+
+## gelf
+
+### telix
+
+percentile: 53
+
+## gels
+
+### telix
+
+percentile: 74
+
+## gelt
+
+### telix
+
+percentile: 67
+
+## gelu
+
+### telix
+
+percentile: 82
+
+## gema
+
+### telix
+
+percentile: 82
+
+## geol
+
+### telix
+
+percentile: 57
+
+## geon
+
+### telix
+
+percentile: 57
+
+## gepo
+
+### telix
+
+percentile: 82
+
+## gery
+
+### telix
+
+percentile: 53
+
+## gesa
+
+### telix
+
+percentile: 86
+
+## gesu
+
+### telix
+
+percentile: 82
+
+## gete
+
+### telix
+
+percentile: 86
+
+## geti
+
+### telix
+
+percentile: 86
+
+## gets
+
+### telix
+
+percentile: 97
+meaning: Nhận được, lấy được
+
+## getz
+
+### telix
+
+percentile: 36
+
+## geun
+
+### telix
+
+percentile: 48
+
+## gewu
+
+### telix
+
+percentile: 73
+
+## geza
+
+### telix
+
+percentile: 70
+
+## gget
+
+### telix
+
+percentile: 20
+
+## ggfm
+
+### telix
+
+percentile: 1
+
+## gggo
+
+### telix
+
+percentile: 1
+
+## ggot
+
+### telix
+
+percentile: 20
+
+## ghat
+
+### telix
+
+percentile: 40
+
+## ghee
+
+### telix
+
+percentile: 7
+
+## ghez
+
+### telix
+
+percentile: 18
+
+## ghul
+
+### telix
+
+percentile: 31
+
+## giap
+
+### telix
+
+percentile: 48
+
+## gibb
+
+### telix
+
+percentile: 21
+
+## gica
+
+### telix
+
+percentile: 82
+
+## gide
+
+### telix
+
+percentile: 82
+
+## gies
+
+### telix
+
+percentile: 67
+
+## gifs
+
+### telix
+
+percentile: 64
+
+## gijs
+
+### telix
+
+percentile: 48
+
+## gild
+
+### telix
+
+percentile: 60
+
+## gili
+
+### telix
+
+percentile: 86
+
+## ging
+
+### telix
+
+percentile: 60
+
+## gins
+
+### telix
+
+percentile: 74
+
+## gisa
+
+### telix
+
+percentile: 86
+
+## gish
+
+### telix
+
+percentile: 54
+
+## gisu
+
+### telix
+
+percentile: 82
+
+## gits
+
+### telix
+
+percentile: 74
+
+## gitu
+
+### telix
+
+percentile: 82
+
+## gizi
+
+### telix
+
+percentile: 70
+
+## glib
+
+### telix
+
+percentile: 48
+
+## glob
+
+### telix
+
+percentile: 48
+
+## glom
+
+### telix
+
+percentile: 48
+
+## gloy
+
+### telix
+
+percentile: 40
+
+## glub
+
+### telix
+
+percentile: 38
+
+## glug
+
+### telix
+
+percentile: 38
+
+## glum
+
+### telix
+
+percentile: 38
+
+## glut
+
+### telix
+
+percentile: 48
+
+## glve
+
+### telix
+
+percentile: 6
+
+## gmen
+
+### telix
+
+percentile: 48
+
+## gmer
+
+### telix
+
+percentile: 48
+
+## gmos
+
+### telix
+
+percentile: 60
+
+## gnat
+
+### telix
+
+percentile: 57
+
+## gnaw
+
+### telix
+
+percentile: 40
+
+## goad
+
+### telix
+
+percentile: 48
+
+## goan
+
+### telix
+
+percentile: 57
+
+## gobs
+
+### telix
+
+percentile: 70
+
+## goca
+
+### telix
+
+percentile: 82
+
+## godl
+
+### telix
+
+percentile: 60
+
+## goer
+
+### telix
+
+percentile: 57
+
+## goes
+
+### telix
+
+percentile: 96
+meaning: Đi
+
+## goff
+
+### telix
+
+percentile: 17
+
+## gogu
+
+### telix
+
+percentile: 77
+
+## goir
+
+### telix
+
+percentile: 57
+
+## gois
+
+### telix
+
+percentile: 67
+
+## gola
+
+### telix
+
+percentile: 86
+
+## goli
+
+### telix
+
+percentile: 86
+
+## goni
+
+### telix
+
+percentile: 86
+
+## gonk
+
+### telix
+
+percentile: 36
+
+## gora
+
+### telix
+
+percentile: 86
+
+## gorg
+
+### telix
+
+percentile: 60
+
+## gorm
+
+### telix
+
+percentile: 60
+
+## gorn
+
+### telix
+
+percentile: 67
+
+## gory
+
+### telix
+
+percentile: 54
+
+## goti
+
+### telix
+
+percentile: 86
+
+## gots
+
+### telix
+
+percentile: 74
+
+## gotu
+
+### telix
+
+percentile: 82
+
+## gout
+
+### telix
+
+percentile: 48
+
+## gove
+
+### telix
+
+percentile: 78
+
+## goys
+
+### telix
+
+percentile: 64
+
+## gral
+
+### telix
+
+percentile: 57
+
+## grap
+
+### telix
+
+percentile: 48
+
+## grat
+
+### telix
+
+percentile: 57
+
+## grau
+
+### telix
+
+percentile: 12
+
+## grav
+
+### telix
+
+percentile: 40
+
+## grea
+
+### telix
+
+percentile: 13
+
+## gret
+
+### telix
+
+percentile: 57
+
+## grga
+
+### telix
+
+percentile: 6
+
+## grig
+
+### telix
+
+percentile: 48
+
+## grog
+
+### telix
+
+percentile: 48
+
+## groo
+
+### telix
+
+percentile: 10
+
+## grop
+
+### telix
+
+percentile: 48
+
+## gros
+
+### telix
+
+percentile: 67
+
+## grrr
+
+### telix
+
+percentile: 0
+
+## grun
+
+### telix
+
+percentile: 48
+
+## gsdf
+
+### telix
+
+percentile: 2
+
+## gsws
+
+### telix
+
+percentile: 3
+
+## gual
+
+### telix
+
+percentile: 48
+
+## guar
+
+### telix
+
+percentile: 48
+
+## guck
+
+### telix
+
+percentile: 23
+
+## guei
+
+### telix
+
+percentile: 10
+
+## guen
+
+### telix
+
+percentile: 48
+
+## guez
+
+### telix
+
+percentile: 21
+
+## guff
+
+### telix
+
+percentile: 15
+
+## gufu
+
+### telix
+
+percentile: 67
+
+## gums
+
+### telix
+
+percentile: 61
+
+## guna
+
+### telix
+
+percentile: 82
+
+## gung
+
+### telix
+
+percentile: 51
+
+## gunk
+
+### telix
+
+percentile: 29
+
+## gupi
+
+### telix
+
+percentile: 77
+
+## guqi
+
+### telix
+
+percentile: 61
+
+## gurn
+
+### telix
+
+percentile: 60
+
+## gusi
+
+### telix
+
+percentile: 82
+
+## gute
+
+### telix
+
+percentile: 82
+
+## guth
+
+### telix
+
+percentile: 43
+
+## guti
+
+### telix
+
+percentile: 82
+
+## guto
+
+### telix
+
+percentile: 82
+
+## gutu
+
+### telix
+
+percentile: 77
+
+## guwu
+
+### telix
+
+percentile: 67
+
+## guxu
+
+### telix
+
+percentile: 54
+
+## guys
+
+### telix
+
+percentile: 96
+meaning: Các bạn / mọi người (thân mật)
+
+## guzo
+
+### telix
+
+percentile: 62
+
+## gwak
+
+### telix
+
+percentile: 18
+
+## gwon
+
+### telix
+
+percentile: 40
+
+## gwyn
+
+### telix
+
+percentile: 2
+
+## gyal
+
+### telix
+
+percentile: 40
+
+## gyda
+
+### telix
+
+percentile: 5
+
+## gyms
+
+### telix
+
+percentile: 2
+
+## gyno
+
+### telix
+
+percentile: 6
+
+## gyoi
+
+### telix
+
+percentile: 12
+
+## gyoo
+
+### telix
+
+percentile: 7
+
+## gypo
+
+### telix
+
+percentile: 5
+
+## gyul
+
+### telix
+
+percentile: 31
+
+## gyum
+
+### telix
+
+percentile: 25
+
+## gyun
+
+### telix
+
+percentile: 31

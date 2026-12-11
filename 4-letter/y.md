@@ -1,89 +1,524 @@
 # 4-letter @muse.ai — Y (87)
 
-yaah telix:16
-yaar telix:22
-yaay telix:16
-yack telix:24
-yafa telix:77
-yagu telix:74
-yahh telix:16
-yaks telix:42
-yala telix:85
-yalu telix:80
-yamu telix:74
-yapo telix:80
-yaps telix:65
-yard telix:95 | Sân; đơn vị yard
-yare telix:85
-yarr telix:29
-yaru telix:80
-yate telix:85
-yaur telix:42
-yawl telix:46
-yeap telix:42
-yeas telix:64
-yeba telix:80
-yech telix:37
-yeda telix:80
-yedo telix:80
-yelu telix:80
-yema telix:80
-yemm telix:19
-yemu telix:74
-yens telix:72
-yeol telix:53
-yeom telix:42
-yeow telix:35
-yerh telix:46
-yero telix:85
-yesh telix:46
-yesl telix:64
-yetu telix:80
-yeuk telix:19
-yeun telix:42
-yeux telix:19
-yeya telix:77
-ygor telix:42
-yhay telix:23
-yhis telix:47
-yide telix:80
-yids telix:65
-yien telix:53
-yifa telix:77
-yigu telix:74
-yihu telix:72
-yiku telix:56
-yila telix:85
-yinu telix:80
-yipe telix:80
-yipo telix:80
-yips telix:65
-yisa telix:85
-yles telix:64
-yobi telix:80
-yobs telix:65
-yoku telix:56
-yool telix:22
-yoou telix:5
-yore telix:85
-yost telix:64
-yotz telix:30
-youa telix:9
-youd telix:32
-youe telix:9
-youl telix:42
-youn telix:42
-yout telix:42
-yove telix:77
-yoza telix:65
-yrus telix:55
-ytet telix:53
-yuci telix:74
-yuet telix:42
-yugi telix:74
-yurt telix:55
-yury telix:37
-yuur telix:16
-yvan telix:35
-ywca telix:4
-yyit telix:16
+## yaah
+
+### telix
+
+percentile: 16
+
+## yaar
+
+### telix
+
+percentile: 22
+
+## yaay
+
+### telix
+
+percentile: 16
+
+## yack
+
+### telix
+
+percentile: 24
+
+## yafa
+
+### telix
+
+percentile: 77
+
+## yagu
+
+### telix
+
+percentile: 74
+
+## yahh
+
+### telix
+
+percentile: 16
+
+## yaks
+
+### telix
+
+percentile: 42
+
+## yala
+
+### telix
+
+percentile: 85
+
+## yalu
+
+### telix
+
+percentile: 80
+
+## yamu
+
+### telix
+
+percentile: 74
+
+## yapo
+
+### telix
+
+percentile: 80
+
+## yaps
+
+### telix
+
+percentile: 65
+
+## yard
+
+### telix
+
+percentile: 95
+meaning: Sân; đơn vị yard
+
+## yare
+
+### telix
+
+percentile: 85
+
+## yarr
+
+### telix
+
+percentile: 29
+
+## yaru
+
+### telix
+
+percentile: 80
+
+## yate
+
+### telix
+
+percentile: 85
+
+## yaur
+
+### telix
+
+percentile: 42
+
+## yawl
+
+### telix
+
+percentile: 46
+
+## yeap
+
+### telix
+
+percentile: 42
+
+## yeas
+
+### telix
+
+percentile: 64
+
+## yeba
+
+### telix
+
+percentile: 80
+
+## yech
+
+### telix
+
+percentile: 37
+
+## yeda
+
+### telix
+
+percentile: 80
+
+## yedo
+
+### telix
+
+percentile: 80
+
+## yelu
+
+### telix
+
+percentile: 80
+
+## yema
+
+### telix
+
+percentile: 80
+
+## yemm
+
+### telix
+
+percentile: 19
+
+## yemu
+
+### telix
+
+percentile: 74
+
+## yens
+
+### telix
+
+percentile: 72
+
+## yeol
+
+### telix
+
+percentile: 53
+
+## yeom
+
+### telix
+
+percentile: 42
+
+## yeow
+
+### telix
+
+percentile: 35
+
+## yerh
+
+### telix
+
+percentile: 46
+
+## yero
+
+### telix
+
+percentile: 85
+
+## yesh
+
+### telix
+
+percentile: 46
+
+## yesl
+
+### telix
+
+percentile: 64
+
+## yetu
+
+### telix
+
+percentile: 80
+
+## yeuk
+
+### telix
+
+percentile: 19
+
+## yeun
+
+### telix
+
+percentile: 42
+
+## yeux
+
+### telix
+
+percentile: 19
+
+## yeya
+
+### telix
+
+percentile: 77
+
+## ygor
+
+### telix
+
+percentile: 42
+
+## yhay
+
+### telix
+
+percentile: 23
+
+## yhis
+
+### telix
+
+percentile: 47
+
+## yide
+
+### telix
+
+percentile: 80
+
+## yids
+
+### telix
+
+percentile: 65
+
+## yien
+
+### telix
+
+percentile: 53
+
+## yifa
+
+### telix
+
+percentile: 77
+
+## yigu
+
+### telix
+
+percentile: 74
+
+## yihu
+
+### telix
+
+percentile: 72
+
+## yiku
+
+### telix
+
+percentile: 56
+
+## yila
+
+### telix
+
+percentile: 85
+
+## yinu
+
+### telix
+
+percentile: 80
+
+## yipe
+
+### telix
+
+percentile: 80
+
+## yipo
+
+### telix
+
+percentile: 80
+
+## yips
+
+### telix
+
+percentile: 65
+
+## yisa
+
+### telix
+
+percentile: 85
+
+## yles
+
+### telix
+
+percentile: 64
+
+## yobi
+
+### telix
+
+percentile: 80
+
+## yobs
+
+### telix
+
+percentile: 65
+
+## yoku
+
+### telix
+
+percentile: 56
+
+## yool
+
+### telix
+
+percentile: 22
+
+## yoou
+
+### telix
+
+percentile: 5
+
+## yore
+
+### telix
+
+percentile: 85
+
+## yost
+
+### telix
+
+percentile: 64
+
+## yotz
+
+### telix
+
+percentile: 30
+
+## youa
+
+### telix
+
+percentile: 9
+
+## youd
+
+### telix
+
+percentile: 32
+
+## youe
+
+### telix
+
+percentile: 9
+
+## youl
+
+### telix
+
+percentile: 42
+
+## youn
+
+### telix
+
+percentile: 42
+
+## yout
+
+### telix
+
+percentile: 42
+
+## yove
+
+### telix
+
+percentile: 77
+
+## yoza
+
+### telix
+
+percentile: 65
+
+## yrus
+
+### telix
+
+percentile: 55
+
+## ytet
+
+### telix
+
+percentile: 53
+
+## yuci
+
+### telix
+
+percentile: 74
+
+## yuet
+
+### telix
+
+percentile: 42
+
+## yugi
+
+### telix
+
+percentile: 74
+
+## yurt
+
+### telix
+
+percentile: 55
+
+## yury
+
+### telix
+
+percentile: 37
+
+## yuur
+
+### telix
+
+percentile: 16
+
+## yvan
+
+### telix
+
+percentile: 35
+
+## ywca
+
+### telix
+
+percentile: 4
+
+## yyit
+
+### telix
+
+percentile: 16

@@ -1,40 +1,40 @@
 # 3-letter @muse.ai — I (38)
 
-- iab@muse.ai
-- iaw@muse.ai
-- ibn@muse.ai
-- ibo@muse.ai
-- ibp@muse.ai
-- ibs@muse.ai
-- icf@muse.ai
-- icm@muse.ai
-- ied@muse.ai
-- ier@muse.ai
-- ies@muse.ai
-- iet@muse.ai
-- ife@muse.ai
-- ifl@muse.ai
-- ift@muse.ai
-- ige@muse.ai
-- igf@muse.ai
-- igh@muse.ai
-- iha@muse.ai
-- ihe@muse.ai
-- ihm@muse.ai
-- ihn@muse.ai
-- ihr@muse.ai
-- ijo@muse.ai
-- ikf@muse.ai
-- iob@muse.ai
-- iom@muse.ai
-- ipu@muse.ai
-- iqs@muse.ai
-- irb@muse.ai
-- irk@muse.ai
-- irm@muse.ai
-- irt@muse.ai
-- isl@muse.ai
-- isr@muse.ai
-- iud@muse.ai
-- ivc@muse.ai
-- ivf@muse.ai
+iab
+iaw
+ibn
+ibo
+ibp
+ibs
+icf
+icm
+ied
+ier
+ies
+iet
+ife
+ifl
+ift
+ige
+igf
+igh
+iha
+ihe
+ihm
+ihn
+ihr
+ijo
+ikf
+iob
+iom
+ipu
+iqs
+irb
+irk
+irm
+irt
+isl
+isr
+iud
+ivc
+ivf

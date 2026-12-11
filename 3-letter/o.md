@@ -1,29 +1,29 @@
 # 3-letter @muse.ai — O (27)
 
-- oad@muse.ai
-- oaf@muse.ai
-- ocd@muse.ai
-- oed@muse.ai
-- oer@muse.ai
-- oex@muse.ai
-- ofe@muse.ai
-- ofr@muse.ai
-- ogl@muse.ai
-- ohd@muse.ai
-- ohe@muse.ai
-- ohl@muse.ai
-- ohn@muse.ai
-- oja@muse.ai
-- ojt@muse.ai
-- olt@muse.ai
-- opr@muse.ai
-- orf@muse.ai
-- oti@muse.ai
-- ouf@muse.ai
-- ouh@muse.ai
-- oul@muse.ai
-- oum@muse.ai
-- owh@muse.ai
-- ows@muse.ai
-- owt@muse.ai
-- oxe@muse.ai
+oad
+oaf
+ocd
+oed
+oer
+oex
+ofe
+ofr
+ogl
+ohd
+ohe
+ohl
+ohn
+oja
+ojt
+olt
+opr
+orf
+oti
+ouf
+ouh
+oul
+oum
+owh
+ows
+owt
+oxe

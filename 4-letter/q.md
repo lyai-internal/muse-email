@@ -1,43 +1,43 @@
 # 4-letter @muse.ai — Q (41)
 
-- qali@muse.ai
-- qazi@muse.ai
-- qibu@muse.ai
-- qide@muse.ai
-- qidi@muse.ai
-- qifa@muse.ai
-- qiju@muse.ai
-- qika@muse.ai
-- qike@muse.ai
-- qine@muse.ai
-- qinu@muse.ai
-- qipa@muse.ai
-- qipu@muse.ai
-- qiqu@muse.ai
-- qisi@muse.ai
-- qiwu@muse.ai
-- qiyi@muse.ai
-- qkay@muse.ai
-- qual@muse.ai
-- qudi@muse.ai
-- quel@muse.ai
-- quem@muse.ai
-- quge@muse.ai
-- quid@muse.ai
-- quik@muse.ai
-- quim@muse.ai
-- quis@muse.ai
-- quke@muse.ai
-- qule@muse.ai
-- qulu@muse.ai
-- qumu@muse.ai
-- quoc@muse.ai
-- quod@muse.ai
-- quoi@muse.ai
-- quot@muse.ai
-- quqi@muse.ai
-- quru@muse.ai
-- qusu@muse.ai
-- qutb@muse.ai
-- quti@muse.ai
-- quxi@muse.ai
+qali
+qazi
+qibu
+qide
+qidi
+qifa
+qiju
+qika
+qike
+qine
+qinu
+qipa
+qipu
+qiqu
+qisi
+qiwu
+qiyi
+qkay
+qual
+qudi
+quel
+quem
+quge
+quid
+quik
+quim
+quis
+quke
+qule
+qulu
+qumu
+quoc
+quod
+quoi
+quot
+quqi
+quru
+qusu
+qutb
+quti
+quxi

@@ -1,33 +1,33 @@
 # 3-letter @muse.ai — P (31)
 
-- pah@muse.ai
-- pba@muse.ai
-- pbj@muse.ai
-- pby@muse.ai
-- pco@muse.ai
-- pdb@muse.ai
-- pdq@muse.ai
-- pdr@muse.ai
-- peu@muse.ai
-- pfc@muse.ai
-- pff@muse.ai
-- pft@muse.ai
-- pgi@muse.ai
-- phu@muse.ai
-- pib@muse.ai
-- pif@muse.ai
-- pjs@muse.ai
-- plf@muse.ai
-- pma@muse.ai
-- pms@muse.ai
-- pmt@muse.ai
-- poa@muse.ai
-- prg@muse.ai
-- psu@muse.ai
-- puc@muse.ai
-- puk@muse.ai
-- pul@muse.ai
-- puo@muse.ai
-- pye@muse.ai
-- pyg@muse.ai
-- pym@muse.ai
+pah
+pba
+pbj
+pby
+pco
+pdb
+pdq
+pdr
+peu
+pfc
+pff
+pft
+pgi
+phu
+pib
+pif
+pjs
+plf
+pma
+pms
+pmt
+poa
+prg
+psu
+puc
+puk
+pul
+puo
+pye
+pyg
+pym

@@ -1,22 +1,22 @@
 # 3-letter @muse.ai — A (20)
 
-- aek@muse.ai
-- aey@muse.ai
-- afb@muse.ai
-- afe@muse.ai
-- afr@muse.ai
-- agh@muse.ai
-- ahf@muse.ai
-- alk@muse.ai
-- alw@muse.ai
-- aof@muse.ai
-- aow@muse.ai
-- asg@muse.ai
-- atd@muse.ai
-- auf@muse.ai
-- auh@muse.ai
-- avm@muse.ai
-- avr@muse.ai
-- awf@muse.ai
-- awh@muse.ai
-- ays@muse.ai
+aek
+aey
+afb
+afe
+afr
+agh
+ahf
+alk
+alw
+aof
+aow
+asg
+atd
+auf
+auh
+avm
+avr
+awf
+awh
+ays

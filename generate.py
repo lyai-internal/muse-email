@@ -17,5 +17,5 @@ for length in (3, 4):
         with open(os.path.join(d, f'{letter}.md'), 'w') as f:
             f.write(f"# {length}-letter @muse.ai \u2014 {letter.upper()} ({len(hs)})\n\n")
             for h in hs:
-                f.write(f"- {h}@muse.ai\n")
+                f.write(f"{h}\n")
 print('done')

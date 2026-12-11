@@ -1,25 +1,25 @@
 # 3-letter @muse.ai — B (23)
 
-- baj@muse.ai
-- bcu@muse.ai
-- bdk@muse.ai
-- bdy@muse.ai
-- beh@muse.ai
-- bem@muse.ai
-- bga@muse.ai
-- bij@muse.ai
-- blo@muse.ai
-- bnp@muse.ai
-- bpa@muse.ai
-- bpo@muse.ai
-- bps@muse.ai
-- bqe@muse.ai
-- bse@muse.ai
-- bsf@muse.ai
-- btf@muse.ai
-- bti@muse.ai
-- btk@muse.ai
-- btv@muse.ai
-- bul@muse.ai
-- bwv@muse.ai
-- bya@muse.ai
+baj
+bcu
+bdk
+bdy
+beh
+bem
+bga
+bij
+blo
+bnp
+bpa
+bpo
+bps
+bqe
+bse
+bsf
+btf
+bti
+btk
+btv
+bul
+bwv
+bya

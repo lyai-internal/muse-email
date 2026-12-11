@@ -1,89 +1,89 @@
 # 4-letter @muse.ai — Y (87)
 
-- yaah@muse.ai
-- yaar@muse.ai
-- yaay@muse.ai
-- yack@muse.ai
-- yafa@muse.ai
-- yagu@muse.ai
-- yahh@muse.ai
-- yaks@muse.ai
-- yala@muse.ai
-- yalu@muse.ai
-- yamu@muse.ai
-- yapo@muse.ai
-- yaps@muse.ai
-- yard@muse.ai
-- yare@muse.ai
-- yarr@muse.ai
-- yaru@muse.ai
-- yate@muse.ai
-- yaur@muse.ai
-- yawl@muse.ai
-- yeap@muse.ai
-- yeas@muse.ai
-- yeba@muse.ai
-- yech@muse.ai
-- yeda@muse.ai
-- yedo@muse.ai
-- yelu@muse.ai
-- yema@muse.ai
-- yemm@muse.ai
-- yemu@muse.ai
-- yens@muse.ai
-- yeol@muse.ai
-- yeom@muse.ai
-- yeow@muse.ai
-- yerh@muse.ai
-- yero@muse.ai
-- yesh@muse.ai
-- yesl@muse.ai
-- yetu@muse.ai
-- yeuk@muse.ai
-- yeun@muse.ai
-- yeux@muse.ai
-- yeya@muse.ai
-- ygor@muse.ai
-- yhay@muse.ai
-- yhis@muse.ai
-- yide@muse.ai
-- yids@muse.ai
-- yien@muse.ai
-- yifa@muse.ai
-- yigu@muse.ai
-- yihu@muse.ai
-- yiku@muse.ai
-- yila@muse.ai
-- yinu@muse.ai
-- yipe@muse.ai
-- yipo@muse.ai
-- yips@muse.ai
-- yisa@muse.ai
-- yles@muse.ai
-- yobi@muse.ai
-- yobs@muse.ai
-- yoku@muse.ai
-- yool@muse.ai
-- yoou@muse.ai
-- yore@muse.ai
-- yost@muse.ai
-- yotz@muse.ai
-- youa@muse.ai
-- youd@muse.ai
-- youe@muse.ai
-- youl@muse.ai
-- youn@muse.ai
-- yout@muse.ai
-- yove@muse.ai
-- yoza@muse.ai
-- yrus@muse.ai
-- ytet@muse.ai
-- yuci@muse.ai
-- yuet@muse.ai
-- yugi@muse.ai
-- yurt@muse.ai
-- yury@muse.ai
-- yuur@muse.ai
-- yvan@muse.ai
-- ywca@muse.ai
-- yyit@muse.ai
+yaah
+yaar
+yaay
+yack
+yafa
+yagu
+yahh
+yaks
+yala
+yalu
+yamu
+yapo
+yaps
+yard
+yare
+yarr
+yaru
+yate
+yaur
+yawl
+yeap
+yeas
+yeba
+yech
+yeda
+yedo
+yelu
+yema
+yemm
+yemu
+yens
+yeol
+yeom
+yeow
+yerh
+yero
+yesh
+yesl
+yetu
+yeuk
+yeun
+yeux
+yeya
+ygor
+yhay
+yhis
+yide
+yids
+yien
+yifa
+yigu
+yihu
+yiku
+yila
+yinu
+yipe
+yipo
+yips
+yisa
+yles
+yobi
+yobs
+yoku
+yool
+yoou
+yore
+yost
+yotz
+youa
+youd
+youe
+youl
+youn
+yout
+yove
+yoza
+yrus
+ytet
+yuci
+yuet
+yugi
+yurt
+yury
+yuur
+yvan
+ywca
+yyit

@@ -1,6 +1,10 @@
-# 3-letter @muse.ai — L (28)
+# 3-letter @muse.ai — L (31)
+
+## laj
 
 ## lba
+
+## lbd
 
 ## lce
 
@@ -10,6 +14,8 @@ percentile: 98
 meaning: Đọc như "lace" rút gọn
 
 ## lci
+
+## lcr
 
 ## ldi
 
@@ -32,6 +38,10 @@ percentile: 91
 ### telix
 
 percentile: 51
+
+## lha
+
+## lhu
 
 ## lke
 
@@ -57,12 +67,6 @@ percentile: 92
 
 percentile: 49
 
-## lnc
-
-### telix
-
-percentile: 57
-
 ## lnf
 
 ## lnq
@@ -85,12 +89,6 @@ meaning: Họ Loh/Lô; âm đọc dễ
 ### telix
 
 percentile: 57
-
-## lsu
-
-### telix
-
-percentile: 92
 
 ## lto
 

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — U (47)
+# 3-letter @muse.ai — U (46)
 
 ## uac
 
@@ -9,12 +9,6 @@
 percentile: 92
 
 ## ucd
-
-## uci
-
-### telix
-
-percentile: 96
 
 ## uck
 

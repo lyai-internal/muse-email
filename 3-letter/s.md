@@ -1,10 +1,12 @@
-# 3-letter @muse.ai — S (15)
+# 3-letter @muse.ai — S (19)
 
 ## sbc
 
 ### telix
 
 percentile: 50
+
+## sbq
 
 ## scr
 
@@ -37,7 +39,11 @@ percentile: 23
 
 ## sgu
 
+## sjn
+
 ## skh
+
+## snh
 
 ## squ
 
@@ -63,3 +69,5 @@ percentile: 59
 ### telix
 
 percentile: 91
+
+## swr

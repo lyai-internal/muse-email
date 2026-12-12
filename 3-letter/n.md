@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — N (37)
+# 3-letter @muse.ai — N (46)
 
 ## naj
 
@@ -61,12 +61,6 @@ percentile: 97
 
 percentile: 92
 
-## ngh
-
-### telix
-
-percentile: 40
-
 ## nha
 
 ### telix
@@ -88,9 +82,19 @@ meaning: Tiếng Việt: nhé/nhẹ (không dấu)
 percentile: 99
 meaning: Tên nữ Việt phổ biến: Nhi
 
+## nhm
+
+## nhr
+
+## nhw
+
 ## nhy
 
+## njd
+
 ## njf
+
+## njl
 
 ## nlm
 
@@ -116,23 +120,25 @@ percentile: 92
 
 percentile: 58
 
+## nql
+
+## nqs
+
 ## nra
 
 ### telix
 
 percentile: 93
 
-## nsc
-
-### telix
-
-percentile: 58
+## nrf
 
 ## nsg
 
 ### telix
 
 percentile: 58
+
+## nsl
 
 ## nup
 
@@ -171,6 +177,8 @@ percentile: 92
 
 percentile: 34
 
+## nyd
+
 ## nyi
 
 ### telix
@@ -178,6 +186,8 @@ percentile: 34
 percentile: 92
 
 ## nyj
+
+## nyw
 
 ## nzq
 

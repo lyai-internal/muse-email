@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — C (16)
+# 3-letter @muse.ai — C (15)
 
 ## cag
 
@@ -75,12 +75,6 @@ percentile: 31
 ### telix
 
 percentile: 39
-
-## crn
-
-### telix
-
-percentile: 56
 
 ## cul
 

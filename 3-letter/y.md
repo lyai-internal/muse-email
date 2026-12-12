@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — Y (22)
+# 3-letter @muse.ai — Y (34)
 
 ## yad
 
@@ -19,7 +19,11 @@ percentile: 91
 
 ## ybt
 
+## yda
+
 ## yde
+
+## ydf
 
 ## ydj
 
@@ -43,6 +47,10 @@ percentile: 97
 
 ## yja
 
+## yjd
+
+## ylb
+
 ## yle
 
 ### telix
@@ -53,9 +61,13 @@ percentile: 92
 
 ## yme
 
+## ynf
+
 ## ynq
 
 ## ynr
+
+## yny
 
 ## ypu
 
@@ -65,10 +77,22 @@ percentile: 90
 
 ## yqa
 
+## yqf
+
+## yqm
+
+## yrf
+
+## yrj
+
 ## yse
+
+## ysn
 
 ## yte
 
 ## ytu
 
 ## ytz
+
+## yzn

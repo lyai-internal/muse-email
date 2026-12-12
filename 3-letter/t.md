@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — T (24)
+# 3-letter @muse.ai — T (41)
 
 ## tbe
 
@@ -23,6 +23,10 @@ percentile: 50
 ### telix
 
 percentile: 93
+
+## tbq
+
+## tby
 
 ## tcu
 
@@ -58,17 +62,27 @@ percentile: 41
 
 percentile: 41
 
+## thq
+
 ## thw
 
 ### telix
 
 percentile: 35
 
+## thz
+
+## tjd
+
 ## tje
 
 ### telix
 
 percentile: 90
+
+## tjl
+
+## tlb
 
 ## tld
 
@@ -81,6 +95,8 @@ percentile: 59
 ### telix
 
 percentile: 94
+
+## tlk
 
 ## tmj
 
@@ -100,7 +116,21 @@ percentile: 94
 
 percentile: 97
 
+## tqb
+
+## tqf
+
+## tql
+
+## tqm
+
 ## tqw
+
+## trh
+
+## trj
+
+## trk
 
 ## tsv
 
@@ -121,6 +151,10 @@ meaning: Tên riêng Tua; tiếng Bồ Đào Nha: của bạn
 
 percentile: 97
 
+## twq
+
 ## tza
+
+## tzn
 
 ## tzy

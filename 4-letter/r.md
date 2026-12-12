@@ -1,4 +1,6 @@
-# 4-letter @muse.ai — R (201)
+# 4-letter @muse.ai — R (311)
+
+## raaa
 
 ## raab
 
@@ -58,6 +60,8 @@ percentile: 88
 
 percentile: 83
 
+## rady
+
 ## raff
 
 ### telix
@@ -93,6 +97,8 @@ percentile: 63
 
 percentile: 63
 
+## raht
+
 ## rahu
 
 ### telix
@@ -111,6 +117,8 @@ percentile: 52
 
 percentile: 58
 
+## raiz
+
 ## raje
 
 ### telix
@@ -123,6 +131,8 @@ percentile: 75
 
 percentile: 75
 
+## rajo
+
 ## rakh
 
 ## rall
@@ -130,6 +140,10 @@ percentile: 75
 ### telix
 
 percentile: 43
+
+## ralo
+
+## rame
 
 ## rane
 
@@ -161,6 +175,8 @@ percentile: 27
 
 percentile: 75
 
+## raqb
+
 ## raro
 
 ### telix
@@ -179,6 +195,8 @@ percentile: 43
 
 percentile: 63
 
+## rasb
+
 ## rash
 
 ### telix
@@ -190,6 +208,8 @@ percentile: 63
 ### telix
 
 percentile: 46
+
+## rasl
 
 ## rasp
 
@@ -203,11 +223,15 @@ percentile: 68
 
 percentile: 56
 
+## rasy
+
 ## rata
 
 ### telix
 
 percentile: 89
+
+## ratk
 
 ## rauf
 
@@ -253,9 +277,29 @@ percentile: 63
 
 ## rawy
 
+## rayf
+
+## rbah
+
+## rbht
+
 ## rbma
 
+## rbta
+
+## rbth
+
+## rbyt
+
+## rcel
+
+## rcht
+
+## rdki
+
 ## rdkm
+
+## rdye
 
 ## ream
 
@@ -280,6 +324,8 @@ percentile: 52
 ### telix
 
 percentile: 75
+
+## rece
 
 ## reck
 
@@ -355,6 +401,10 @@ percentile: 75
 
 ## rehu
 
+## reir
+
+## reja
+
 ## reji
 
 ## rela
@@ -362,6 +412,10 @@ percentile: 75
 ### telix
 
 percentile: 89
+
+## rele
+
+## reli
 
 ## relu
 
@@ -380,6 +434,8 @@ percentile: 73
 ### telix
 
 percentile: 88
+
+## reos
 
 ## repo
 
@@ -449,9 +505,17 @@ percentile: 68
 
 percentile: 76
 
+## rfan
+
 ## rfaq
 
 ## rfdh
+
+## rfdk
+
+## rfdt
+
+## rfha
 
 ## rfid
 
@@ -459,13 +523,27 @@ percentile: 76
 
 percentile: 41
 
+## rfna
+
+## rfqh
+
+## rfth
+
 ## rfya
+
+## rfyq
+
+## rghb
+
+## rghm
 
 ## rght
 
 ### telix
 
 percentile: 2
+
+## rhab
 
 ## rhat
 
@@ -485,11 +563,19 @@ percentile: 9
 
 percentile: 41
 
+## rhin
+
 ## rhis
 
 ### telix
 
 percentile: 63
+
+## rhla
+
+## rhma
+
+## rhnt
 
 ## rhod
 
@@ -502,6 +588,8 @@ percentile: 41
 ### telix
 
 percentile: 31
+
+## rhyb
 
 ## ribs
 
@@ -527,11 +615,15 @@ percentile: 66
 
 percentile: 73
 
+## rifa
+
 ## rife
 
 ### telix
 
 percentile: 84
+
+## rige
 
 ## rigg
 
@@ -568,6 +660,10 @@ percentile: 63
 ### telix
 
 percentile: 43
+
+## rijk
+
+## rijo
 
 ## rild
 
@@ -627,17 +723,41 @@ percentile: 84
 
 percentile: 84
 
+## rjaa
+
 ## rjal
+
+## rjla
+
+## rjlk
+
+## rjlu
+
+## rjly
+
+## rjna
+
+## rjti
 
 ## rjty
 
+## rjul
+
 ## rjwk
+
+## rkab
+
+## rkba
+
+## rkwb
 
 ## rmen
 
 ## rmer
 
 ## rmwa
+
+## rmyh
 
 ## rmzy
 
@@ -672,6 +792,8 @@ percentile: 61
 percentile: 88
 
 ## rods
+
+## roer
 
 ## rohe
 
@@ -803,6 +925,8 @@ percentile: 54
 
 percentile: 76
 
+## rozo
+
 ## rozz
 
 ### telix
@@ -821,6 +945,14 @@ percentile: 3
 
 percentile: 3
 
+## rqla
+
+## rqmy
+
+## rqsa
+
+## rqyb
+
 ## rrgh
 
 ### telix
@@ -833,7 +965,15 @@ percentile: 1
 
 percentile: 22
 
+## rrpp
+
 ## rshk
+
+## rslk
+
+## rsmk
+
+## rsmy
 
 ## rsvp
 
@@ -841,7 +981,11 @@ percentile: 22
 
 percentile: 2
 
+## rsyd
+
 ## rsyn
+
+## rtla
 
 ## ruai
 
@@ -881,12 +1025,18 @@ percentile: 68
 
 percentile: 79
 
+## ruge
+
+## rugg
+
 ## rugs
 
 ### telix
 
 percentile: 94
 meaning: Thảm (số nhiều)
+
+## ruhe
 
 ## ruhi
 
@@ -982,15 +1132,59 @@ percentile: 73
 
 percentile: 79
 
+## rwan
+
+## rwby
+
+## rwda
+
+## rwdy
+
+## rwfr
+
+## rwfs
+
 ## rwfy
+
+## rwha
+
+## rwhk
+
+## rwhy
+
+## rwjr
+
+## rwkr
 
 ## rwks
 
 ## rwkw
 
+## rwlf
+
+## rwlr
+
+## rwlw
+
+## rwly
+
+## rwlz
+
+## rwny
+
+## rwqh
+
+## rwrk
+
+## rwsy
+
+## rwth
+
 ## rwya
 
 ## rwyn
+
+## rwzy
 
 ## ryas
 
@@ -1006,17 +1200,35 @@ percentile: 6
 
 ## ryfn
 
+## ryfz
+
+## ryja
+
+## ryjz
+
+## ryks
+
+## ryky
+
 ## ryma
 
 ### telix
 
 percentile: 6
 
+## rymr
+
 ## rynj
 
 ## rynr
 
+## rynz
+
+## ryqa
+
 ## rysa
+
+## ryta
 
 ## ryul
 
@@ -1024,10 +1236,18 @@ percentile: 6
 
 percentile: 41
 
+## ryum
+
+## rywk
+
 ## ryws
+
+## rzma
 
 ## rzmi
 
 ### telix
 
 percentile: 4
+
+## rzyn

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — D (33)
+# 3-letter @muse.ai — D (37)
 
 ## dah
 
@@ -55,6 +55,8 @@ percentile: 37
 ### telix
 
 percentile: 91
+
+## dij
 
 ## dil
 
@@ -117,6 +119,8 @@ percentile: 48
 percentile: 97
 meaning: Bộ phận/phòng ban (dept, viết tắt)
 
+## drb
+
 ## drd
 
 ### telix
@@ -124,12 +128,6 @@ meaning: Bộ phận/phòng ban (dept, viết tắt)
 percentile: 48
 
 ## drf
-
-## dri
-
-### telix
-
-percentile: 92
 
 ## dse
 
@@ -159,6 +157,8 @@ meaning: Tên riêng Dul
 percentile: 98
 meaning: Đầu ghi hình camera (DVR)
 
+## dwa
+
 ## dwe
 
 ### telix
@@ -170,6 +170,10 @@ percentile: 91
 ### telix
 
 percentile: 39
+
+## dwr
+
+## dyq
 
 ## dzi
 

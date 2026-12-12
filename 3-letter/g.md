@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — G (27)
+# 3-letter @muse.ai — G (26)
 
 ## gaj
 
@@ -65,13 +65,6 @@ percentile: 31
 
 percentile: 98
 meaning: Đọc như "geek" biến thể
-
-## gip
-
-### telix
-
-percentile: 99
-meaning: Đọc như "jip/gyp" biến thể
 
 ## gll
 

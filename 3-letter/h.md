@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — H (21)
+# 3-letter @muse.ai — H (28)
 
 ## haf
 
@@ -33,11 +33,17 @@ percentile: 96
 
 ## hfa
 
+## hfl
+
+## hfz
+
 ## hgv
 
 ### telix
 
 percentile: 26
+
+## hlm
 
 ## hmv
 
@@ -57,17 +63,23 @@ percentile: 18
 
 percentile: 26
 
+## hqa
+
 ## hrc
 
 ### telix
 
 percentile: 40
 
+## hrf
+
 ## hrh
 
 ### telix
 
 percentile: 33
+
+## hsl
 
 ## hte
 
@@ -99,6 +111,8 @@ percentile: 90
 
 percentile: 98
 meaning: Tên riêng Hya
+
+## hza
 
 ## hzi
 

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — V (19)
+# 3-letter @muse.ai — V (17)
 
 ## vad
 
@@ -12,12 +12,6 @@ meaning: Tên riêng Vad
 ### telix
 
 percentile: 90
-
-## vcs
-
-### telix
-
-percentile: 41
 
 ## vem
 
@@ -61,13 +55,6 @@ percentile: 23
 
 percentile: 99
 meaning: Tên riêng Vij
-
-## vou
-
-### telix
-
-percentile: 98
-meaning: Âm đọc dễ kiểu Pháp
 
 ## vpd
 

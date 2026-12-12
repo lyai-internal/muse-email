@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — I (58)
+# 3-letter @muse.ai — I (60)
 
 ## iab
 
@@ -27,6 +27,8 @@ percentile: 95
 ### telix
 
 percentile: 94
+
+## ibq
 
 ## ibs
 
@@ -175,6 +177,8 @@ meaning: Người Ijo/Ijaw (Nigeria)
 
 percentile: 91
 
+## ilh
+
 ## ilw
 
 ## iob
@@ -253,15 +257,11 @@ percentile: 93
 
 percentile: 93
 
-## ivf
-
-### telix
-
-percentile: 92
-
 ## iwh
 
 ## iwz
+
+## iyh
 
 ## iyj
 

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — F (28)
+# 3-letter @muse.ai — F (41)
 
 ## fbh
 
@@ -25,15 +25,25 @@ percentile: 14
 
 percentile: 90
 
+## fhl
+
 ## fhm
 
 ### telix
 
 percentile: 26
 
+## fhs
+
+## fhw
+
 ## fjz
 
 ## fkf
+
+## fkr
+
+## flh
 
 ## fln
 
@@ -42,6 +52,10 @@ percentile: 26
 percentile: 51
 
 ## fmi
+
+## fmk
+
+## fmy
 
 ## fnd
 
@@ -84,6 +98,10 @@ meaning: Tên riêng Foz
 
 percentile: 91
 
+## fqt
+
+## frd
+
 ## frf
 
 ## frs
@@ -91,6 +109,8 @@ percentile: 91
 ### telix
 
 percentile: 51
+
+## fsl
 
 ## fso
 
@@ -126,4 +146,10 @@ percentile: 90
 
 ## fwf
 
+## fwn
+
+## fwq
+
 ## fyj
+
+## fzt

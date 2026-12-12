@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — B (36)
+# 3-letter @muse.ai — B (44)
 
 ## baj
 
@@ -13,6 +13,8 @@ meaning: Tên riêng Baj
 
 percentile: 91
 
+## bda
+
 ## bdk
 
 ### telix
@@ -20,6 +22,8 @@ percentile: 91
 percentile: 21
 
 ## bdq
+
+## bdt
 
 ## bdy
 
@@ -75,7 +79,13 @@ percentile: 97
 percentile: 98
 meaning: Đọc như "blow/flow" — dễ làm thương hiệu
 
+## bml
+
+## bmr
+
 ## bnh
+
+## bnk
 
 ## bnp
 
@@ -85,18 +95,13 @@ percentile: 47
 
 ## bnq
 
+## bny
+
 ## bpa
 
 ### telix
 
 percentile: 91
-
-## bpo
-
-### telix
-
-percentile: 99
-meaning: Thuê ngoài quy trình nghiệp vụ (BPO)
 
 ## bps
 
@@ -105,6 +110,8 @@ meaning: Thuê ngoài quy trình nghiệp vụ (BPO)
 percentile: 97
 meaning: Bit mỗi giây (bps)
 
+## bqa
+
 ## bqe
 
 ### telix
@@ -112,6 +119,8 @@ meaning: Bit mỗi giây (bps)
 percentile: 90
 
 ## bqw
+
+## bqy
 
 ## bse
 
@@ -169,3 +178,5 @@ percentile: 26
 percentile: 91
 
 ## byi
+
+## byj

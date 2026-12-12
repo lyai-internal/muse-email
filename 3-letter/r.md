@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — R (36)
+# 3-letter @muse.ai — R (54)
 
 ## rbm
 
@@ -18,12 +18,20 @@ percentile: 58
 
 percentile: 41
 
+## rdt
+
+## rdy
+
 ## reh
 
 ### telix
 
 percentile: 99
 meaning: Tên riêng Reh
+
+## rfa
+
+## rfd
 
 ## rfk
 
@@ -33,6 +41,8 @@ percentile: 23
 
 ## rfn
 
+## rft
+
 ## rhd
 
 ### telix
@@ -41,6 +51,8 @@ percentile: 41
 
 ## rhi
 
+## rhn
+
 ## riq
 
 ### telix
@@ -48,11 +60,17 @@ percentile: 41
 percentile: 98
 meaning: Tên riêng Riq
 
+## rja
+
+## rjl
+
 ## rjr
 
 ### telix
 
 percentile: 34
+
+## rjt
 
 ## rkw
 
@@ -61,6 +79,8 @@ percentile: 34
 ### telix
 
 percentile: 52
+
+## rmc
 
 ## rme
 
@@ -102,6 +122,10 @@ percentile: 41
 
 ## rql
 
+## rqm
+
+## rqs
+
 ## rry
 
 ### telix
@@ -118,12 +142,6 @@ meaning: Đọc như "rye" biến thể
 percentile: 90
 
 ## rsy
-
-## rta
-
-### telix
-
-percentile: 93
 
 ## rte
 
@@ -164,6 +182,20 @@ percentile: 52
 ### telix
 
 percentile: 34
+
+## rwh
+
+## rwk
+
+## rwn
+
+## rws
+
+## rwy
+
+## rwz
+
+## ryd
 
 ## rzf
 

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — A (21)
+# 3-letter @muse.ai — A (28)
 
 ## aek
 
@@ -45,12 +45,11 @@ percentile: 92
 
 ## ahq
 
-## alk
+## ahw
 
-### telix
+## ajd
 
-percentile: 98
-meaning: Gốc alk- trong hoá học (alkane/alkaline)
+## alq
 
 ## alw
 
@@ -64,18 +63,21 @@ percentile: 94
 
 percentile: 93
 
-## aow
+## aqf
 
-### telix
+## aql
 
-percentile: 98
-meaning: Thán từ đau (ow, biến thể)
+## aqm
+
+## arj
 
 ## asg
 
 ### telix
 
 percentile: 95
+
+## asw
 
 ## atd
 
@@ -118,6 +120,8 @@ percentile: 92
 ### telix
 
 percentile: 92
+
+## ayh
 
 ## ays
 

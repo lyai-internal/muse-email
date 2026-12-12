@@ -1,10 +1,14 @@
-# 3-letter @muse.ai — K (13)
+# 3-letter @muse.ai — K (18)
 
 ## kdk
 
 ### telix
 
 percentile: 15
+
+## kdt
+
+## kfa
 
 ## khb
 
@@ -16,6 +20,8 @@ percentile: 98
 meaning: Tiếng Việt: khẽ (không dấu); tên riêng
 
 ## khq
+
+## klh
 
 ## kmh
 
@@ -36,12 +42,16 @@ meaning: Tên riêng Kri
 
 percentile: 17
 
+## ktb
+
 ## kup
 
 ### telix
 
 percentile: 99
 meaning: Đọc như "cup" biến thể
+
+## kwb
 
 ## kyi
 

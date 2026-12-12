@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — R (311)
+# 4-letter @muse.ai — R (372)
 
 ## raaa
 
@@ -67,6 +67,8 @@ percentile: 71
 
 percentile: 93
 
+## radl
+
 ## radu
 
 ### telix
@@ -84,6 +86,8 @@ percentile: 71
 ### telix
 
 percentile: 46
+
+## rafq
 
 ## rage
 
@@ -206,6 +210,8 @@ percentile: 94
 
 percentile: 84
 
+## ranu
+
 ## rapa
 
 ### telix
@@ -284,6 +290,8 @@ percentile: 80
 
 percentile: 72
 
+## rast
+
 ## rasy
 
 ### telix
@@ -302,11 +310,15 @@ percentile: 94
 
 percentile: 65
 
+## ratt
+
 ## rauf
 
 ### telix
 
 percentile: 62
+
+## raui
 
 ## raus
 
@@ -344,6 +356,8 @@ percentile: 54
 
 percentile: 77
 
+## raws
+
 ## rawy
 
 ### telix
@@ -356,17 +370,23 @@ percentile: 65
 
 percentile: 65
 
+## rbaa
+
 ## rbah
 
 ### telix
 
 percentile: 62
 
+## rban
+
 ## rbht
 
 ### telix
 
 percentile: 21
+
+## rbis
 
 ## rbma
 
@@ -385,6 +405,8 @@ percentile: 35
 ### telix
 
 percentile: 21
+
+## rbtk
 
 ## rbyt
 
@@ -415,6 +437,8 @@ percentile: 27
 ### telix
 
 percentile: 10
+
+## rdti
 
 ## rdye
 
@@ -451,6 +475,8 @@ percentile: 85
 ### telix
 
 percentile: 93
+
+## rech
 
 ## reck
 
@@ -511,6 +537,8 @@ percentile: 91
 ### telix
 
 percentile: 83
+
+## rega
 
 ## rego
 
@@ -632,6 +660,8 @@ percentile: 80
 
 percentile: 65
 
+## reuk
+
 ## reum
 
 ### telix
@@ -734,6 +764,8 @@ percentile: 29
 
 percentile: 5
 
+## rfyu
+
 ## rghb
 
 ### telix
@@ -764,11 +796,17 @@ percentile: 62
 
 percentile: 69
 
+## rhbt
+
+## rhby
+
 ## rhee
 
 ### telix
 
 percentile: 36
+
+## rhey
 
 ## rhib
 
@@ -823,6 +861,10 @@ percentile: 55
 ### telix
 
 percentile: 15
+
+## rhyq
+
+## rial
 
 ## ribs
 
@@ -963,6 +1005,14 @@ meaning: Chín (trái cây); chín muồi
 
 percentile: 52
 
+## risd
+
+## risi
+
+## riso
+
+## riss
+
 ## rite
 
 ### telix
@@ -1029,6 +1079,8 @@ percentile: 29
 
 percentile: 29
 
+## rjtu
+
 ## rjty
 
 ### telix
@@ -1047,6 +1099,8 @@ percentile: 52
 
 percentile: 2
 
+## rjwy
+
 ## rkab
 
 ### telix
@@ -1059,11 +1113,19 @@ percentile: 52
 
 percentile: 27
 
+## rklt
+
 ## rkwb
 
 ### telix
 
 percentile: 8
+
+## rkza
+
+## rkzt
+
+## rman
 
 ## rmen
 
@@ -1137,6 +1199,8 @@ percentile: 85
 
 percentile: 79
 
+## roes
+
 ## rohe
 
 ### telix
@@ -1161,6 +1225,8 @@ percentile: 77
 
 percentile: 85
 
+## roli
+
 ## roly
 
 ### telix
@@ -1172,6 +1238,8 @@ percentile: 77
 ### telix
 
 percentile: 85
+
+## rond
 
 ## ronk
 
@@ -1226,6 +1294,8 @@ percentile: 88
 ### telix
 
 percentile: 93
+
+## roud
 
 ## roun
 
@@ -1306,6 +1376,8 @@ percentile: 24
 
 percentile: 29
 
+## rqma
+
 ## rqmy
 
 ### telix
@@ -1342,6 +1414,16 @@ percentile: 47
 
 percentile: 1
 
+## rrun
+
+## rsbt
+
+## rsdh
+
+## rsdt
+
+## rsha
+
 ## rshk
 
 ### telix
@@ -1353,6 +1435,8 @@ percentile: 11
 ### telix
 
 percentile: 18
+
+## rsmh
 
 ## rsmk
 
@@ -1383,6 +1467,8 @@ percentile: 21
 ### telix
 
 percentile: 23
+
+## rtha
 
 ## rtla
 
@@ -1469,11 +1555,15 @@ percentile: 88
 
 percentile: 71
 
+## ruit
+
 ## rula
 
 ### telix
 
 percentile: 93
+
+## rulz
 
 ## rump
 
@@ -1512,6 +1602,8 @@ percentile: 82
 
 percentile: 77
 
+## rusa
+
 ## rusi
 
 ### telix
@@ -1548,6 +1640,8 @@ percentile: 90
 
 percentile: 44
 
+## ruve
+
 ## ruwu
 
 ### telix
@@ -1565,6 +1659,8 @@ percentile: 88
 ### telix
 
 percentile: 69
+
+## rwba
 
 ## rwby
 
@@ -1626,6 +1722,8 @@ percentile: 11
 
 percentile: 11
 
+## rwki
+
 ## rwkr
 
 ### telix
@@ -1643,6 +1741,8 @@ percentile: 16
 ### telix
 
 percentile: 5
+
+## rwla
 
 ## rwlf
 
@@ -1674,6 +1774,10 @@ percentile: 18
 
 percentile: 11
 
+## rwna
+
+## rwnn
+
 ## rwny
 
 ### telix
@@ -1685,6 +1789,8 @@ percentile: 18
 ### telix
 
 percentile: 5
+
+## rwqy
 
 ## rwrk
 
@@ -1704,6 +1810,8 @@ percentile: 18
 
 percentile: 18
 
+## rwtk
+
 ## rwya
 
 ### telix
@@ -1722,11 +1830,15 @@ percentile: 18
 
 percentile: 5
 
+## ryal
+
 ## ryas
 
 ### telix
 
 percentile: 77
+
+## ryba
 
 ## rybl
 
@@ -1746,6 +1858,8 @@ percentile: 31
 
 percentile: 21
 
+## ryea
+
 ## ryfn
 
 ### telix
@@ -1758,11 +1872,15 @@ percentile: 18
 
 percentile: 5
 
+## ryha
+
 ## ryja
 
 ### telix
 
 percentile: 26
+
+## ryjn
 
 ## ryjz
 
@@ -1794,11 +1912,15 @@ percentile: 31
 
 percentile: 21
 
+## rymw
+
 ## rynj
 
 ### telix
 
 percentile: 11
+
+## rynn
 
 ## rynr
 

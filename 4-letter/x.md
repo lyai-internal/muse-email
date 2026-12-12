@@ -1,10 +1,12 @@
-# 4-letter @muse.ai — X (39)
+# 4-letter @muse.ai — X (41)
 
 ## xabi
 
 ### telix
 
 percentile: 82
+
+## xand
 
 ## xang
 
@@ -155,6 +157,8 @@ percentile: 68
 ### telix
 
 percentile: 83
+
+## xtra
 
 ## xudu
 

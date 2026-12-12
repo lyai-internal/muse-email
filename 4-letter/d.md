@@ -1,4 +1,6 @@
-# 4-letter @muse.ai — D (381)
+# 4-letter @muse.ai — D (439)
+
+## daah
 
 ## daao
 
@@ -180,6 +182,8 @@ percentile: 76
 
 percentile: 79
 
+## darm
+
 ## darn
 
 ### telix
@@ -197,6 +201,8 @@ percentile: 92
 ### telix
 
 percentile: 70
+
+## dasa
 
 ## dato
 
@@ -233,6 +239,8 @@ percentile: 60
 ### telix
 
 percentile: 67
+
+## dava
 
 ## dawd
 
@@ -282,11 +290,19 @@ percentile: 49
 
 percentile: 81
 
+## dazs
+
 ## dban
 
 ### telix
 
 percentile: 67
+
+## dbln
+
+## dbra
+
+## dbrt
 
 ## dbth
 
@@ -300,11 +316,15 @@ percentile: 17
 
 percentile: 9
 
+## dbut
+
 ## dcfs
 
 ### telix
 
 percentile: 22
+
+## dcis
 
 ## dcpd
 
@@ -402,6 +422,8 @@ percentile: 39
 
 percentile: 50
 
+## deba
+
 ## debs
 
 ### telix
@@ -463,6 +485,8 @@ percentile: 56
 
 percentile: 50
 
+## defo
+
 ## defu
 
 ### telix
@@ -517,11 +541,15 @@ percentile: 81
 
 percentile: 81
 
+## dejo
+
 ## dekh
 
 ### telix
 
 percentile: 49
+
+## delf
 
 ## delk
 
@@ -558,6 +586,8 @@ percentile: 92
 ### telix
 
 percentile: 92
+
+## denk
 
 ## deok
 
@@ -680,11 +710,21 @@ percentile: 60
 
 percentile: 87
 
+## dews
+
+## dexy
+
+## dfaa
+
+## dfaf
+
 ## dfah
 
 ### telix
 
 percentile: 51
+
+## dfak
 
 ## dfat
 
@@ -733,6 +773,8 @@ percentile: 32
 ### telix
 
 percentile: 61
+
+## dhar
 
 ## dhat
 
@@ -885,11 +927,15 @@ percentile: 87
 
 percentile: 89
 
+## digg
+
 ## digs
 
 ### telix
 
 percentile: 81
+
+## dihn
 
 ## dije
 
@@ -1182,6 +1228,8 @@ percentile: 17
 
 percentile: 13
 
+## dlly
+
 ## dlyl
 
 ### telix
@@ -1212,6 +1260,8 @@ percentile: 17
 
 percentile: 22
 
+## dmwk
+
 ## dmwy
 
 ### telix
@@ -1236,6 +1286,8 @@ percentile: 9
 
 percentile: 73
 
+## dnas
+
 ## dndr
 
 ### telix
@@ -1254,11 +1306,17 @@ percentile: 20
 
 percentile: 14
 
+## dnnt
+
+## doar
+
 ## doas
 
 ### telix
 
 percentile: 79
+
+## doba
 
 ## doce
 
@@ -1313,6 +1371,10 @@ percentile: 81
 ### telix
 
 percentile: 76
+
+## doli
+
+## dolo
 
 ## dolt
 
@@ -1410,6 +1472,8 @@ percentile: 70
 
 percentile: 92
 
+## dosn
+
 ## doss
 
 ### telix
@@ -1439,6 +1503,8 @@ percentile: 67
 ### telix
 
 percentile: 67
+
+## dovm
 
 ## dowd
 
@@ -1530,6 +1596,8 @@ percentile: 24
 
 percentile: 67
 
+## dreg
+
 ## drei
 
 ### telix
@@ -1565,6 +1633,8 @@ percentile: 73
 ### telix
 
 percentile: 79
+
+## driv
 
 ## drja
 
@@ -1625,6 +1695,10 @@ percentile: 14
 ### telix
 
 percentile: 17
+
+## drys
+
+## drzn
 
 ## dsat
 
@@ -1722,11 +1796,15 @@ percentile: 75
 
 percentile: 63
 
+## duga
+
 ## duge
 
 ### telix
 
 percentile: 86
+
+## dugo
 
 ## dugs
 
@@ -1739,6 +1817,8 @@ percentile: 76
 ### telix
 
 percentile: 83
+
+## duil
 
 ## duis
 
@@ -1854,6 +1934,8 @@ percentile: 76
 
 percentile: 70
 
+## dure
+
 ## durn
 
 ### telix
@@ -1865,6 +1947,8 @@ percentile: 75
 ### telix
 
 percentile: 89
+
+## dury
 
 ## dusi
 
@@ -1901,6 +1985,8 @@ percentile: 42
 ### telix
 
 percentile: 44
+
+## duva
 
 ## duwa
 
@@ -1981,6 +2067,8 @@ percentile: 9
 
 percentile: 9
 
+## dwfr
+
 ## dwfy
 
 ### telix
@@ -1992,6 +2080,10 @@ percentile: 7
 ### telix
 
 percentile: 9
+
+## dwhm
+
+## dwjw
 
 ## dwjy
 
@@ -2040,6 +2132,8 @@ percentile: 28
 ### telix
 
 percentile: 30
+
+## dwnw
 
 ## dwny
 
@@ -2113,6 +2207,8 @@ percentile: 14
 
 percentile: 54
 
+## dyar
+
 ## dybw
 
 ### telix
@@ -2124,6 +2220,8 @@ percentile: 9
 ### telix
 
 percentile: 9
+
+## dybz
 
 ## dyck
 
@@ -2185,11 +2283,17 @@ percentile: 7
 
 percentile: 2
 
+## dyfl
+
+## dyfs
+
 ## dyfw
 
 ### telix
 
 percentile: 7
+
+## dyfz
 
 ## dyhm
 
@@ -2245,6 +2349,8 @@ percentile: 28
 
 percentile: 7
 
+## dynt
+
 ## dyny
 
 ### telix
@@ -2263,6 +2369,8 @@ percentile: 39
 
 percentile: 2
 
+## dyrl
+
 ## dyrs
 
 ### telix
@@ -2275,11 +2383,15 @@ percentile: 23
 
 percentile: 14
 
+## dysp
+
 ## dywa
 
 ### telix
 
 percentile: 27
+
+## dywr
 
 ## dyws
 
@@ -2287,8 +2399,12 @@ percentile: 27
 
 percentile: 19
 
+## dyyn
+
 ## dyza
 
 ### telix
 
 percentile: 25
+
+## dyzl

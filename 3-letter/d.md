@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — D (26)
+# 3-letter @muse.ai — D (33)
 
 ## dah
 
@@ -12,6 +12,8 @@ meaning: Âm đọc dễ, kiểu tên riêng
 ### telix
 
 percentile: 97
+
+## dbe
 
 ## dbu
 
@@ -32,11 +34,15 @@ percentile: 91
 percentile: 98
 meaning: Tên riêng Dej
 
+## dfi
+
 ## dfo
 
 ### telix
 
 percentile: 91
+
+## dfu
 
 ## dgp
 
@@ -81,11 +87,15 @@ percentile: 48
 
 percentile: 92
 
+## dnj
+
 ## dno
 
 ### telix
 
 percentile: 92
+
+## dof
 
 ## doy
 
@@ -113,11 +123,15 @@ meaning: Bộ phận/phòng ban (dept, viết tắt)
 
 percentile: 48
 
+## drf
+
 ## dri
 
 ### telix
 
 percentile: 92
+
+## dse
 
 ## dtr
 

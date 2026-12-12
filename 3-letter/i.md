@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — I (38)
+# 3-letter @muse.ai — I (58)
 
 ## iab
 
@@ -6,24 +6,21 @@
 
 percentile: 94
 
+## ial
+
 ## iaw
 
 ### telix
 
 percentile: 93
 
+## iay
+
 ## ibn
 
 ### telix
 
 percentile: 95
-
-## ibo
-
-### telix
-
-percentile: 99
-meaning: Người Igbo/Ibo (Nigeria)
 
 ## ibp
 
@@ -37,6 +34,10 @@ percentile: 94
 
 percentile: 95
 
+## ibt
+
+## iby
+
 ## icf
 
 ### telix
@@ -49,12 +50,20 @@ percentile: 93
 
 percentile: 94
 
+## idh
+
+## idj
+
+## idw
+
 ## ied
 
 ### telix
 
 percentile: 99
 meaning: Thiết bị nổ tự chế (IED)
+
+## ieh
 
 ## ier
 
@@ -94,6 +103,8 @@ percentile: 94
 
 percentile: 94
 
+## ify
+
 ## ige
 
 ### telix
@@ -125,6 +136,8 @@ percentile: 96
 
 percentile: 96
 
+## ihl
+
 ## ihm
 
 ### telix
@@ -143,6 +156,10 @@ percentile: 95
 
 percentile: 95
 
+## ihz
+
+## ija
+
 ## ijo
 
 ### telix
@@ -150,11 +167,15 @@ percentile: 95
 percentile: 98
 meaning: Người Ijo/Ijaw (Nigeria)
 
+## ijr
+
 ## ikf
 
 ### telix
 
 percentile: 91
+
+## ilw
 
 ## iob
 
@@ -167,6 +188,8 @@ percentile: 94
 ### telix
 
 percentile: 94
+
+## ioy
 
 ## ipu
 
@@ -206,17 +229,17 @@ percentile: 95
 
 percentile: 95
 
-## isl
+## irw
 
-### telix
-
-percentile: 95
+## isf
 
 ## isr
 
 ### telix
 
 percentile: 95
+
+## itd
 
 ## iud
 
@@ -235,3 +258,11 @@ percentile: 93
 ### telix
 
 percentile: 92
+
+## iwh
+
+## iwz
+
+## iyj
+
+## iys

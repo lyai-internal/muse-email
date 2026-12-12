@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — Z (3)
+# 3-letter @muse.ai — Z (9)
 
 ## zaf
 
@@ -13,8 +13,20 @@ percentile: 96
 percentile: 99
 meaning: Tên riêng Zah
 
+## zaj
+
+## zde
+
+## zln
+
+## znw
+
 ## zpm
 
 ### telix
 
 percentile: 22
+
+## ztn
+
+## zwq

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — N (27)
+# 3-letter @muse.ai — N (37)
 
 ## naj
 
@@ -12,6 +12,8 @@ meaning: Tên riêng Naj
 ### telix
 
 percentile: 57
+
+## nbt
 
 ## nde
 
@@ -31,6 +33,14 @@ percentile: 40
 
 percentile: 92
 
+## ndq
+
+## ndr
+
+## ndt
+
+## ndu
+
 ## neh
 
 ### telix
@@ -42,6 +52,8 @@ percentile: 97
 ### telix
 
 percentile: 97
+
+## nfh
 
 ## nge
 
@@ -75,6 +87,10 @@ meaning: Tiếng Việt: nhé/nhẹ (không dấu)
 
 percentile: 99
 meaning: Tên nữ Việt phổ biến: Nhi
+
+## nhy
+
+## njf
 
 ## nlm
 
@@ -160,6 +176,10 @@ percentile: 34
 ### telix
 
 percentile: 92
+
+## nyj
+
+## nzq
 
 ## nzt
 

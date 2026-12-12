@@ -1,10 +1,12 @@
-# 4-letter @muse.ai — Z (59)
+# 4-letter @muse.ai — Z (89)
 
 ## zaer
 
 ### telix
 
 percentile: 35
+
+## zage
 
 ## zahl
 
@@ -17,6 +19,12 @@ percentile: 30
 ### telix
 
 percentile: 30
+
+## zaji
+
+## zalm
+
+## zalw
 
 ## zant
 
@@ -60,6 +68,10 @@ percentile: 56
 
 percentile: 65
 
+## zayi
+
+## zayu
+
 ## zazz
 
 ### telix
@@ -90,11 +102,17 @@ percentile: 16
 
 percentile: 39
 
+## zfzz
+
+## zhea
+
 ## zhir
 
 ### telix
 
 percentile: 24
+
+## zhri
 
 ## zhur
 
@@ -108,11 +126,21 @@ percentile: 19
 
 percentile: 24
 
+## ziao
+
+## ziap
+
+## ziba
+
+## zibi
+
 ## zici
 
 ### telix
 
 percentile: 72
+
+## zida
 
 ## zidi
 
@@ -144,11 +172,15 @@ percentile: 56
 
 percentile: 72
 
+## zihu
+
 ## zijn
 
 ### telix
 
 percentile: 21
+
+## ziju
 
 ## zika
 
@@ -156,17 +188,23 @@ percentile: 21
 
 percentile: 50
 
+## zilt
+
 ## zinn
 
 ### telix
 
 percentile: 20
 
+## zinu
+
 ## zips
 
 ### telix
 
 percentile: 50
+
+## zise
 
 ## ziti
 
@@ -186,6 +224,8 @@ percentile: 77
 
 percentile: 59
 
+## ziwu
+
 ## ziza
 
 ### telix
@@ -198,11 +238,17 @@ percentile: 50
 
 percentile: 50
 
+## zlty
+
 ## znap
 
 ### telix
 
 percentile: 28
+
+## znja
+
+## znnt
 
 ## zogo
 
@@ -312,6 +358,10 @@ percentile: 2
 
 percentile: 64
 
+## zuge
+
+## zuhu
+
 ## zuji
 
 ### telix
@@ -323,6 +373,8 @@ percentile: 39
 ### telix
 
 percentile: 39
+
+## zule
 
 ## zuna
 
@@ -342,11 +394,19 @@ percentile: 72
 
 percentile: 7
 
+## zupu
+
+## zxed
+
 ## zyga
 
 ### telix
 
 percentile: 4
+
+## zymr
+
+## zymu
 
 ## zzzt
 

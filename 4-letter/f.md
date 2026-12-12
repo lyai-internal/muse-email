@@ -1,4 +1,6 @@
-# 4-letter @muse.ai — F (143)
+# 4-letter @muse.ai — F (204)
+
+## faci
 
 ## fado
 
@@ -24,6 +26,8 @@ percentile: 51
 
 percentile: 16
 
+## fafu
+
 ## fahy
 
 ### telix
@@ -42,6 +46,8 @@ percentile: 5
 
 percentile: 22
 
+## fail
+
 ## fain
 
 ### telix
@@ -53,6 +59,12 @@ percentile: 51
 ### telix
 
 percentile: 61
+
+## faji
+
+## fajl
+
+## fale
 
 ## fali
 
@@ -84,11 +96,15 @@ percentile: 83
 
 percentile: 78
 
+## faqt
+
 ## farc
 
 ### telix
 
 percentile: 53
+
+## fare
 
 ## farr
 
@@ -156,6 +172,8 @@ percentile: 39
 
 percentile: 18
 
+## fawd
+
 ## fawz
 
 ### telix
@@ -173,6 +191,10 @@ percentile: 64
 ### telix
 
 percentile: 5
+
+## fdlk
+
+## fdna
 
 ## feck
 
@@ -197,6 +219,8 @@ percentile: 64
 ### telix
 
 percentile: 18
+
+## fees
 
 ## feie
 
@@ -290,6 +314,8 @@ percentile: 83
 
 percentile: 83
 
+## feud
+
 ## feyd
 
 ### telix
@@ -301,6 +327,12 @@ percentile: 36
 ### telix
 
 percentile: 16
+
+## fhmt
+
+## fhsb
+
+## fhya
 
 ## fibs
 
@@ -332,6 +364,8 @@ percentile: 18
 
 percentile: 21
 
+## fill
+
 ## fils
 
 ### telix
@@ -349,6 +383,8 @@ percentile: 78
 ### telix
 
 percentile: 83
+
+## firm
 
 ## fisa
 
@@ -387,6 +423,10 @@ percentile: 74
 
 percentile: 64
 
+## fkra
+
+## fkrk
+
 ## flak
 
 ### telix
@@ -405,11 +445,15 @@ percentile: 39
 
 percentile: 33
 
+## flaw
+
 ## flay
 
 ### telix
 
 percentile: 33
+
+## flea
 
 ## fled
 
@@ -465,6 +509,14 @@ percentile: 51
 
 percentile: 51
 
+## flki
+
+## flmy
+
+## flnr
+
+## flnt
+
 ## floe
 
 ### telix
@@ -477,17 +529,27 @@ percentile: 13
 
 percentile: 33
 
+## flth
+
 ## flue
 
 ### telix
 
 percentile: 12
 
+## flyb
+
+## fmka
+
+## fmki
+
 ## fmri
 
 ### telix
 
 percentile: 6
+
+## fmta
 
 ## fnom
 
@@ -624,6 +686,12 @@ percentile: 53
 
 percentile: 44
 
+## fqaa
+
+## fqdt
+
+## fqry
+
 ## frag
 
 ### telix
@@ -641,6 +709,8 @@ percentile: 22
 ### telix
 
 percentile: 61
+
+## frdt
 
 ## frei
 
@@ -702,6 +772,10 @@ percentile: 12
 
 percentile: 33
 
+## frrt
+
+## frsa
+
 ## frst
 
 ### telix
@@ -720,6 +794,8 @@ percentile: 31
 
 percentile: 5
 
+## fryq
+
 ## fscx
 
 ### telix
@@ -732,17 +808,25 @@ percentile: 1
 
 percentile: 2
 
+## ftaa
+
 ## fter
 
 ### telix
 
 percentile: 51
 
+## ftna
+
+## ftra
+
 ## fuad
 
 ### telix
 
 percentile: 31
+
+## fuai
 
 ## fuat
 
@@ -755,6 +839,10 @@ percentile: 40
 ### telix
 
 percentile: 16
+
+## fudu
+
+## fuen
 
 ## fuer
 
@@ -840,6 +928,10 @@ percentile: 78
 
 percentile: 16
 
+## fuxu
+
+## fuye
+
 ## fuyi
 
 ### telix
@@ -852,6 +944,34 @@ percentile: 69
 
 percentile: 44
 
+## fwaa
+
+## fwlk
+
+## fwnj
+
+## fwqa
+
+## fwry
+
+## fwyt
+
+## fwzh
+
+## fyat
+
+## fydw
+
+## fyha
+
+## fykw
+
+## fyld
+
+## fylw
+
+## fyma
+
 ## fynd
 
 ### telix
@@ -863,3 +983,5 @@ percentile: 2
 ### telix
 
 percentile: 5
+
+## fyza

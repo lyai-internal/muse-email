@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — S (8)
+# 3-letter @muse.ai — S (15)
 
 ## sbc
 
@@ -19,6 +19,10 @@ meaning: Chỉnh lưu điều khiển silic (SCR); màn hình (viết tắt)
 
 percentile: 92
 
+## sdv
+
+## sfi
+
 ## sfk
 
 ### telix
@@ -31,6 +35,10 @@ percentile: 23
 
 percentile: 23
 
+## sgu
+
+## skh
+
 ## squ
 
 ### telix
@@ -38,11 +46,17 @@ percentile: 23
 percentile: 98
 meaning: Squaw / đội hình (squad, viết tắt)
 
+## srl
+
 ## srp
 
 ### telix
 
 percentile: 59
+
+## srw
+
+## suq
 
 ## svu
 

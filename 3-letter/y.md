@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — Y (7)
+# 3-letter @muse.ai — Y (22)
 
 ## yad
 
@@ -12,6 +12,16 @@ meaning: Tên riêng Yad
 ### telix
 
 percentile: 91
+
+## ybj
+
+## ybn
+
+## ybt
+
+## yde
+
+## ydj
 
 ## ygn
 
@@ -31,14 +41,34 @@ percentile: 91
 
 percentile: 97
 
+## yja
+
 ## yle
 
 ### telix
 
 percentile: 92
 
+## ylo
+
+## yme
+
+## ynq
+
+## ynr
+
 ## ypu
 
 ### telix
 
 percentile: 90
+
+## yqa
+
+## yse
+
+## yte
+
+## ytu
+
+## ytz

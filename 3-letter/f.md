@@ -1,4 +1,10 @@
-# 3-letter @muse.ai — F (17)
+# 3-letter @muse.ai — F (28)
+
+## fbh
+
+## fdb
+
+## fdk
 
 ## feh
 
@@ -25,11 +31,17 @@ percentile: 90
 
 percentile: 26
 
+## fjz
+
+## fkf
+
 ## fln
 
 ### telix
 
 percentile: 51
+
+## fmi
 
 ## fnd
 
@@ -43,6 +55,8 @@ meaning: Quỹ / tìm kiếm (viết tắt fund/find)
 ### telix
 
 percentile: 91
+
+## fnz
 
 ## fod
 
@@ -70,6 +84,8 @@ meaning: Tên riêng Foz
 
 percentile: 91
 
+## frf
+
 ## frs
 
 ### telix
@@ -94,6 +110,8 @@ percentile: 91
 
 percentile: 91
 
+## ftv
+
 ## fuh
 
 ### telix
@@ -105,3 +123,7 @@ percentile: 97
 ### telix
 
 percentile: 90
+
+## fwf
+
+## fyj

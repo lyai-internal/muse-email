@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — B (23)
+# 3-letter @muse.ai — B (36)
 
 ## baj
 
@@ -19,6 +19,8 @@ percentile: 91
 
 percentile: 21
 
+## bdq
+
 ## bdy
 
 ### telix
@@ -38,17 +40,33 @@ percentile: 97
 percentile: 99
 meaning: Tên riêng Bem; tiếng Bồ Đào Nha: tốt/lành
 
+## bfr
+
+## bfz
+
 ## bga
 
 ### telix
 
 percentile: 91
 
+## bgt
+
+## bhi
+
 ## bij
 
 ### telix
 
 percentile: 97
+
+## bjh
+
+## bjq
+
+## bkf
+
+## blk
 
 ## blo
 
@@ -57,11 +75,15 @@ percentile: 97
 percentile: 98
 meaning: Đọc như "blow/flow" — dễ làm thương hiệu
 
+## bnh
+
 ## bnp
 
 ### telix
 
 percentile: 47
+
+## bnq
 
 ## bpa
 
@@ -88,6 +110,8 @@ meaning: Bit mỗi giây (bps)
 ### telix
 
 percentile: 90
+
+## bqw
 
 ## bse
 
@@ -143,3 +167,5 @@ percentile: 26
 ### telix
 
 percentile: 91
+
+## byi

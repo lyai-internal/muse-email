@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — C (13)
+# 3-letter @muse.ai — C (16)
 
 ## cag
 
@@ -40,6 +40,8 @@ meaning: Giờ Trung Âu (CET)
 percentile: 97
 meaning: Code of Federal Regulations (Mỹ); cũng là điều kiện giao hàng CFR
 
+## cfs
+
 ## cgt
 
 ### telix
@@ -66,6 +68,8 @@ meaning: Đọc như "sip/chip" biến thể
 
 percentile: 31
 
+## coj
+
 ## crf
 
 ### telix
@@ -84,3 +88,5 @@ percentile: 56
 
 percentile: 99
 meaning: Đọc như "cool" rút gọn
+
+## cuy

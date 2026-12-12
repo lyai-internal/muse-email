@@ -1,10 +1,14 @@
-# 3-letter @muse.ai — U (35)
+# 3-letter @muse.ai — U (47)
+
+## uac
 
 ## uah
 
 ### telix
 
 percentile: 92
+
+## ucd
 
 ## uci
 
@@ -25,17 +29,25 @@ meaning: Thán từ chê bai (yuck, biến thể)
 
 percentile: 94
 
+## uds
+
 ## ueb
 
 ### telix
 
 percentile: 93
 
+## uec
+
 ## uex
 
 ### telix
 
 percentile: 91
+
+## ufm
+
+## ufn
 
 ## uge
 
@@ -110,6 +122,8 @@ percentile: 93
 
 percentile: 92
 
+## uml
+
 ## ums
 
 ### telix
@@ -165,6 +179,8 @@ percentile: 93
 
 percentile: 94
 
+## uqe
+
 ## ure
 
 ### telix
@@ -208,8 +224,16 @@ percentile: 93
 
 percentile: 91
 
+## uvb
+
+## uve
+
+## uyn
+
 ## uys
 
 ### telix
 
 percentile: 93
+
+## uzl

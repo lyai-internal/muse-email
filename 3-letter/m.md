@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — M (8)
+# 3-letter @muse.ai — M (17)
 
 ## mbf
 
@@ -6,11 +6,21 @@
 
 percentile: 31
 
+## mdj
+
 ## mdm
 
 ### telix
 
 percentile: 38
+
+## mdq
+
+## mej
+
+## mfn
+
+## mgh
 
 ## mgs
 
@@ -18,11 +28,15 @@ percentile: 38
 
 percentile: 49
 
+## mij
+
 ## mnh
 
 ### telix
 
 percentile: 40
+
+## mnj
 
 ## mpa
 
@@ -47,3 +61,7 @@ percentile: 31
 ### telix
 
 percentile: 91
+
+## mwf
+
+## mzl

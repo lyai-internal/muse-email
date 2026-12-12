@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — P (31)
+# 3-letter @muse.ai — P (35)
 
 ## pah
 
@@ -69,6 +69,8 @@ percentile: 31
 
 percentile: 15
 
+## pfi
+
 ## pft
 
 ### telix
@@ -119,6 +121,8 @@ percentile: 40
 
 percentile: 91
 
+## pmd
+
 ## pms
 
 ### telix
@@ -151,11 +155,15 @@ percentile: 49
 percentile: 99
 meaning: Bộ nguồn máy tính (PSU)
 
+## pte
+
 ## puc
 
 ### telix
 
 percentile: 97
+
+## pue
 
 ## puk
 

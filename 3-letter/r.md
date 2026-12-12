@@ -1,4 +1,10 @@
-# 3-letter @muse.ai — R (23)
+# 3-letter @muse.ai — R (36)
+
+## rbm
+
+## rbu
+
+## rcp
 
 ## rct
 
@@ -25,11 +31,15 @@ meaning: Tên riêng Reh
 
 percentile: 23
 
+## rfn
+
 ## rhd
 
 ### telix
 
 percentile: 41
+
+## rhi
 
 ## riq
 
@@ -43,6 +53,8 @@ meaning: Tên riêng Riq
 ### telix
 
 percentile: 34
+
+## rkw
 
 ## rlf
 
@@ -63,11 +75,15 @@ meaning: Đọc như "army" rút gọn
 
 percentile: 93
 
+## rnh
+
 ## rns
 
 ### telix
 
 percentile: 66
+
+## rnt
 
 ## rof
 
@@ -82,6 +98,10 @@ meaning: Đọc như "rough" rút gọn
 
 percentile: 41
 
+## rqd
+
+## rql
+
 ## rry
 
 ### telix
@@ -89,11 +109,15 @@ percentile: 41
 percentile: 90
 meaning: Đọc như "rye" biến thể
 
+## rsf
+
 ## rsj
 
 ### telix
 
 percentile: 90
+
+## rsy
 
 ## rta
 
@@ -106,6 +130,8 @@ percentile: 93
 ### telix
 
 percentile: 94
+
+## rtq
 
 ## rud
 

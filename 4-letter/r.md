@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — R (157)
+# 4-letter @muse.ai — R (201)
 
 ## raab
 
@@ -24,6 +24,8 @@ percentile: 25
 
 percentile: 31
 
+## raat
+
 ## rabb
 
 ### telix
@@ -35,6 +37,8 @@ percentile: 27
 ### telix
 
 percentile: 87
+
+## rack
 
 ## racy
 
@@ -67,6 +71,8 @@ percentile: 20
 percentile: 96
 meaning: Cơn giận dữ; trào lưu
 
+## rahe
+
 ## rahl
 
 ### telix
@@ -78,6 +84,8 @@ percentile: 63
 ### telix
 
 percentile: 63
+
+## raho
 
 ## rahr
 
@@ -114,6 +122,8 @@ percentile: 75
 ### telix
 
 percentile: 75
+
+## rakh
 
 ## rall
 
@@ -241,6 +251,12 @@ percentile: 30
 
 percentile: 63
 
+## rawy
+
+## rbma
+
+## rdkm
+
 ## ream
 
 ### telix
@@ -337,6 +353,10 @@ percentile: 88
 
 percentile: 75
 
+## rehu
+
+## reji
+
 ## rela
 
 ### telix
@@ -421,17 +441,25 @@ percentile: 50
 
 percentile: 68
 
+## rewu
+
 ## rezo
 
 ### telix
 
 percentile: 76
 
+## rfaq
+
+## rfdh
+
 ## rfid
 
 ### telix
 
 percentile: 41
+
+## rfya
 
 ## rght
 
@@ -577,11 +605,15 @@ percentile: 68
 
 percentile: 88
 
+## ripe
+
 ## ripp
 
 ### telix
 
 percentile: 27
+
+## rite
 
 ## riye
 
@@ -594,6 +626,20 @@ percentile: 84
 ### telix
 
 percentile: 84
+
+## rjal
+
+## rjty
+
+## rjwk
+
+## rmen
+
+## rmer
+
+## rmwa
+
+## rmzy
 
 ## roat
 
@@ -624,6 +670,8 @@ percentile: 61
 ### telix
 
 percentile: 88
+
+## rods
 
 ## rohe
 
@@ -721,6 +769,8 @@ percentile: 88
 
 percentile: 58
 
+## rour
+
 ## rout
 
 ### telix
@@ -738,6 +788,8 @@ percentile: 46
 ### telix
 
 percentile: 63
+
+## rows
 
 ## royd
 
@@ -781,11 +833,17 @@ percentile: 1
 
 percentile: 22
 
+## rshk
+
 ## rsvp
 
 ### telix
 
 percentile: 2
+
+## rsyn
+
+## ruai
 
 ## rubs
 
@@ -860,6 +918,8 @@ percentile: 52
 
 percentile: 71
 
+## runs
+
 ## runt
 
 ### telix
@@ -871,6 +931,8 @@ percentile: 68
 ### telix
 
 percentile: 71
+
+## ruqu
 
 ## rusi
 
@@ -920,11 +982,29 @@ percentile: 73
 
 percentile: 79
 
+## rwfy
+
+## rwks
+
+## rwkw
+
+## rwya
+
+## rwyn
+
+## ryas
+
+## rybl
+
 ## ryce
 
 ### telix
 
 percentile: 6
+
+## rydl
+
+## ryfn
 
 ## ryma
 
@@ -932,11 +1012,19 @@ percentile: 6
 
 percentile: 6
 
+## rynj
+
+## rynr
+
+## rysa
+
 ## ryul
 
 ### telix
 
 percentile: 41
+
+## ryws
 
 ## rzmi
 

@@ -9,13 +9,21 @@ meaning: Tên riêng Jaq
 
 ## jbr
 
+### telix
+
+percentile: 51
+
 ## jda
+
+### telix
+
+percentile: 94
 
 ## jeh
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Jeh
 
 ## jep
@@ -29,52 +37,84 @@ meaning: Tên riêng Jep
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Jih
 
 ## jlb
 
 ### telix
 
-percentile: 26
+percentile: 51
 
 ## jlf
 
+### telix
+
+percentile: 48
+
 ## jlk
 
+### telix
+
+percentile: 43
+
 ## jlt
+
+### telix
+
+percentile: 56
 
 ## jmo
 
 ### telix
 
-percentile: 90
+percentile: 94
 
 ## jnj
 
+### telix
+
+percentile: 43
+
 ## jnq
 
+### telix
+
+percentile: 43
+
 ## jrh
+
+### telix
+
+percentile: 48
 
 ## jrn
 
 ### telix
 
-percentile: 33
+percentile: 56
 
 ## jsa
 
 ### telix
 
-percentile: 90
+percentile: 95
 
 ## jtf
+
+### telix
+
+percentile: 48
 
 ## juh
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Âm đọc dễ, kiểu tên riêng
 
 ## jyf
+
+### telix
+
+percentile: 43

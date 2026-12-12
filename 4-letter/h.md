@@ -4,626 +4,976 @@
 
 ### telix
 
-percentile: 1
+percentile: 6
 
 ## haag
 
 ### telix
 
-percentile: 18
+percentile: 44
 
 ## haah
 
 ### telix
 
-percentile: 16
+percentile: 43
 
 ## haal
 
+### telix
+
+percentile: 47
+
 ## haam
+
+### telix
+
+percentile: 44
 
 ## haan
 
 ### telix
 
-percentile: 21
+percentile: 47
 
 ## haar
+
+### telix
+
+percentile: 47
 
 ## haas
 
 ### telix
 
-percentile: 29
+percentile: 53
 
 ## haay
 
+### telix
+
+percentile: 43
+
 ## habl
+
+### telix
+
+percentile: 71
 
 ## habr
 
+### telix
+
+percentile: 71
+
 ## habs
+
+### telix
+
+percentile: 78
 
 ## hace
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## haci
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## hada
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## hade
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## hadj
 
 ### telix
 
-percentile: 24
+percentile: 49
 
 ## hadn
 
+### telix
+
+percentile: 71
+
 ## haen
+
+### telix
+
+percentile: 69
 
 ## haff
 
 ### telix
 
-percentile: 16
+percentile: 42
 
 ## hafn
 
+### telix
+
+percentile: 64
+
 ## haft
+
+### telix
+
+percentile: 64
 
 ## hafy
 
+### telix
+
+percentile: 53
+
 ## hafz
+
+### telix
+
+percentile: 46
 
 ## hags
 
 ### telix
 
-percentile: 64
+percentile: 78
 
 ## hagu
-
-## hahn
-
-### telix
-
-percentile: 45
-
-## hahw
-
-## hahy
-
-## haie
-
-### telix
-
-percentile: 10
-
-## haig
-
-### telix
-
-percentile: 40
-
-## haii
-
-## hajj
-
-### telix
-
-percentile: 14
-
-## hajs
-
-## hajy
-
-## haka
-
-### telix
-
-percentile: 64
-
-## hake
-
-### telix
-
-percentile: 64
-
-## hakr
-
-## hala
 
 ### telix
 
 percentile: 83
 
-## hald
-
-## halh
-
-## halt
+## hahn
 
 ### telix
 
-percentile: 62
+percentile: 64
 
-## hame
+## hahw
+
+### telix
+
+percentile: 53
+
+## hahy
+
+### telix
+
+percentile: 53
+
+## haie
+
+### telix
+
+percentile: 38
+
+## haig
+
+### telix
+
+percentile: 61
+
+## haii
+
+### telix
+
+percentile: 30
+
+## hajj
+
+### telix
+
+percentile: 41
+
+## hajs
+
+### telix
+
+percentile: 61
+
+## hajy
+
+### telix
+
+percentile: 46
+
+## haka
 
 ### telix
 
 percentile: 78
 
+## hake
+
+### telix
+
+percentile: 78
+
+## hakr
+
+### telix
+
+percentile: 53
+
+## hala
+
+### telix
+
+percentile: 90
+
+## hald
+
+### telix
+
+percentile: 71
+
+## halh
+
+### telix
+
+percentile: 64
+
+## halt
+
+### telix
+
+percentile: 76
+
+## hame
+
+### telix
+
+percentile: 87
+
 ## hamh
+
+### telix
+
+percentile: 58
 
 ## hamo
 
 ### telix
 
-percentile: 79
+percentile: 87
 
 ## hamr
 
+### telix
+
+percentile: 71
+
 ## hamy
+
+### telix
+
+percentile: 58
 
 ## hanm
 
 ### telix
 
-percentile: 54
+percentile: 71
 
 ## hanq
 
+### telix
+
+percentile: 53
+
 ## haoe
+
+### telix
+
+percentile: 38
 
 ## happ
 
 ### telix
 
-percentile: 18
+percentile: 45
 
 ## haps
 
 ### telix
 
-percentile: 64
+percentile: 78
 
 ## hapu
+
+### telix
+
+percentile: 83
 
 ## haqi
 
 ### telix
 
-percentile: 64
+percentile: 78
 
 ## harh
+
+### telix
+
+percentile: 64
 
 ## harl
 
 ### telix
 
-percentile: 62
+percentile: 76
 
 ## harq
 
+### telix
+
+percentile: 54
+
 ## harr
 
+### telix
+
+percentile: 53
+
 ## harw
+
+### telix
+
+percentile: 64
 
 ## hasa
 
 ### telix
 
-percentile: 84
+percentile: 90
 
 ## hasb
+
+### telix
+
+percentile: 71
 
 ## hasn
 
 ### telix
 
-percentile: 62
+percentile: 76
 
 ## haso
 
 ### telix
 
-percentile: 84
+percentile: 90
 
 ## hasp
 
 ### telix
 
-percentile: 54
+percentile: 71
 
 ## hast
 
+### telix
+
+percentile: 76
+
 ## hatf
+
+### telix
+
+percentile: 64
 
 ## haud
 
 ### telix
 
-percentile: 31
+percentile: 55
 
 ## hauk
 
 ### telix
 
-percentile: 18
+percentile: 45
 
 ## haul
+
+### telix
+
+percentile: 61
 
 ## haut
 
 ### telix
 
-percentile: 40
+percentile: 61
 
 ## hawa
 
 ### telix
 
-percentile: 74
+percentile: 84
 
 ## hawn
 
 ### telix
 
-percentile: 45
+percentile: 64
 
 ## haws
 
+### telix
+
+percentile: 73
+
 ## hayl
 
+### telix
+
+percentile: 64
+
 ## hazl
-
-## hazm
-
-## hazu
-
-### telix
-
-percentile: 55
-
-## hbal
-
-## hbhm
-
-## hbka
-
-## hbki
-
-## hbla
-
-## hbly
-
-## hbwb
-
-## hbyb
-
-## hbys
-
-## hddk
-
-## hdfa
-
-## hdmh
-
-## hdnh
-
-## hdqt
-
-## hdra
-
-## hdrh
-
-## hdrt
-
-## hdry
-
-## hdsk
-
-## hdth
-
-## hdtv
-
-### telix
-
-percentile: 13
-meaning: Truyền hình độ nét cao (HDTV)
-
-## hdwa
-
-## hdwd
-
-## hdwr
-
-## hdya
-
-## hdyt
-
-## heae
-
-## heai
-
-### telix
-
-percentile: 10
-
-## heav
-
-### telix
-
-percentile: 33
-
-## hebo
-
-## heci
-
-## hede
-
-### telix
-
-percentile: 79
-
-## hedi
-
-## hedu
-
-### telix
-
-percentile: 73
-
-## heel
-
-## heen
-
-### telix
-
-percentile: 21
-
-## heep
-
-### telix
-
-percentile: 18
-
-## heey
-
-### telix
-
-percentile: 16
-
-## heft
-
-### telix
-
-percentile: 45
-
-## hege
-
-### telix
-
-percentile: 79
-
-## hegu
-
-### telix
-
-percentile: 73
-
-## hehu
-
-### telix
-
-percentile: 70
-
-## heid
-
-### telix
-
-percentile: 40
-
-## heil
-
-## heim
-
-### telix
-
-percentile: 40
-
-## heip
-
-### telix
-
-percentile: 40
-
-## heir
-
-### telix
-
-percentile: 51
-
-## heka
-
-### telix
-
-percentile: 64
-
-## held
-
-## heme
-
-## hemp
-
-### telix
-
-percentile: 43
-
-## hems
-
-### telix
-
-percentile: 64
-
-## hena
-
-## hene
-
-### telix
-
-percentile: 84
-
-## henk
-
-### telix
-
-percentile: 30
-
-## hens
-
-## heon
-
-### telix
-
-percentile: 51
-
-## hepc
-
-### telix
-
-percentile: 43
-
-## heqi
-
-## herd
 
 ### telix
 
 percentile: 54
 
-## herk
+## hazm
+
+### telix
+
+percentile: 49
+
+## hazu
+
+### telix
+
+percentile: 72
+
+## hbal
+
+### telix
+
+percentile: 61
+
+## hbhm
+
+### telix
+
+percentile: 9
+
+## hbka
+
+### telix
+
+percentile: 25
+
+## hbki
+
+### telix
+
+percentile: 25
+
+## hbla
 
 ### telix
 
 percentile: 30
 
+## hbly
+
+### telix
+
+percentile: 14
+
+## hbwb
+
+### telix
+
+percentile: 9
+
+## hbyb
+
+### telix
+
+percentile: 9
+
+## hbys
+
+### telix
+
+percentile: 19
+
+## hddk
+
+### telix
+
+percentile: 0
+
+## hdfa
+
+### telix
+
+percentile: 27
+
+## hdmh
+
+### telix
+
+percentile: 9
+
+## hdnh
+
+### telix
+
+percentile: 14
+
+## hdqt
+
+### telix
+
+percentile: 7
+
+## hdra
+
+### telix
+
+percentile: 30
+
+## hdrh
+
+### telix
+
+percentile: 14
+
+## hdrt
+
+### telix
+
+percentile: 20
+
+## hdry
+
+### telix
+
+percentile: 14
+
+## hdsk
+
+### telix
+
+percentile: 7
+
+## hdth
+
+### telix
+
+percentile: 14
+
+## hdtv
+
+### telix
+
+percentile: 41
+meaning: Truyền hình độ nét cao (HDTV)
+
+## hdwa
+
+### telix
+
+percentile: 27
+
+## hdwd
+
+### telix
+
+percentile: 9
+
+## hdwr
+
+### telix
+
+percentile: 14
+
+## hdya
+
+### telix
+
+percentile: 27
+
+## hdyt
+
+### telix
+
+percentile: 14
+
+## heae
+
+### telix
+
+percentile: 38
+
+## heai
+
+### telix
+
+percentile: 38
+
+## heav
+
+### telix
+
+percentile: 56
+
+## hebo
+
+### telix
+
+percentile: 87
+
+## heci
+
+### telix
+
+percentile: 87
+
+## hede
+
+### telix
+
+percentile: 87
+
+## hedi
+
+### telix
+
+percentile: 87
+
+## hedu
+
+### telix
+
+percentile: 83
+
+## heel
+
+### telix
+
+percentile: 94
+meaning: Gót chân, gót giày
+
+## heen
+
+### telix
+
+percentile: 47
+
+## heep
+
+### telix
+
+percentile: 44
+
+## heey
+
+### telix
+
+percentile: 43
+
+## heft
+
+### telix
+
+percentile: 65
+
+## hege
+
+### telix
+
+percentile: 87
+
+## hegu
+
+### telix
+
+percentile: 83
+
+## hehu
+
+### telix
+
+percentile: 81
+
+## heid
+
+### telix
+
+percentile: 61
+
+## heil
+
+### telix
+
+percentile: 69
+
+## heim
+
+### telix
+
+percentile: 61
+
+## heip
+
+### telix
+
+percentile: 61
+
+## heir
+
+### telix
+
+percentile: 69
+
+## heka
+
+### telix
+
+percentile: 78
+
+## held
+
+### telix
+
+percentile: 98
+meaning: Đã giữ/cầm; được tổ chức
+
+## heme
+
+### telix
+
+percentile: 87
+
+## hemp
+
+### telix
+
+percentile: 63
+
+## hems
+
+### telix
+
+percentile: 78
+
+## hena
+
+### telix
+
+percentile: 90
+
+## hene
+
+### telix
+
+percentile: 90
+
+## henk
+
+### telix
+
+percentile: 54
+
+## hens
+
+### telix
+
+percentile: 83
+
+## heon
+
+### telix
+
+percentile: 69
+
+## hepc
+
+### telix
+
+percentile: 63
+
+## heqi
+
+### telix
+
+percentile: 78
+
+## herd
+
+### telix
+
+percentile: 71
+
+## herk
+
+### telix
+
+percentile: 54
+
 ## hern
 
 ### telix
 
-percentile: 62
+percentile: 76
 
 ## hese
 
 ### telix
 
-percentile: 84
+percentile: 90
 
 ## hesh
 
 ### telix
 
-percentile: 45
+percentile: 65
 
 ## hesi
 
 ### telix
 
-percentile: 84
+percentile: 90
 
 ## hesu
 
+### telix
+
+percentile: 87
+
 ## hete
+
+### telix
+
+percentile: 90
 
 ## heth
 
 ### telix
 
-percentile: 45
+percentile: 65
 
 ## heti
 
 ### telix
 
-percentile: 84
+percentile: 90
 
 ## heve
 
 ### telix
 
-percentile: 74
+percentile: 84
 
 ## hewn
 
 ### telix
 
-percentile: 45
+percentile: 65
 
 ## hewu
 
 ### telix
 
-percentile: 70
+percentile: 81
 
 ## heyl
 
 ### telix
 
-percentile: 45
+percentile: 65
 
 ## heyo
 
 ### telix
 
-percentile: 74
+percentile: 84
 
 ## heyt
+
+### telix
+
+percentile: 65
 
 ## hezi
 
 ### telix
 
-percentile: 64
+percentile: 78
 
 ## hezu
 
+### telix
+
+percentile: 72
+
 ## hfaz
+
+### telix
+
+percentile: 43
 
 ## hfla
 
+### telix
+
+percentile: 29
+
 ## hfly
+
+### telix
+
+percentile: 10
 
 ## hfna
 
+### telix
+
+percentile: 29
+
 ## hfra
+
+### telix
+
+percentile: 29
 
 ## hfrt
 
+### telix
+
+percentile: 18
+
 ## hfwa
+
+### telix
+
+percentile: 26
 
 ## hhey
 
 ### telix
 
-percentile: 15
+percentile: 42
 
 ## hhhe
 
@@ -635,855 +985,1557 @@ percentile: 0
 
 ### telix
 
-percentile: 15
+percentile: 42
 
 ## hhuh
 
 ### telix
 
-percentile: 14
+percentile: 41
 
 ## hick
 
 ### telix
 
-percentile: 24
+percentile: 49
 
 ## hiel
+
+### telix
+
+percentile: 69
 
 ## hier
 
 ### telix
 
-percentile: 51
+percentile: 69
 
 ## hiho
 
 ### telix
 
-percentile: 74
+percentile: 84
 
 ## hiim
 
 ### telix
 
-percentile: 18
+percentile: 44
 
 ## hija
 
 ### telix
 
-percentile: 64
+percentile: 78
 
 ## hils
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## hilt
 
 ### telix
 
-percentile: 62
+percentile: 76
 
 ## himl
 
 ### telix
 
-percentile: 54
+percentile: 71
 
 ## hims
 
+### telix
+
+percentile: 78
+
 ## hioh
+
+### telix
+
+percentile: 56
 
 ## hips
 
+### telix
+
+percentile: 78
+
 ## hird
+
+### telix
+
+percentile: 71
 
 ## hirl
 
 ### telix
 
-percentile: 62
+percentile: 76
 
 ## hiss
 
 ### telix
 
-percentile: 38
+percentile: 60
 
 ## hist
 
 ### telix
 
-percentile: 96
+percentile: 98
 meaning: Lịch sử (history, viết tắt)
 
 ## hits
 
 ### telix
 
-percentile: 97
+percentile: 99
 meaning: Lượt truy cập; bản hit
 
 ## hitt
+
+### telix
+
+percentile: 53
 
 ## hizb
 
 ### telix
 
-percentile: 24
+percentile: 49
 
 ## hize
 
+### telix
+
+percentile: 78
+
 ## hjab
+
+### telix
+
+percentile: 45
 
 ## hjbt
 
+### telix
+
+percentile: 7
+
 ## hjmt
+
+### telix
+
+percentile: 7
 
 ## hjmy
 
+### telix
+
+percentile: 2
+
 ## hjra
+
+### telix
+
+percentile: 26
 
 ## hjrt
 
+### telix
+
+percentile: 10
+
 ## hjtk
-
-## hjwm
-
-## hjyn
-
-## hjzk
-
-## hkmh
-
-## hkmk
-
-## hkmt
-
-## hkmy
-
-## hkym
-
-## hlaa
-
-## hlak
-
-## hlal
-
-## hlen
-
-## hlmt
-
-## hlmy
-
-## hlqa
-
-## hlqy
-
-## hlwa
-
-## hlya
-
-## hlyb
-
-## hlyq
-
-## hmam
-
-## hmas
-
-### telix
-
-percentile: 54
-
-## hmay
-
-## hmdh
-
-## hmdk
-
-## hmla
-
-## hmlk
-
-## hmly
-
-## hmos
-
-### telix
-
-percentile: 54
-
-## hmpf
 
 ### telix
 
 percentile: 1
 
-## hmph
-
-## hmqa
-
-## hmqy
-
-## hmra
-
-## hmwm
-
-## hmyd
-
-## hmyt
-
-## hnan
-
-## hnlk
-
-## hnry
-
-## hnua
-
-## hnyn
-
-## hoag
+## hjwm
 
 ### telix
 
-percentile: 40
+percentile: 2
 
-## hoar
-
-## hobb
+## hjyn
 
 ### telix
 
-percentile: 18
+percentile: 4
 
-## hoby
-
-## hoca
+## hjzk
 
 ### telix
 
-percentile: 79
+percentile: 0
 
-## hoch
+## hkmh
+
+### telix
+
+percentile: 2
+
+## hkmk
+
+### telix
+
+percentile: 1
+
+## hkmt
+
+### telix
+
+percentile: 7
+
+## hkmy
+
+### telix
+
+percentile: 2
+
+## hkym
+
+### telix
+
+percentile: 2
+
+## hlaa
 
 ### telix
 
 percentile: 36
 
-## hock
+## hlak
 
 ### telix
 
-percentile: 24
+percentile: 48
 
-## hoda
-
-### telix
-
-percentile: 79
-
-## hodr
-
-## hoff
+## hlal
 
 ### telix
 
-percentile: 16
+percentile: 69
 
-## hogg
+## hlen
+
+### telix
+
+percentile: 69
+
+## hlmt
+
+### telix
+
+percentile: 20
+
+## hlmy
+
+### telix
+
+percentile: 14
+
+## hlqa
+
+### telix
+
+percentile: 26
+
+## hlqy
+
+### telix
+
+percentile: 4
+
+## hlwa
+
+### telix
+
+percentile: 29
+
+## hlya
+
+### telix
+
+percentile: 29
+
+## hlyb
+
+### telix
+
+percentile: 14
+
+## hlyq
+
+### telix
+
+percentile: 4
+
+## hmam
+
+### telix
+
+percentile: 55
+
+## hmas
+
+### telix
+
+percentile: 71
+
+## hmay
+
+### telix
+
+percentile: 51
+
+## hmdh
+
+### telix
+
+percentile: 9
+
+## hmdk
+
+### telix
+
+percentile: 3
+
+## hmla
+
+### telix
+
+percentile: 30
+
+## hmlk
+
+### telix
+
+percentile: 7
+
+## hmly
+
+### telix
+
+percentile: 14
+
+## hmos
+
+### telix
+
+percentile: 71
+
+## hmpf
+
+### telix
+
+percentile: 9
+
+## hmph
+
+### telix
+
+percentile: 9
+
+## hmqa
+
+### telix
+
+percentile: 25
+
+## hmqy
+
+### telix
+
+percentile: 2
+
+## hmra
+
+### telix
+
+percentile: 30
+
+## hmwm
+
+### telix
+
+percentile: 9
+
+## hmyd
+
+### telix
+
+percentile: 9
+
+## hmyt
+
+### telix
+
+percentile: 14
+
+## hnan
+
+### telix
+
+percentile: 69
+
+## hnlk
+
+### telix
+
+percentile: 10
+
+## hnry
 
 ### telix
 
 percentile: 18
 
+## hnua
+
+### telix
+
+percentile: 40
+
+## hnyn
+
+### telix
+
+percentile: 18
+
+## hoag
+
+### telix
+
+percentile: 61
+
+## hoar
+
+### telix
+
+percentile: 69
+
+## hobb
+
+### telix
+
+percentile: 45
+
+## hoby
+
+### telix
+
+percentile: 58
+
+## hoca
+
+### telix
+
+percentile: 87
+
+## hoch
+
+### telix
+
+percentile: 58
+
+## hock
+
+### telix
+
+percentile: 49
+
+## hoda
+
+### telix
+
+percentile: 87
+
+## hodr
+
+### telix
+
+percentile: 71
+
+## hoff
+
+### telix
+
+percentile: 42
+
+## hogg
+
+### telix
+
+percentile: 45
+
 ## hogs
 
 ### telix
 
-percentile: 64
+percentile: 78
 
 ## hoja
+
+### telix
+
+percentile: 78
 
 ## hojo
 
 ### telix
 
-percentile: 64
+percentile: 78
 
 ## holk
-
-## holm
 
 ### telix
 
 percentile: 54
 
+## holm
+
+### telix
+
+percentile: 71
+
 ## hols
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## holz
 
+### telix
+
+percentile: 54
+
 ## honc
+
+### telix
+
+percentile: 71
 
 ## hood
 
 ### telix
 
-percentile: 90
+percentile: 94
 meaning: Mũ trùm; khu phố (slang)
 
 ## hoog
 
 ### telix
 
-percentile: 18
+percentile: 44
 
 ## hops
 
 ### telix
 
-percentile: 64
+percentile: 78
 
 ## hore
 
 ### telix
 
-percentile: 84
+percentile: 90
 
 ## hors
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## hose
+
+### telix
+
+percentile: 98
+meaning: Ống mềm, vòi nước
 
 ## hoth
 
 ### telix
 
-percentile: 45
+percentile: 65
 
 ## hots
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## hott
 
 ### telix
 
-percentile: 29
+percentile: 53
 
 ## hotu
 
 ### telix
 
-percentile: 79
+percentile: 87
 
 ## hotz
 
 ### telix
 
-percentile: 30
+percentile: 54
 
 ## houk
 
 ### telix
 
-percentile: 18
+percentile: 45
 
 ## houn
 
 ### telix
 
-percentile: 40
+percentile: 61
 
 ## hous
 
 ### telix
 
-percentile: 54
+percentile: 71
 
 ## hove
 
 ### telix
 
-percentile: 74
+percentile: 84
 
 ## hovv
 
 ### telix
 
-percentile: 16
+percentile: 42
 
 ## howd
+
+### telix
+
+percentile: 58
 
 ## hows
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## howw
 
+### telix
+
+percentile: 42
+
 ## hoye
+
+### telix
+
+percentile: 84
 
 ## hqan
 
+### telix
+
+percentile: 48
+
 ## hqha
 
+### telix
+
+percentile: 25
+
 ## hqnt
-
-## hqwq
-
-## hqyr
-
-## hras
-
-## hrba
-
-## hrbh
-
-## hrbt
-
-## hrer
-
-### telix
-
-percentile: 51
-
-## hrfa
-
-## hria
-
-### telix
-
-percentile: 13
-
-## hrkh
-
-## hrkt
-
-## hrqa
-
-## hrql
-
-## hrqt
-
-## hrve
-
-### telix
-
-percentile: 5
-
-## hrya
-
-## hryq
-
-## hryr
-
-## hsaa
-
-## hsad
-
-## hsan
-
-## hsas
-
-## hsbk
-
-## hsha
-
-## hslt
-
-## hslw
-
-## hsmt
-
-## hsna
-
-## hsnh
-
-## hsry
-
-## hstr
-
-## htfy
-
-## htha
-
-## hthh
-
-## hthr
-
-## hthw
-
-## htlr
-
-## huah
-
-### telix
-
-percentile: 26
-
-## huar
-
-### telix
-
-percentile: 40
-
-## huat
-
-### telix
-
-percentile: 40
-
-## huay
-
-### telix
-
-percentile: 26
-
-## hube
-
-## hubk
-
-## hubo
-
-## hubs
-
-### telix
-
-percentile: 55
-
-## hude
-
-## hudu
-
-## huea
-
-## huer
-
-### telix
-
-percentile: 40
-
-## huff
-
-### telix
-
-percentile: 15
-
-## hufu
-
-### telix
-
-percentile: 62
-
-## hugu
-
-## huhh
-
-### telix
-
-percentile: 15
-
-## huia
-
-## huis
-
-## huit
-
-### telix
-
-percentile: 40
-
-## huji
-
-## huki
-
-## hukm
-
-## hule
-
-## hull
-
-## hult
-
-### telix
-
-percentile: 54
-
-## humm
-
-### telix
-
-percentile: 16
-
-## humo
-
-## hums
-
-## hund
-
-### telix
-
-percentile: 43
-
-## hunh
-
-### telix
-
-percentile: 36
-
-## hunm
-
-### telix
-
-percentile: 43
-
-## huns
-
-### telix
-
-percentile: 64
-
-## huon
-
-## huqi
-
-### telix
-
-percentile: 55
-
-## huqu
-
-## hurd
-
-### telix
-
-percentile: 43
-
-## hurl
-
-### telix
-
-percentile: 54
-
-## hurr
-
-### telix
-
-percentile: 23
-
-## hury
-
-### telix
-
-percentile: 36
-
-## husi
-
-## huso
-
-## huta
-
-### telix
-
-percentile: 79
-
-## huts
-
-### telix
-
-percentile: 64
-
-## hutt
-
-### telix
-
-percentile: 23
-
-## hutu
-
-### telix
-
-percentile: 73
-
-## hutz
-
-## huub
-
-### telix
-
-percentile: 15
-
-## huum
-
-## huxu
-
-## hvad
-
-### telix
-
-percentile: 26
-
-## hvam
-
-### telix
-
-percentile: 26
-
-## hvar
-
-### telix
-
-percentile: 33
-
-## hwah
-
-### telix
-
-percentile: 23
-
-## hwan
-
-### telix
-
-percentile: 33
-
-## hway
-
-## hwbs
-
-## hwfa
-
-## hwjm
-
-## hwkr
-
-## hwla
-
-## hwld
-
-## hwlh
-
-## hwlk
-
-## hwlw
-
-## hwly
-
-## hwmr
-
-## hwwn
-
-## hwww
-
-## hwya
-
-## hwyl
-
-## hwza
-
-## hyaa
-
-## hyah
-
-## hyal
-
-## hyba
-
-## hyby
-
-## hyfn
-
-## hyjz
-
-## hykb
-
-## hyky
-
-## hylk
-
-## hylr
-
-## hynh
-
-## hyou
 
 ### telix
 
 percentile: 10
 
-## hyrn
+## hqwq
 
-## hyta
+### telix
 
-## hyth
+percentile: 1
 
-## hyuh
+## hqyr
+
+### telix
+
+percentile: 4
+
+## hras
+
+### telix
+
+percentile: 76
+
+## hrba
+
+### telix
+
+percentile: 31
+
+## hrbh
+
+### telix
+
+percentile: 14
+
+## hrbt
+
+### telix
+
+percentile: 20
+
+## hrer
+
+### telix
+
+percentile: 69
+
+## hrfa
+
+### telix
+
+percentile: 29
+
+## hria
+
+### telix
+
+percentile: 40
+
+## hrkh
+
+### telix
+
+percentile: 4
+
+## hrkt
+
+### telix
+
+percentile: 10
+
+## hrqa
+
+### telix
+
+percentile: 26
+
+## hrql
+
+### telix
+
+percentile: 10
+
+## hrqt
+
+### telix
+
+percentile: 10
+
+## hrve
+
+### telix
+
+percentile: 29
+
+## hrya
+
+### telix
+
+percentile: 29
+
+## hryq
+
+### telix
+
+percentile: 4
+
+## hryr
 
 ### telix
 
 percentile: 18
 
+## hsaa
+
+### telix
+
+percentile: 36
+
+## hsad
+
+### telix
+
+percentile: 61
+
+## hsan
+
+### telix
+
+percentile: 69
+
+## hsas
+
+### telix
+
+percentile: 76
+
+## hsbk
+
+### telix
+
+percentile: 7
+
+## hsha
+
+### telix
+
+percentile: 29
+
+## hslt
+
+### telix
+
+percentile: 22
+
+## hslw
+
+### telix
+
+percentile: 18
+
+## hsmt
+
+### telix
+
+percentile: 20
+
+## hsna
+
+### telix
+
+percentile: 33
+
+## hsnh
+
+### telix
+
+percentile: 18
+
+## hsry
+
+### telix
+
+percentile: 18
+
+## hstr
+
+### telix
+
+percentile: 22
+
+## htfy
+
+### telix
+
+percentile: 10
+
+## htha
+
+### telix
+
+percentile: 29
+
+## hthh
+
+### telix
+
+percentile: 1
+
+## hthr
+
+### telix
+
+percentile: 18
+
+## hthw
+
+### telix
+
+percentile: 10
+
+## htlr
+
+### telix
+
+percentile: 22
+
+## huah
+
+### telix
+
+percentile: 51
+
+## huar
+
+### telix
+
+percentile: 61
+
+## huat
+
+### telix
+
+percentile: 61
+
+## huay
+
+### telix
+
+percentile: 51
+
+## hube
+
+### telix
+
+percentile: 83
+
+## hubk
+
+### telix
+
+percentile: 45
+
+## hubo
+
+### telix
+
+percentile: 83
+
+## hubs
+
+### telix
+
+percentile: 72
+
+## hude
+
+### telix
+
+percentile: 83
+
+## hudu
+
+### telix
+
+percentile: 80
+
+## huea
+
+### telix
+
+percentile: 36
+
+## huer
+
+### telix
+
+percentile: 61
+
+## huff
+
+### telix
+
+percentile: 42
+
+## hufu
+
+### telix
+
+percentile: 76
+
+## hugu
+
+### telix
+
+percentile: 80
+
+## huhh
+
+### telix
+
+percentile: 42
+
+## huia
+
+### telix
+
+percentile: 36
+
+## huis
+
+### telix
+
+percentile: 71
+
+## huit
+
+### telix
+
+percentile: 61
+
+## huji
+
+### telix
+
+percentile: 72
+
+## huki
+
+### telix
+
+percentile: 72
+
+## hukm
+
+### telix
+
+percentile: 45
+
+## hule
+
+### telix
+
+percentile: 87
+
+## hull
+
+### telix
+
+percentile: 94
+meaning: Thân tàu; vỏ hạt
+
+## hult
+
+### telix
+
+percentile: 71
+
+## humm
+
+### telix
+
+percentile: 43
+
+## humo
+
+### telix
+
+percentile: 83
+
+## hums
+
+### telix
+
+percentile: 72
+
+## hund
+
+### telix
+
+percentile: 63
+
+## hunh
+
+### telix
+
+percentile: 58
+
+## hunm
+
+### telix
+
+percentile: 63
+
+## huns
+
+### telix
+
+percentile: 78
+
+## huon
+
+### telix
+
+percentile: 61
+
+## huqi
+
+### telix
+
+percentile: 72
+
+## huqu
+
+### telix
+
+percentile: 65
+
+## hurd
+
+### telix
+
+percentile: 63
+
+## hurl
+
+### telix
+
+percentile: 71
+
+## hurr
+
+### telix
+
+percentile: 48
+
+## hury
+
+### telix
+
+percentile: 58
+
+## husi
+
+### telix
+
+percentile: 87
+
+## huso
+
+### telix
+
+percentile: 87
+
+## huta
+
+### telix
+
+percentile: 87
+
+## huts
+
+### telix
+
+percentile: 78
+
+## hutt
+
+### telix
+
+percentile: 48
+
+## hutu
+
+### telix
+
+percentile: 83
+
+## hutz
+
+### telix
+
+percentile: 49
+
+## huub
+
+### telix
+
+percentile: 42
+
+## huum
+
+### telix
+
+percentile: 42
+
+## huxu
+
+### telix
+
+percentile: 65
+
+## hvad
+
+### telix
+
+percentile: 51
+
+## hvam
+
+### telix
+
+percentile: 51
+
+## hvar
+
+### telix
+
+percentile: 56
+
+## hwah
+
+### telix
+
+percentile: 48
+
+## hwan
+
+### telix
+
+percentile: 56
+
+## hway
+
+### telix
+
+percentile: 48
+
+## hwbs
+
+### telix
+
+percentile: 19
+
+## hwfa
+
+### telix
+
+percentile: 26
+
+## hwjm
+
+### telix
+
+percentile: 2
+
+## hwkr
+
+### telix
+
+percentile: 4
+
+## hwla
+
+### telix
+
+percentile: 29
+
+## hwld
+
+### telix
+
+percentile: 14
+
+## hwlh
+
+### telix
+
+percentile: 10
+
+## hwlk
+
+### telix
+
+percentile: 4
+
+## hwlw
+
+### telix
+
+percentile: 10
+
+## hwly
+
+### telix
+
+percentile: 10
+
+## hwmr
+
+### telix
+
+percentile: 14
+
+## hwwn
+
+### telix
+
+percentile: 1
+
+## hwww
+
+### telix
+
+percentile: 0
+
+## hwya
+
+### telix
+
+percentile: 26
+
+## hwyl
+
+### telix
+
+percentile: 10
+
+## hwza
+
+### telix
+
+percentile: 25
+
+## hyaa
+
+### telix
+
+percentile: 31
+
+## hyah
+
+### telix
+
+percentile: 48
+
+## hyal
+
+### telix
+
+percentile: 56
+
+## hyba
+
+### telix
+
+percentile: 27
+
+## hyby
+
+### telix
+
+percentile: 7
+
+## hyfn
+
+### telix
+
+percentile: 10
+
+## hyjz
+
+### telix
+
+percentile: 1
+
+## hykb
+
+### telix
+
+percentile: 2
+
+## hyky
+
+### telix
+
+percentile: 1
+
+## hylk
+
+### telix
+
+percentile: 4
+
+## hylr
+
+### telix
+
+percentile: 18
+
+## hynh
+
+### telix
+
+percentile: 10
+
+## hyou
+
+### telix
+
+percentile: 38
+
+## hyrn
+
+### telix
+
+percentile: 18
+
+## hyta
+
+### telix
+
+percentile: 29
+
+## hyth
+
+### telix
+
+percentile: 10
+
+## hyuh
+
+### telix
+
+percentile: 45
+
 ## hyuk
 
 ### telix
 
-percentile: 15
+percentile: 42
 
 ## hyup
 
 ### telix
 
-percentile: 21
+percentile: 47
 
 ## hywa
 
+### telix
+
+percentile: 26
+
 ## hywn
+
+### telix
+
+percentile: 10
 
 ## hyyn
 
+### telix
+
+percentile: 1
+
 ## hyzl
+
+### telix
+
+percentile: 4
 
 ## hzaa
 
+### telix
+
+percentile: 28
+
 ## hzam
+
+### telix
+
+percentile: 45
 
 ## hzan
 
+### telix
+
+percentile: 48
+
 ## hzat
+
+### telix
+
+percentile: 48
 
 ## hzby
 
+### telix
+
+percentile: 2
+
 ## hzki
+
+### telix
+
+percentile: 24
 
 ## hzkm
 
+### telix
+
+percentile: 1
+
 ## hzly
+
+### telix
+
+percentile: 4
 
 ## hzmh
 
+### telix
+
+percentile: 2
+
 ## hzmk
+
+### telix
+
+percentile: 1
 
 ## hznh
 
+### telix
+
+percentile: 4
+
 ## hzrt
+
+### telix
+
+percentile: 10
 
 ## hzwa
 
+### telix
+
+percentile: 25
+
 ## hzyn
 
+### telix
+
+percentile: 4
+
 ## hzyt
+
+### telix
+
+percentile: 4

@@ -11,52 +11,68 @@ meaning: Âm đọc dễ, kiểu tên riêng
 
 ### telix
 
-percentile: 97
+percentile: 98
 
 ## dbe
+
+### telix
+
+percentile: 95
 
 ## dbu
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## dco
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## dej
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Dej
 
 ## dfi
+
+### telix
+
+percentile: 95
 
 ## dfo
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## dfu
+
+### telix
+
+percentile: 94
 
 ## dgp
 
 ### telix
 
-percentile: 37
+percentile: 60
 
 ## dhe
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## dij
+
+### telix
+
+percentile: 98
 
 ## dil
 
@@ -69,35 +85,44 @@ meaning: Tên riêng Dil; trái tim (Urdu/Hindi)
 
 ### telix
 
-percentile: 90
+percentile: 94
 
 ## dla
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## dld
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## dne
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## dnj
+
+### telix
+
+percentile: 51
 
 ## dno
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## dof
+
+### telix
+
+percentile: 99
+meaning: Đọc như "dove" biến thể
 
 ## doy
 
@@ -110,38 +135,50 @@ meaning: Tên riêng Doy
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## dpt
 
 ### telix
 
-percentile: 97
+percentile: 99
 meaning: Bộ phận/phòng ban (dept, viết tắt)
 
 ## drb
+
+### telix
+
+percentile: 67
 
 ## drd
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## drf
 
+### telix
+
+percentile: 61
+
 ## dse
+
+### telix
+
+percentile: 96
 
 ## dtr
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## dtv
 
 ### telix
 
-percentile: 39
+percentile: 61
 
 ## dul
 
@@ -154,29 +191,41 @@ meaning: Tên riêng Dul
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Đầu ghi hình camera (DVR)
 
 ## dwa
+
+### telix
+
+percentile: 95
 
 ## dwe
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## dwn
 
 ### telix
 
-percentile: 39
+percentile: 61
 
 ## dwr
 
+### telix
+
+percentile: 61
+
 ## dyq
+
+### telix
+
+percentile: 44
 
 ## dzi
 
 ### telix
 
-percentile: 90
+percentile: 94

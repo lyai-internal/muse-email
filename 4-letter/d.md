@@ -2,1527 +2,2293 @@
 
 ## daao
 
+### telix
+
+percentile: 31
+
 ## daas
+
+### telix
+
+percentile: 55
 
 ## daba
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## dabs
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## dace
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## dado
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## dadw
 
+### telix
+
+percentile: 63
+
 ## daen
+
+### telix
+
+percentile: 73
 
 ## daer
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## dafk
 
+### telix
+
+percentile: 49
+
 ## daft
+
+### telix
+
+percentile: 70
 
 ## dagg
 
 ### telix
 
-percentile: 21
+percentile: 47
 
 ## dahe
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## dahl
 
 ### telix
 
-percentile: 53
+percentile: 70
 
 ## dahm
+
+### telix
+
+percentile: 63
 
 ## dahu
 
 ### telix
 
-percentile: 73
+percentile: 83
 
 ## daid
+
+### telix
+
+percentile: 67
 
 ## daio
 
 ### telix
 
-percentile: 11
+percentile: 39
 
 ## daks
+
+### telix
+
+percentile: 67
 
 ## daku
 
 ### telix
 
-percentile: 61
+percentile: 76
 
 ## dalo
 
+### telix
+
+percentile: 92
+
 ## dals
+
+### telix
+
+percentile: 84
 
 ## damm
 
 ### telix
 
-percentile: 21
+percentile: 47
 
 ## damp
 
+### telix
+
+percentile: 68
+
 ## damy
+
+### telix
+
+percentile: 63
 
 ## daow
 
 ### telix
 
-percentile: 39
+percentile: 61
 
 ## dapi
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## daqi
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## daqu
+
+### telix
+
+percentile: 76
 
 ## darl
 
 ### telix
 
-percentile: 67
+percentile: 79
 
 ## darn
 
 ### telix
 
-percentile: 67
+percentile: 79
 
 ## daro
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## dary
 
 ### telix
 
-percentile: 53
+percentile: 70
 
 ## dato
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## dats
 
 ### telix
 
-percentile: 74
+percentile: 84
 
 ## datu
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## daub
 
 ### telix
 
-percentile: 37
+percentile: 60
 
 ## daud
 
 ### telix
 
-percentile: 37
+percentile: 60
 
 ## daur
 
+### telix
+
+percentile: 67
+
 ## dawd
+
+### telix
+
+percentile: 63
 
 ## daws
 
 ### telix
 
-percentile: 64
+percentile: 77
 
 ## dawu
 
 ### telix
 
-percentile: 73
+percentile: 83
 
 ## dawy
+
+### telix
+
+percentile: 58
 
 ## daxi
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## dayr
+
+### telix
+
+percentile: 70
 
 ## dayz
 
 ### telix
 
-percentile: 24
+percentile: 49
 
 ## dazi
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## dban
 
 ### telix
 
-percentile: 47
+percentile: 67
 
 ## dbth
 
+### telix
+
+percentile: 17
+
 ## dbtt
+
+### telix
+
+percentile: 9
 
 ## dcfs
 
 ### telix
 
-percentile: 2
+percentile: 22
 
 ## dcpd
 
 ### telix
 
-percentile: 2
+percentile: 16
 
 ## dcpi
-
-## dctr
-
-### telix
-
-percentile: 3
-
-## dcup
 
 ### telix
 
 percentile: 30
 
+## dctr
+
+### telix
+
+percentile: 22
+
+## dcup
+
+### telix
+
+percentile: 53
+
 ## ddad
 
 ### telix
 
-percentile: 17
+percentile: 44
 
 ## ddar
 
+### telix
+
+percentile: 46
+
 ## dddo
+
+### telix
+
+percentile: 1
 
 ## ddev
 
+### telix
+
+percentile: 43
+
 ## ddhm
+
+### telix
+
+percentile: 2
 
 ## ddid
 
 ### telix
 
-percentile: 17
+percentile: 44
 
 ## ddii
 
+### telix
+
+percentile: 27
+
 ## ddom
+
+### telix
+
+percentile: 44
 
 ## ddon
 
 ### telix
 
-percentile: 20
+percentile: 46
 
 ## deac
 
 ### telix
 
-percentile: 47
+percentile: 67
 
 ## deai
 
 ### telix
 
-percentile: 11
+percentile: 39
 
 ## deaq
 
 ### telix
 
-percentile: 26
+percentile: 50
 
 ## debs
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## debt
 
 ### telix
 
-percentile: 97
+percentile: 99
 meaning: Nợ
 
 ## dech
 
 ### telix
 
-percentile: 42
+percentile: 63
 
 ## deci
+
+### telix
+
+percentile: 89
 
 ## dedi
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## deek
 
 ### telix
 
-percentile: 15
+percentile: 42
 
 ## deel
 
 ### telix
 
-percentile: 24
+percentile: 50
 
 ## deem
 
 ### telix
 
-percentile: 20
+percentile: 46
 
 ## dees
 
 ### telix
 
-percentile: 32
+percentile: 56
 
 ## deet
 
 ### telix
 
-percentile: 24
+percentile: 50
 
 ## defu
 
 ### telix
 
-percentile: 73
+percentile: 83
 
 ## dega
+
+### telix
+
+percentile: 89
 
 ## deia
 
 ### telix
 
-percentile: 11
+percentile: 39
 
 ## deid
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## deio
 
 ### telix
 
-percentile: 11
+percentile: 39
 
 ## deir
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## deis
 
+### telix
+
+percentile: 79
+
 ## deje
+
+### telix
+
+percentile: 81
 
 ## deji
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## dekh
+
+### telix
+
+percentile: 49
 
 ## delk
 
 ### telix
 
-percentile: 36
+percentile: 58
 
 ## delo
+
+### telix
+
+percentile: 92
 
 ## delt
 
 ### telix
 
-percentile: 67
+percentile: 79
 
 ## dems
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## dene
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## deni
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## deok
 
 ### telix
 
-percentile: 26
+percentile: 51
 
 ## depi
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## depo
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## dept
 
 ### telix
 
-percentile: 93
+percentile: 96
 meaning: Phòng ban (department, viết tắt)
 
 ## deqi
+
+### telix
+
+percentile: 81
 
 ## dere
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## deri
+
+### telix
+
+percentile: 92
 
 ## dern
 
 ### telix
 
-percentile: 67
+percentile: 79
 
 ## dero
+
+### telix
+
+percentile: 92
 
 ## derr
 
 ### telix
 
-percentile: 32
+percentile: 56
 
 ## dese
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## desn
 
 ### telix
 
-percentile: 67
+percentile: 79
 
 ## desp
+
+### telix
+
+percentile: 75
 
 ## dest
 
 ### telix
 
-percentile: 67
+percentile: 79
 
 ## dete
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## deth
 
 ### telix
 
-percentile: 53
+percentile: 70
 
 ## deti
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## deuk
 
 ### telix
 
-percentile: 21
+percentile: 47
 
 ## deum
 
 ### telix
 
-percentile: 37
+percentile: 60
 
 ## deve
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## dfah
 
+### telix
+
+percentile: 51
+
 ## dfat
+
+### telix
+
+percentile: 61
 
 ## dfnh
 
+### telix
+
+percentile: 13
+
 ## dfth
+
+### telix
+
+percentile: 13
 
 ## dfti
 
+### telix
+
+percentile: 30
+
 ## dftr
 
+### telix
+
+percentile: 20
+
 ## dftu
+
+### telix
+
+percentile: 28
 
 ## dgse
 
 ### telix
 
-percentile: 6
+percentile: 32
 
 ## dhal
 
 ### telix
 
-percentile: 39
+percentile: 61
 
 ## dhat
 
+### telix
+
+percentile: 61
+
 ## dhka
+
+### telix
+
+percentile: 25
 
 ## dhkt
 
+### telix
+
+percentile: 6
+
 ## dhla
+
+### telix
+
+percentile: 30
 
 ## dhow
 
 ### telix
 
-percentile: 26
+percentile: 51
 
 ## dhwn
 
+### telix
+
+percentile: 13
+
 ## dhya
+
+### telix
+
+percentile: 27
 
 ## dhyt
 
+### telix
+
+percentile: 13
+
 ## diab
+
+### telix
+
+percentile: 67
 
 ## diad
 
+### telix
+
+percentile: 67
+
 ## diaz
+
+### telix
+
+percentile: 51
 
 ## dibi
 
+### telix
+
+percentile: 89
+
 ## dibo
 
+### telix
+
+percentile: 89
+
 ## dibs
+
+### telix
+
+percentile: 81
 
 ## dich
 
 ### telix
 
-percentile: 42
+percentile: 63
 
 ## didn
 
 ### telix
 
-percentile: 60
+percentile: 75
 
 ## dids
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## died
 
 ### telix
 
-percentile: 95
+percentile: 98
 meaning: Đã chết
 
 ## dief
 
 ### telix
 
-percentile: 39
+percentile: 61
 
 ## dien
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## dier
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## dieu
 
 ### telix
 
-percentile: 10
+percentile: 38
 
 ## diew
 
 ### telix
 
-percentile: 39
+percentile: 61
 
 ## difa
+
+### telix
+
+percentile: 87
 
 ## diga
 
 ### telix
 
-percentile: 81
+percentile: 89
 
 ## digs
+
+### telix
+
+percentile: 81
 
 ## dije
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## dijk
+
+### telix
+
+percentile: 44
 
 ## dijo
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## diju
 
 ### telix
 
-percentile: 61
+percentile: 76
 
 ## dika
-
-## dikh
-
-## diku
-
-### telix
-
-percentile: 61
-
-## dila
-
-## dile
-
-### telix
-
-percentile: 86
-
-## dilg
-
-### telix
-
-percentile: 60
-
-## dilo
-
-## dimi
 
 ### telix
 
 percentile: 81
 
+## dikh
+
+### telix
+
+percentile: 49
+
+## diku
+
+### telix
+
+percentile: 76
+
+## dila
+
+### telix
+
+percentile: 92
+
+## dile
+
+### telix
+
+percentile: 92
+
+## dilg
+
+### telix
+
+percentile: 75
+
+## dilo
+
+### telix
+
+percentile: 92
+
+## dimi
+
+### telix
+
+percentile: 89
+
 ## dims
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## dind
 
 ### telix
 
-percentile: 60
+percentile: 75
 
 ## dine
+
+### telix
+
+percentile: 92
 
 ## dint
 
 ### telix
 
-percentile: 67
+percentile: 79
 
 ## dipi
 
 ### telix
 
-percentile: 82
+percentile: 89
 
 ## dips
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## diqi
+
+### telix
+
+percentile: 81
 
 ## diri
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## disa
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## disc
+
+### telix
+
+percentile: 98
+meaning: Đĩa (disc); đĩa đệm
 
 ## disi
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## dist
 
 ### telix
 
-percentile: 94
+percentile: 97
 meaning: Khoảng cách/phân phối (viết tắt)
 
 ## disu
 
 ### telix
 
-percentile: 82
+percentile: 89
 
 ## dita
 
 ### telix
 
-percentile: 86
+percentile: 92
 
 ## dite
+
+### telix
+
+percentile: 92
 
 ## ditz
 
 ### telix
 
-percentile: 36
+percentile: 58
 
 ## divs
 
+### telix
+
+percentile: 77
+
 ## divx
+
+### telix
+
+percentile: 94
+meaning: Định dạng video DivX
 
 ## diwa
 
+### telix
+
+percentile: 87
+
 ## diwo
+
+### telix
+
+percentile: 87
 
 ## dixi
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## diye
+
+### telix
+
+percentile: 87
 
 ## dizi
 
 ### telix
 
-percentile: 69
+percentile: 81
 
 ## dizu
 
 ### telix
 
-percentile: 61
+percentile: 76
 
 ## dizz
 
 ### telix
 
-percentile: 14
+percentile: 41
 
 ## djaj
 
+### telix
+
+percentile: 42
+
 ## djal
-
-## djaq
-
-### telix
-
-percentile: 15
-
-## djem
-
-### telix
-
-percentile: 21
-
-## djra
-
-## djrt
-
-## dkan
-
-## dkhm
-
-## dlan
-
-## dlls
-
-## dllt
-
-## dlyl
-
-## dmah
-
-## dmna
-
-## dmrh
-
-## dmrt
-
-## dmwy
-
-## dmya
-
-## dmyh
-
-## dnan
-
-## dndr
-
-## dnfr
-
-## dnfy
-
-## doas
-
-### telix
-
-percentile: 67
-
-## doce
-
-### telix
-
-percentile: 82
-
-## doch
-
-### telix
-
-percentile: 42
-
-## doen
-
-### telix
-
-percentile: 57
-
-## doin
-
-## doir
-
-### telix
-
-percentile: 57
-
-## dois
-
-### telix
-
-percentile: 67
-
-## doka
-
-### telix
-
-percentile: 69
-
-## doke
-
-### telix
-
-percentile: 69
-
-## doku
-
-### telix
-
-percentile: 61
-
-## dolt
-
-### telix
-
-percentile: 67
-
-## donc
-
-### telix
-
-percentile: 60
-
-## donw
-
-### telix
-
-percentile: 53
-
-## doof
-
-### telix
-
-percentile: 18
-
-## dooh
-
-## dool
-
-### telix
-
-percentile: 24
-
-## doos
-
-### telix
-
-percentile: 32
-
-## doot
-
-### telix
-
-percentile: 24
-
-## dopo
-
-### telix
-
-percentile: 82
-
-## dorf
-
-### telix
-
-percentile: 53
-
-## dorm
-
-## dorn
-
-### telix
-
-percentile: 67
-
-## dorp
-
-### telix
-
-percentile: 60
-
-## dorr
-
-### telix
-
-percentile: 32
-
-## dosh
-
-### telix
-
-percentile: 53
-
-## dosi
-
-### telix
-
-percentile: 86
-
-## doss
-
-### telix
-
-percentile: 44
-
-## doth
-
-## doty
-
-### telix
-
-percentile: 53
-
-## doul
-
-### telix
-
-percentile: 48
-
-## dour
-
-### telix
-
-percentile: 48
-
-## dowd
-
-### telix
-
-percentile: 42
-
-## dowe
-
-### telix
-
-percentile: 78
-
-## doze
-
-### telix
-
-percentile: 69
-
-## dozo
-
-## dozy
-
-### telix
-
-percentile: 24
-
-## dpny
-
-## dpto
-
-## dqyq
-
-## drab
-
-### telix
-
-percentile: 48
-
-## dran
-
-## drat
-
-### telix
-
-percentile: 57
-
-## drbh
-
-## drbt
-
-## drds
-
-### telix
-
-percentile: 3
-
-## dred
-
-### telix
-
-percentile: 48
-
-## drei
-
-### telix
-
-percentile: 13
-
-## drej
-
-## dres
-
-## drey
-
-### telix
-
-percentile: 39
-
-## drin
-
-### telix
-
-percentile: 57
-
-## dris
-
-### telix
-
-percentile: 67
-
-## drja
-
-## drjh
-
-## drns
-
-### telix
-
-percentile: 3
-
-## droz
-
-### telix
-
-percentile: 26
-
-## drst
-
-## drwb
-
-## drws
-
-## dryd
-
-## dryh
-
-## drym
-
-## dsat
-
-## dsma
-
-## dsta
-
-## dtna
-
-## dtve
-
-## dube
-
-### telix
-
-percentile: 77
-
-## duca
-
-### telix
-
-percentile: 77
-
-## duch
-
-### telix
-
-percentile: 32
-
-## duci
-
-## duct
-
-## dudo
-
-## duds
-
-### telix
-
-percentile: 61
-
-## duel
-
-## duen
-
-### telix
-
-percentile: 48
-
-## dues
-
-## dufn
-
-## duge
-
-## dugs
-
-### telix
-
-percentile: 61
-
-## duhe
-
-### telix
-
-percentile: 73
-
-## duis
-
-### telix
-
-percentile: 60
-
-## duji
-
-### telix
-
-percentile: 61
-
-## duju
-
-### telix
-
-percentile: 53
-
-## dukh
-
-## duki
-
-### telix
-
-percentile: 61
-
-## dull
-
-### telix
-
-percentile: 26
-
-## duls
-
-## duly
-
-### telix
-
-percentile: 42
-
-## dumr
-
-## dung
 
 ### telix
 
 percentile: 51
 
-## dunh
+## djaq
 
 ### telix
 
 percentile: 42
 
-## dunn
-
-## dunt
-
-## duoe
+## djem
 
 ### telix
 
-percentile: 10
+percentile: 47
 
-## duos
-
-### telix
-
-percentile: 60
-
-## dupe
+## djra
 
 ### telix
 
-percentile: 77
+percentile: 27
 
-## dupi
-
-### telix
-
-percentile: 77
-
-## duqi
-
-## duqu
-
-### telix
-
-percentile: 53
-
-## durn
-
-### telix
-
-percentile: 60
-
-## duro
-
-### telix
-
-percentile: 82
-
-## dusi
-
-### telix
-
-percentile: 82
-
-## dusu
-
-### telix
-
-percentile: 77
-
-## dutt
-
-### telix
-
-percentile: 26
-
-## dutu
-
-### telix
-
-percentile: 77
-
-## duum
-
-## duur
-
-## duwa
-
-## duyn
-
-### telix
-
-percentile: 42
-
-## duyt
-
-## dvds
+## djrt
 
 ### telix
 
 percentile: 14
-meaning: Đĩa DVD (số nhiều)
 
-## dwaa
-
-## dwam
-
-## dwat
-
-## dway
-
-## dwbs
-
-## dwby
-
-## dwdj
-
-## dwdw
-
-## dwdy
-
-## dwfy
-
-## dwgh
-
-## dwjy
-
-## dwks
-
-## dwkw
-
-## dwky
-
-## dwla
-
-## dwlh
-
-## dwma
-
-## dwna
-
-## dwny
-
-## dwra
-
-## dwrk
-
-## dwrn
-
-## dwrs
-
-## dwry
-
-## dwta
-
-## dwtu
-
-## dwwm
-
-## dwyl
-
-## dwyt
-
-## dyad
+## dkan
 
 ### telix
 
-percentile: 31
+percentile: 51
 
-## dybw
+## dkhm
 
-## dyby
+### telix
 
-## dyck
+percentile: 3
+
+## dlan
+
+### telix
+
+percentile: 73
+
+## dlls
+
+### telix
+
+percentile: 17
+
+## dllt
+
+### telix
+
+percentile: 13
+
+## dlyl
+
+### telix
+
+percentile: 20
+
+## dmah
+
+### telix
+
+percentile: 54
+
+## dmna
+
+### telix
+
+percentile: 32
+
+## dmrh
+
+### telix
+
+percentile: 17
+
+## dmrt
+
+### telix
+
+percentile: 22
+
+## dmwy
+
+### telix
+
+percentile: 9
+
+## dmya
+
+### telix
+
+percentile: 28
+
+## dmyh
+
+### telix
+
+percentile: 9
+
+## dnan
+
+### telix
+
+percentile: 73
+
+## dndr
+
+### telix
+
+percentile: 22
+
+## dnfr
+
+### telix
+
+percentile: 20
+
+## dnfy
+
+### telix
+
+percentile: 14
+
+## doas
+
+### telix
+
+percentile: 79
+
+## doce
+
+### telix
+
+percentile: 89
+
+## doch
+
+### telix
+
+percentile: 63
+
+## doen
+
+### telix
+
+percentile: 73
+
+## doin
+
+### telix
+
+percentile: 73
+
+## doir
+
+### telix
+
+percentile: 73
+
+## dois
+
+### telix
+
+percentile: 79
+
+## doka
+
+### telix
+
+percentile: 81
+
+## doke
+
+### telix
+
+percentile: 81
+
+## doku
+
+### telix
+
+percentile: 76
+
+## dolt
+
+### telix
+
+percentile: 79
+
+## donc
+
+### telix
+
+percentile: 75
+
+## donw
+
+### telix
+
+percentile: 70
+
+## doof
+
+### telix
+
+percentile: 44
+
+## dooh
+
+### telix
+
+percentile: 44
+
+## dool
+
+### telix
+
+percentile: 50
+
+## doos
+
+### telix
+
+percentile: 56
+
+## doot
+
+### telix
+
+percentile: 50
+
+## dopo
+
+### telix
+
+percentile: 89
+
+## dorf
+
+### telix
+
+percentile: 70
+
+## dorm
+
+### telix
+
+percentile: 75
+
+## dorn
+
+### telix
+
+percentile: 79
+
+## dorp
+
+### telix
+
+percentile: 75
+
+## dorr
+
+### telix
+
+percentile: 56
+
+## dosh
+
+### telix
+
+percentile: 70
+
+## dosi
+
+### telix
+
+percentile: 92
+
+## doss
+
+### telix
+
+percentile: 64
+
+## doth
+
+### telix
+
+percentile: 70
+
+## doty
+
+### telix
+
+percentile: 70
+
+## doul
+
+### telix
+
+percentile: 67
+
+## dour
+
+### telix
+
+percentile: 67
+
+## dowd
+
+### telix
+
+percentile: 63
+
+## dowe
+
+### telix
+
+percentile: 87
+
+## doze
+
+### telix
+
+percentile: 81
+
+## dozo
+
+### telix
+
+percentile: 81
+
+## dozy
+
+### telix
+
+percentile: 49
+
+## dpny
+
+### telix
+
+percentile: 17
+
+## dpto
+
+### telix
+
+percentile: 32
+
+## dqyq
 
 ### telix
 
 percentile: 1
 
+## drab
+
+### telix
+
+percentile: 67
+
+## dran
+
+### telix
+
+percentile: 73
+
+## drat
+
+### telix
+
+percentile: 73
+
+## drbh
+
+### telix
+
+percentile: 17
+
+## drbt
+
+### telix
+
+percentile: 22
+
+## drds
+
+### telix
+
+percentile: 24
+
+## dred
+
+### telix
+
+percentile: 67
+
+## drei
+
+### telix
+
+percentile: 41
+
+## drej
+
+### telix
+
+percentile: 51
+
+## dres
+
+### telix
+
+percentile: 79
+
+## drey
+
+### telix
+
+percentile: 61
+
+## drin
+
+### telix
+
+percentile: 73
+
+## dris
+
+### telix
+
+percentile: 79
+
+## drja
+
+### telix
+
+percentile: 27
+
+## drjh
+
+### telix
+
+percentile: 7
+
+## drns
+
+### telix
+
+percentile: 24
+
+## droz
+
+### telix
+
+percentile: 51
+
+## drst
+
+### telix
+
+percentile: 24
+
+## drwb
+
+### telix
+
+percentile: 17
+
+## drws
+
+### telix
+
+percentile: 23
+
+## dryd
+
+### telix
+
+percentile: 17
+
+## dryh
+
+### telix
+
+percentile: 14
+
+## drym
+
+### telix
+
+percentile: 17
+
+## dsat
+
+### telix
+
+percentile: 73
+
+## dsma
+
+### telix
+
+percentile: 32
+
+## dsta
+
+### telix
+
+percentile: 35
+
+## dtna
+
+### telix
+
+percentile: 35
+
+## dtve
+
+### telix
+
+percentile: 30
+
+## dube
+
+### telix
+
+percentile: 86
+
+## duca
+
+### telix
+
+percentile: 86
+
+## duch
+
+### telix
+
+percentile: 56
+
+## duci
+
+### telix
+
+percentile: 86
+
+## duct
+
+### telix
+
+percentile: 68
+
+## dudo
+
+### telix
+
+percentile: 86
+
+## duds
+
+### telix
+
+percentile: 76
+
+## duel
+
+### telix
+
+percentile: 67
+
+## duen
+
+### telix
+
+percentile: 67
+
+## dues
+
+### telix
+
+percentile: 75
+
+## dufn
+
+### telix
+
+percentile: 63
+
+## duge
+
+### telix
+
+percentile: 86
+
+## dugs
+
+### telix
+
+percentile: 76
+
+## duhe
+
+### telix
+
+percentile: 83
+
+## duis
+
+### telix
+
+percentile: 75
+
+## duji
+
+### telix
+
+percentile: 76
+
+## duju
+
+### telix
+
+percentile: 70
+
+## dukh
+
+### telix
+
+percentile: 45
+
+## duki
+
+### telix
+
+percentile: 76
+
+## dull
+
+### telix
+
+percentile: 51
+
+## duls
+
+### telix
+
+percentile: 81
+
+## duly
+
+### telix
+
+percentile: 63
+
+## dumr
+
+### telix
+
+percentile: 68
+
+## dung
+
+### telix
+
+percentile: 68
+
+## dunh
+
+### telix
+
+percentile: 63
+
+## dunn
+
+### telix
+
+percentile: 51
+
+## dunt
+
+### telix
+
+percentile: 75
+
+## duoe
+
+### telix
+
+percentile: 38
+
+## duos
+
+### telix
+
+percentile: 75
+
+## dupe
+
+### telix
+
+percentile: 86
+
+## dupi
+
+### telix
+
+percentile: 86
+
+## duqi
+
+### telix
+
+percentile: 76
+
+## duqu
+
+### telix
+
+percentile: 70
+
+## durn
+
+### telix
+
+percentile: 75
+
+## duro
+
+### telix
+
+percentile: 89
+
+## dusi
+
+### telix
+
+percentile: 89
+
+## dusu
+
+### telix
+
+percentile: 86
+
+## dutt
+
+### telix
+
+percentile: 51
+
+## dutu
+
+### telix
+
+percentile: 86
+
+## duum
+
+### telix
+
+percentile: 42
+
+## duur
+
+### telix
+
+percentile: 44
+
+## duwa
+
+### telix
+
+percentile: 83
+
+## duyn
+
+### telix
+
+percentile: 63
+
+## duyt
+
+### telix
+
+percentile: 63
+
+## dvds
+
+### telix
+
+percentile: 41
+meaning: Đĩa DVD (số nhiều)
+
+## dwaa
+
+### telix
+
+percentile: 34
+
+## dwam
+
+### telix
+
+percentile: 54
+
+## dwat
+
+### telix
+
+percentile: 61
+
+## dway
+
+### telix
+
+percentile: 51
+
+## dwbs
+
+### telix
+
+percentile: 22
+
+## dwby
+
+### telix
+
+percentile: 9
+
+## dwdj
+
+### telix
+
+percentile: 3
+
+## dwdw
+
+### telix
+
+percentile: 9
+
+## dwdy
+
+### telix
+
+percentile: 9
+
+## dwfy
+
+### telix
+
+percentile: 7
+
+## dwgh
+
+### telix
+
+percentile: 9
+
+## dwjy
+
+### telix
+
+percentile: 2
+
+## dwks
+
+### telix
+
+percentile: 13
+
+## dwkw
+
+### telix
+
+percentile: 2
+
+## dwky
+
+### telix
+
+percentile: 2
+
+## dwla
+
+### telix
+
+percentile: 30
+
+## dwlh
+
+### telix
+
+percentile: 14
+
+## dwma
+
+### telix
+
+percentile: 28
+
+## dwna
+
+### telix
+
+percentile: 30
+
+## dwny
+
+### telix
+
+percentile: 14
+
+## dwra
+
+### telix
+
+percentile: 30
+
+## dwrk
+
+### telix
+
+percentile: 7
+
+## dwrn
+
+### telix
+
+percentile: 20
+
+## dwrs
+
+### telix
+
+percentile: 23
+
+## dwry
+
+### telix
+
+percentile: 14
+
+## dwta
+
+### telix
+
+percentile: 30
+
+## dwtu
+
+### telix
+
+percentile: 28
+
+## dwwm
+
+### telix
+
+percentile: 1
+
+## dwyl
+
+### telix
+
+percentile: 14
+
+## dwyt
+
+### telix
+
+percentile: 14
+
+## dyad
+
+### telix
+
+percentile: 54
+
+## dybw
+
+### telix
+
+percentile: 9
+
+## dyby
+
+### telix
+
+percentile: 9
+
+## dyck
+
+### telix
+
+percentile: 3
+
 ## dyda
+
+### telix
+
+percentile: 28
 
 ## dydh
 
+### telix
+
+percentile: 9
+
 ## dydn
 
+### telix
+
+percentile: 17
+
 ## dydz
+
+### telix
+
+percentile: 3
 
 ## dyed
 
 ### telix
 
-percentile: 31
+percentile: 54
 
 ## dyes
 
 ### telix
 
-percentile: 53
+percentile: 70
 
 ## dyfa
 
+### telix
+
+percentile: 27
+
 ## dyfh
+
+### telix
+
+percentile: 7
 
 ## dyfk
 
+### telix
+
+percentile: 2
+
 ## dyfw
 
+### telix
+
+percentile: 7
+
 ## dyhm
+
+### telix
+
+percentile: 9
 
 ## dyin
 
 ### telix
 
-percentile: 39
+percentile: 61
 
 ## dykn
 
+### telix
+
+percentile: 7
+
 ## dyks
+
+### telix
+
+percentile: 13
 
 ## dyle
 
 ### telix
 
-percentile: 5
+percentile: 30
 
 ## dyln
 
+### telix
+
+percentile: 20
+
 ## dyly
+
+### telix
+
+percentile: 14
 
 ## dyma
 
+### telix
+
+percentile: 28
+
 ## dynj
 
+### telix
+
+percentile: 7
+
 ## dyny
+
+### telix
+
+percentile: 14
 
 ## dyou
 
 ### telix
 
-percentile: 11
+percentile: 39
 
 ## dyqh
 
+### telix
+
+percentile: 2
+
 ## dyrs
+
+### telix
+
+percentile: 23
 
 ## dyry
 
+### telix
+
+percentile: 14
+
 ## dywa
+
+### telix
+
+percentile: 27
 
 ## dyws
 
+### telix
+
+percentile: 19
+
 ## dyza
+
+### telix
+
+percentile: 25

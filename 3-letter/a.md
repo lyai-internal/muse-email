@@ -4,128 +4,168 @@
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## aey
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## afb
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## afe
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Âm đọc dễ, kiểu tên riêng
 
 ## afr
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## agh
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## ahf
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## ahq
 
+### telix
+
+percentile: 95
+
 ## ahw
+
+### telix
+
+percentile: 96
 
 ## ajd
 
+### telix
+
+percentile: 95
+
 ## alq
+
+### telix
+
+percentile: 96
 
 ## alw
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## aof
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## aqf
 
+### telix
+
+percentile: 95
+
 ## aql
+
+### telix
+
+percentile: 96
 
 ## aqm
 
+### telix
+
+percentile: 95
+
 ## arj
+
+### telix
+
+percentile: 96
 
 ## asg
 
 ### telix
 
-percentile: 95
+percentile: 97
 
 ## asw
+
+### telix
+
+percentile: 97
 
 ## atd
 
 ### telix
 
-percentile: 95
+percentile: 97
 
 ## auf
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## auh
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## avm
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## avr
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## awf
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## awh
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## ayh
+
+### telix
+
+percentile: 96
 
 ## ays
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Đọc như "ace" biến thể

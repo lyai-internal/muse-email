@@ -4,450 +4,758 @@
 
 ### telix
 
-percentile: 20
+percentile: 46
 
 ## maaf
 
+### telix
+
+percentile: 44
+
 ## maal
+
+### telix
+
+percentile: 50
 
 ## maam
 
 ### telix
 
-percentile: 20
+percentile: 46
 
 ## maas
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## mabs
+
+### telix
+
+percentile: 82
 
 ## macu
 
 ### telix
 
-percentile: 78
+percentile: 86
 
 ## macv
 
 ### telix
 
-percentile: 43
+percentile: 63
 
 ## madh
 
 ### telix
 
-percentile: 43
+percentile: 63
 
 ## madn
-
-## maek
-
-### telix
-
-percentile: 27
-
-## maer
-
-### telix
-
-percentile: 57
-
-## maes
-
-### telix
-
-percentile: 67
-
-## magh
-
-## mahe
-
-## mahn
-
-## mahw
-
-## maic
-
-## maim
-
-### telix
-
-percentile: 49
-
-## maju
-
-### telix
-
-percentile: 62
-
-## majy
-
-## makr
-
-## makw
-
-## malc
-
-### telix
-
-percentile: 60
-
-## mald
-
-## malk
-
-## malm
-
-### telix
-
-percentile: 60
-
-## mamc
-
-## mamw
-
-## manc
-
-### telix
-
-percentile: 60
-
-## mank
-
-### telix
-
-percentile: 36
-
-## manl
-
-## mant
-
-### telix
-
-percentile: 67
-
-## manx
-
-### telix
-
-percentile: 36
-
-## mapo
-
-### telix
-
-percentile: 82
-
-## mapp
-
-### telix
-
-percentile: 21
-
-## maqd
-
-## maqi
-
-### telix
-
-percentile: 70
-
-## maqy
-
-## marm
-
-### telix
-
-percentile: 60
-
-## marn
-
-### telix
-
-percentile: 67
-
-## maso
-
-### telix
-
-percentile: 87
-
-## matr
-
-## matw
-
-## maum
-
-### telix
-
-percentile: 38
-
-## maut
-
-## mawn
-
-## mawr
-
-### telix
-
-percentile: 54
-
-## mayn
-
-### telix
-
-percentile: 54
-
-## mays
-
-### telix
-
-percentile: 65
-
-## mayw
-
-## mazo
-
-## mazq
-
-## mban
-
-## mbas
-
-### telix
-
-percentile: 60
-
-## mbbs
-
-### telix
-
-percentile: 1
-
-## mbhm
-
-## mbkr
-
-## mbll
-
-## mbna
-
-## mbrh
-
-## mbya
-
-## mcrn
-
-### telix
-
-percentile: 3
-
-## mdaa
-
-## mdad
-
-## mdam
-
-## mdar
-
-## mdbb
-
-## mdbr
-
-## mddt
-
-## mdfn
-
-## mdgh
-
-## mdhk
-
-## mdla
-
-## mdll
-
-## mdmn
-
-## mdna
-
-## mdpd
-
-### telix
-
-percentile: 2
-
-## mdra
-
-## mdrb
-
-## mdth
-
-## mdtr
-
-## mdwa
-
-## mdwm
-
-## mdya
-
-## mdyf
-
-## mdyn
-
-## mead
-
-### telix
-
-percentile: 49
-
-## meam
-
-### telix
-
-percentile: 49
-
-## mear
-
-## meas
-
-### telix
-
-percentile: 67
-
-## meba
-
-## mece
-
-## meck
-
-### telix
-
-percentile: 29
-
-## mede
-
-### telix
-
-percentile: 82
-
-## meds
-
-## meed
-
-### telix
-
-percentile: 21
-
-## meen
-
-### telix
-
-percentile: 25
-
-## mehk
-
-## meio
-
-### telix
-
-percentile: 11
-
-## meit
-
-### telix
-
-percentile: 57
-
-## mejo
-
-## meju
-
-### telix
-
-percentile: 62
-
-## meky
-
-## mels
 
 ### telix
 
 percentile: 75
 
-## mend
+## maek
 
-## mene
+### telix
+
+percentile: 51
+
+## maer
+
+### telix
+
+percentile: 73
+
+## maes
+
+### telix
+
+percentile: 80
+
+## magh
+
+### telix
+
+percentile: 63
+
+## mahe
 
 ### telix
 
 percentile: 87
 
+## mahn
+
+### telix
+
+percentile: 71
+
+## mahw
+
+### telix
+
+percentile: 59
+
+## maic
+
+### telix
+
+percentile: 67
+
+## maim
+
+### telix
+
+percentile: 67
+
+## maju
+
+### telix
+
+percentile: 76
+
+## majy
+
+### telix
+
+percentile: 49
+
+## makr
+
+### telix
+
+percentile: 59
+
+## makw
+
+### telix
+
+percentile: 49
+
+## malc
+
+### telix
+
+percentile: 75
+
+## mald
+
+### telix
+
+percentile: 75
+
+## malk
+
+### telix
+
+percentile: 59
+
+## malm
+
+### telix
+
+percentile: 75
+
+## mamc
+
+### telix
+
+percentile: 69
+
+## mamw
+
+### telix
+
+percentile: 63
+
+## manc
+
+### telix
+
+percentile: 75
+
+## mank
+
+### telix
+
+percentile: 59
+
+## manl
+
+### telix
+
+percentile: 80
+
+## mant
+
+### telix
+
+percentile: 80
+
+## manx
+
+### telix
+
+percentile: 59
+
+## mapo
+
+### telix
+
+percentile: 89
+
+## mapp
+
+### telix
+
+percentile: 47
+
+## maqd
+
+### telix
+
+percentile: 53
+
+## maqi
+
+### telix
+
+percentile: 82
+
+## maqy
+
+### telix
+
+percentile: 49
+
+## marm
+
+### telix
+
+percentile: 75
+
+## marn
+
+### telix
+
+percentile: 80
+
+## maso
+
+### telix
+
+percentile: 92
+
+## matr
+
+### telix
+
+percentile: 80
+
+## matw
+
+### telix
+
+percentile: 71
+
+## maum
+
+### telix
+
+percentile: 60
+
+## maut
+
+### telix
+
+percentile: 67
+
+## mawn
+
+### telix
+
+percentile: 71
+
+## mawr
+
+### telix
+
+percentile: 71
+
+## mayn
+
+### telix
+
+percentile: 71
+
+## mays
+
+### telix
+
+percentile: 78
+
+## mayw
+
+### telix
+
+percentile: 59
+
+## mazo
+
+### telix
+
+percentile: 82
+
+## mazq
+
+### telix
+
+percentile: 44
+
+## mban
+
+### telix
+
+percentile: 67
+
+## mbas
+
+### telix
+
+percentile: 75
+
+## mbbs
+
+### telix
+
+percentile: 10
+
+## mbhm
+
+### telix
+
+percentile: 13
+
+## mbkr
+
+### telix
+
+percentile: 10
+
+## mbll
+
+### telix
+
+percentile: 9
+
+## mbna
+
+### telix
+
+percentile: 32
+
+## mbrh
+
+### telix
+
+percentile: 17
+
+## mbya
+
+### telix
+
+percentile: 28
+
+## mcrn
+
+### telix
+
+percentile: 22
+
+## mdaa
+
+### telix
+
+percentile: 35
+
+## mdad
+
+### telix
+
+percentile: 60
+
+## mdam
+
+### telix
+
+percentile: 60
+
+## mdar
+
+### telix
+
+percentile: 67
+
+## mdbb
+
+### telix
+
+percentile: 3
+
+## mdbr
+
+### telix
+
+percentile: 20
+
+## mddt
+
+### telix
+
+percentile: 6
+
+## mdfn
+
+### telix
+
+percentile: 17
+
+## mdgh
+
+### telix
+
+percentile: 13
+
+## mdhk
+
+### telix
+
+percentile: 4
+
+## mdla
+
+### telix
+
+percentile: 32
+
+## mdll
+
+### telix
+
+percentile: 9
+
+## mdmn
+
+### telix
+
+percentile: 20
+
+## mdna
+
+### telix
+
+percentile: 32
+
+## mdpd
+
+### telix
+
+percentile: 16
+
+## mdra
+
+### telix
+
+percentile: 32
+
+## mdrb
+
+### telix
+
+percentile: 20
+
+## mdth
+
+### telix
+
+percentile: 17
+
+## mdtr
+
+### telix
+
+percentile: 22
+
+## mdwa
+
+### telix
+
+percentile: 28
+
+## mdwm
+
+### telix
+
+percentile: 13
+
+## mdya
+
+### telix
+
+percentile: 28
+
+## mdyf
+
+### telix
+
+percentile: 10
+
+## mdyn
+
+### telix
+
+percentile: 17
+
+## mead
+
+### telix
+
+percentile: 67
+
+## meam
+
+### telix
+
+percentile: 67
+
+## mear
+
+### telix
+
+percentile: 73
+
+## meas
+
+### telix
+
+percentile: 80
+
+## meba
+
+### telix
+
+percentile: 89
+
+## mece
+
+### telix
+
+percentile: 89
+
+## meck
+
+### telix
+
+percentile: 53
+
+## mede
+
+### telix
+
+percentile: 89
+
+## meds
+
+### telix
+
+percentile: 82
+
+## meed
+
+### telix
+
+percentile: 46
+
+## meen
+
+### telix
+
+percentile: 50
+
+## mehk
+
+### telix
+
+percentile: 49
+
+## meio
+
+### telix
+
+percentile: 39
+
+## meit
+
+### telix
+
+percentile: 73
+
+## mejo
+
+### telix
+
+percentile: 82
+
+## meju
+
+### telix
+
+percentile: 76
+
+## meky
+
+### telix
+
+percentile: 49
+
+## mels
+
+### telix
+
+percentile: 85
+
+## mend
+
+### telix
+
+percentile: 75
+
+## mene
+
+### telix
+
+percentile: 92
+
 ## menr
+
+### telix
+
+percentile: 80
 
 ## ment
 
 ### telix
 
-percentile: 93
+percentile: 96
 meaning: Hậu tố -ment; đọc dễ
 
 ## merr
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## mers
 
 ### telix
 
-percentile: 75
+percentile: 85
 
 ## mery
 
 ### telix
 
-percentile: 54
+percentile: 71
 
 ## meuk
+
+### telix
+
+percentile: 47
 
 ## meza
 
 ### telix
 
-percentile: 70
+percentile: 82
 
 ## mfdl
 
+### telix
+
+percentile: 17
+
 ## mfrd
+
+### telix
+
+percentile: 17
 
 ## mfrh
 
+### telix
+
+percentile: 14
+
 ## mfsd
+
+### telix
+
+percentile: 17
 
 ## mfsl
 
+### telix
+
+percentile: 20
+
 ## mftl
+
+### telix
+
+percentile: 20
 
 ## mfyd
 
+### telix
+
+percentile: 10
+
 ## mfza
+
+### telix
+
+percentile: 25
 
 ## mfzw
 
+### telix
+
+percentile: 3
+
 ## mhal
 
+### telix
+
+percentile: 61
+
 ## mhdd
+
+### telix
+
+percentile: 2
 
 ## mhge
 
 ### telix
 
-percentile: 5
+percentile: 28
 
 ## mhhm
 
@@ -457,233 +765,513 @@ percentile: 1
 
 ## mhjr
 
+### telix
+
+percentile: 7
+
 ## mhla
+
+### telix
+
+percentile: 31
 
 ## mhlk
 
+### telix
+
+percentile: 7
+
 ## mhll
+
+### telix
+
+percentile: 6
 
 ## mhly
 
+### telix
+
+percentile: 14
+
 ## mhma
 
+### telix
+
+percentile: 28
+
 ## mhml
+
+### telix
+
+percentile: 17
 
 ## mhmm
 
 ### telix
 
-percentile: 1
+percentile: 2
 
 ## mhmr
 
+### telix
+
+percentile: 17
+
 ## mhna
+
+### telix
+
+percentile: 31
 
 ## mhnh
 
+### telix
+
+percentile: 14
+
 ## mhqa
+
+### telix
+
+percentile: 25
 
 ## mhqq
 
+### telix
+
+percentile: 0
+
 ## mhra
+
+### telix
+
+percentile: 31
 
 ## mhrj
 
+### telix
+
+percentile: 7
+
 ## mhrk
+
+### telix
+
+percentile: 7
 
 ## mhrr
 
+### telix
+
+percentile: 6
+
 ## mhtm
+
+### telix
+
+percentile: 17
 
 ## mhwh
 
+### telix
+
+percentile: 7
+
 ## mhwt
+
+### telix
+
+percentile: 14
 
 ## mhyb
 
+### telix
+
+percentile: 10
+
 ## mhzn
+
+### telix
+
+percentile: 7
 
 ## mias
 
 ### telix
 
-percentile: 67
+percentile: 80
 
 ## mibi
+
+### telix
+
+percentile: 89
 
 ## mibs
 
 ### telix
 
-percentile: 70
+percentile: 82
 
 ## mibu
 
 ### telix
 
-percentile: 78
+percentile: 86
 
 ## mide
 
 ### telix
 
-percentile: 82
+percentile: 89
 
 ## mids
 
 ### telix
 
-percentile: 70
+percentile: 82
 
 ## miep
 
 ### telix
 
-percentile: 49
+percentile: 67
 
 ## mies
 
 ### telix
 
-percentile: 67
+percentile: 80
 
 ## mige
 
 ### telix
 
-percentile: 82
+percentile: 90
 
 ## migh
+
+### telix
+
+percentile: 63
 
 ## migs
 
 ### telix
 
-percentile: 70
+percentile: 82
 
 ## mihi
 
 ### telix
 
-percentile: 79
+percentile: 87
 
 ## miil
+
+### telix
+
+percentile: 50
 
 ## miji
 
 ### telix
 
-percentile: 71
+percentile: 82
 
 ## mitt
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## mjba
 
-## mjby
-
-## mjdh
-
-## mjdy
-
-## mjff
-
-## mjhr
-
-## mjhz
-
-## mjla
-
-## mjlh
-
-## mjml
-
-## mjrd
-
-## mjrm
-
-## mjtm
-
-## mjyd
-
-## mjye
-
-## mjza
-
-## mjzh
-
-## mkbl
-
-## mkhh
-
-## mkhk
-
-## mkhz
-
-## mkmn
-
-## mksb
-
-## mkwn
-
-## mkyf
-
-## mlak
-
-## mlan
-
-## mlas
-
 ### telix
 
-percentile: 67
+percentile: 26
 
-## mlbk
-
-## mlfh
-
-## mlha
-
-## mlhu
-
-## mlke
-
-## mlkk
-
-## mlkt
-
-## mlku
-
-## mlky
-
-## mlle
+## mjby
 
 ### telix
 
 percentile: 4
 
+## mjdh
+
+### telix
+
+percentile: 4
+
+## mjdy
+
+### telix
+
+percentile: 4
+
+## mjff
+
+### telix
+
+percentile: 0
+
+## mjhr
+
+### telix
+
+percentile: 7
+
+## mjhz
+
+### telix
+
+percentile: 1
+
+## mjla
+
+### telix
+
+percentile: 27
+
+## mjlh
+
+### telix
+
+percentile: 7
+
+## mjml
+
+### telix
+
+percentile: 10
+
+## mjrd
+
+### telix
+
+percentile: 10
+
+## mjrm
+
+### telix
+
+percentile: 10
+
+## mjtm
+
+### telix
+
+percentile: 10
+
+## mjyd
+
+### telix
+
+percentile: 4
+
+## mjye
+
+### telix
+
+percentile: 25
+
+## mjza
+
+### telix
+
+percentile: 24
+
+## mjzh
+
+### telix
+
+percentile: 1
+
+## mkbl
+
+### telix
+
+percentile: 10
+
+## mkhh
+
+### telix
+
+percentile: 0
+
+## mkhk
+
+### telix
+
+percentile: 1
+
+## mkhz
+
+### telix
+
+percentile: 1
+
+## mkmn
+
+### telix
+
+percentile: 10
+
+## mksb
+
+### telix
+
+percentile: 10
+
+## mkwn
+
+### telix
+
+percentile: 7
+
+## mkyf
+
+### telix
+
+percentile: 3
+
+## mlak
+
+### telix
+
+percentile: 51
+
+## mlan
+
+### telix
+
+percentile: 73
+
+## mlas
+
+### telix
+
+percentile: 80
+
+## mlbk
+
+### telix
+
+percentile: 10
+
+## mlfh
+
+### telix
+
+percentile: 14
+
+## mlha
+
+### telix
+
+percentile: 31
+
+## mlhu
+
+### telix
+
+percentile: 28
+
+## mlke
+
+### telix
+
+percentile: 27
+
+## mlkk
+
+### telix
+
+percentile: 0
+
+## mlkt
+
+### telix
+
+percentile: 14
+
+## mlku
+
+### telix
+
+percentile: 26
+
+## mlky
+
+### telix
+
+percentile: 7
+
+## mlle
+
+### telix
+
+percentile: 27
+
 ## mlmk
+
+### telix
+
+percentile: 10
 
 ## mlqh
 
+### telix
+
+percentile: 7
+
 ## mlti
+
+### telix
+
+percentile: 35
 
 ## mltm
 
+### telix
+
+percentile: 22
+
 ## mlty
+
+### telix
+
+percentile: 20
 
 ## mlwm
 
+### telix
+
+percentile: 17
+
 ## mlwn
+
+### telix
+
+percentile: 20
 
 ## mlya
 
+### telix
+
+percentile: 31
+
 ## mlye
 
+### telix
+
+percentile: 31
+
 ## mlzm
+
+### telix
+
+percentile: 10
 
 ## mmhh
 
@@ -695,11 +1283,19 @@ percentile: 0
 
 ### telix
 
-percentile: 1
+percentile: 2
 
 ## mmla
 
+### telix
+
+percentile: 25
+
 ## mmlw
+
+### telix
+
+percentile: 3
 
 ## mmmh
 
@@ -715,641 +1311,1454 @@ percentile: 0
 
 ## mmnw
 
+### telix
+
+percentile: 3
+
 ## mmom
 
 ### telix
 
-percentile: 17
+percentile: 44
 
 ## mmph
 
 ### telix
 
-percentile: 1
+percentile: 2
 
 ## mmrd
-
-## mmta
-
-## mmtd
-
-## mmtn
-
-## mmyz
-
-## mmzq
-
-## mnaa
-
-## mnaz
-
-## mney
-
-### telix
-
-percentile: 40
-
-## mnfa
-
-## mnha
-
-## mnhm
-
-## mniy
-
-## mnka
-
-## mnki
-
-## mnkm
-
-## mnsb
-
-## mnsq
-
-## mnsy
-
-## mnth
-
-## mntj
-
-## mntk
-
-## mnwt
-
-## mnwy
-
-## mnyr
-
-## mnzj
-
-## mnzl
-
-## mnzr
-
-## moab
-
-### telix
-
-percentile: 49
-
-## moan
-
-## mobs
-
-### telix
-
-percentile: 71
-
-## modd
-
-## mods
-
-### telix
-
-percentile: 94
-meaning: Bản mod; điều hành viên
-
-## mody
-
-## mogh
-
-### telix
-
-percentile: 43
-
-## mohs
-
-### telix
-
-percentile: 65
-
-## moje
-
-## molk
-
-### telix
-
-percentile: 36
-
-## moll
-
-### telix
-
-percentile: 34
-
-## momy
-
-### telix
-
-percentile: 43
-
-## mope
-
-### telix
-
-percentile: 82
-
-## mops
-
-### telix
-
-percentile: 71
-
-## moqi
-
-### telix
-
-percentile: 71
-
-## mord
-
-## morp
-
-## moue
-
-## moun
-
-### telix
-
-percentile: 49
-
-## movi
-
-## mown
-
-### telix
-
-percentile: 54
-
-## mows
-
-### telix
-
-percentile: 65
-
-## moza
-
-## mpaa
-
-### telix
-
-percentile: 8
-
-## mpeg
-
-## mpen
-
-## mpla
 
 ### telix
 
 percentile: 6
 
-## mqat
-
-## mqbl
-
-## mqda
-
-## mqdd
-
-## mqly
-
-## mqma
-
-## mqmf
-
-## mqrb
-
-## mqrf
-
-## mqsm
-
-## mqta
-
-## mqtl
-
-## mqwl
-
-## mqym
-
-## mqyt
-
-## mqzz
-
-## mrad
-
-## mrat
-
-## mrbt
-
-## mrdh
-
-## mrdi
-
-## mrdk
-
-## mres
+## mmta
 
 ### telix
 
-percentile: 67
+percentile: 25
 
-## mrfa
-
-## mrfq
-
-## mrha
-
-## mrhf
-
-## mrhm
-
-## mrhu
-
-## mrhy
-
-## mris
+## mmtd
 
 ### telix
 
-percentile: 67
+percentile: 6
 
-## mrkz
-
-## mrmy
-
-## mrph
+## mmtn
 
 ### telix
 
-percentile: 2
+percentile: 9
 
-## mrrt
-
-## mrsa
+## mmyz
 
 ### telix
 
-percentile: 8
+percentile: 0
 
-## mrsd
-
-## mrtf
-
-## mrtk
-
-## mrwb
-
-## mrwh
-
-## mrwj
-
-## mrwr
-
-## mryd
-
-## mryh
-
-## mryr
-
-## msab
+## mmzq
 
 ### telix
 
-percentile: 49
+percentile: 0
 
-## msaj
-
-## msar
-
-## msas
-
-## mskr
-
-## msmw
-
-## msna
-
-## msnd
-
-## msnw
-
-## msny
-
-## msqt
-
-## msta
-
-## mstd
-
-## mstm
-
-## mswd
-
-## msyr
-
-## mtac
+## mnaa
 
 ### telix
 
-percentile: 49
+percentile: 37
 
-## mtar
-
-## mtba
-
-## mtbq
-
-## mtby
-
-## mtdy
-
-## mtfa
-
-## mtfh
-
-## mthl
-
-## mthy
-
-## mtjl
-
-## mtki
-
-## mtkr
-
-## mtlq
-
-## mtma
-
-## mtmh
-
-## mtmy
-
-## mtna
-
-## mtql
-
-## mtqn
-
-## mtra
-
-## mtrj
-
-## mtry
-
-## mtsb
-
-## mtsh
-
-## mttw
-
-## mtwh
-
-## mtwk
-
-## mtwq
-
-## muac
-
-## muad
-
-### telix
-
-percentile: 38
-
-## muck
-
-## mudl
-
-## muek
-
-### telix
-
-percentile: 21
-
-## muha
-
-## muhq
-
-## muir
-
-### telix
-
-percentile: 49
-
-## mujh
-
-## muke
-
-## mull
-
-### telix
-
-percentile: 27
-
-## mult
-
-### telix
-
-percentile: 60
-
-## mumh
-
-## muml
-
-## mums
-
-### telix
-
-percentile: 62
-
-## mund
-
-## munk
-
-### telix
-
-percentile: 29
-
-## munn
-
-### telix
-
-percentile: 27
-
-## muoi
-
-### telix
-
-percentile: 10
-
-## muou
-
-## muqn
-
-## murd
+## mnaz
 
 ### telix
 
 percentile: 51
 
-## murr
+## mney
+
+### telix
+
+percentile: 61
+
+## mnfa
+
+### telix
+
+percentile: 31
+
+## mnha
+
+### telix
+
+percentile: 31
+
+## mnhm
+
+### telix
+
+percentile: 17
+
+## mniy
+
+### telix
+
+percentile: 61
+
+## mnka
 
 ### telix
 
 percentile: 27
 
-## mutb
-
-## muth
-
-## muty
-
-## muul
-
-## muxu
-
-## mwad
-
-## mwah
-
-## mwaq
-
-## mwbd
-
-## mwja
-
-## mwkd
-
-## mwkl
-
-## mwlm
-
-## mwly
-
-## mwma
-
-## mwmy
-
-## mwna
-
-## mwnk
-
-## mwnt
-
-## mwny
-
-## mwqd
-
-## mwqi
-
-## mwqn
-
-## mwqt
-
-## mwrt
-
-## mwsf
-
-## mwsm
-
-## mwta
-
-## mwth
-
-## mwwr
-
-## mwyr
-
-## mwza
-
-## mwzf
-
-## mwzy
-
-## myah
-
-## myar
-
-## myba
-
-## myea
-
-## myjn
-
-## myjy
-
-## mykw
-
-## myky
-
-## mylr
-
-## myly
-
-## myma
-
-## mymw
-
-## mynh
-
-## mynz
-
-## myqh
-
-## myrl
+## mnki
 
 ### telix
 
-percentile: 2
+percentile: 27
 
-## myrr
+## mnkm
+
+### telix
+
+percentile: 10
+
+## mnsb
+
+### telix
+
+percentile: 22
+
+## mnsq
+
+### telix
+
+percentile: 14
+
+## mnsy
+
+### telix
+
+percentile: 20
+
+## mnth
+
+### telix
+
+percentile: 20
+
+## mntj
+
+### telix
+
+percentile: 14
+
+## mntk
+
+### telix
+
+percentile: 14
+
+## mnwt
+
+### telix
+
+percentile: 20
+
+## mnwy
+
+### telix
+
+percentile: 14
+
+## mnyr
+
+### telix
+
+percentile: 20
+
+## mnzj
+
+### telix
+
+percentile: 3
+
+## mnzl
+
+### telix
+
+percentile: 14
+
+## mnzr
+
+### telix
+
+percentile: 14
+
+## moab
+
+### telix
+
+percentile: 67
+
+## moan
+
+### telix
+
+percentile: 73
+
+## mobs
+
+### telix
+
+percentile: 82
+
+## modd
+
+### telix
+
+percentile: 47
+
+## mods
+
+### telix
+
+percentile: 97
+meaning: Bản mod; điều hành viên
+
+## mody
+
+### telix
+
+percentile: 63
+
+## mogh
+
+### telix
+
+percentile: 63
+
+## mohs
+
+### telix
+
+percentile: 78
+
+## moje
+
+### telix
+
+percentile: 82
+
+## molk
+
+### telix
+
+percentile: 59
+
+## moll
+
+### telix
+
+percentile: 57
+
+## momy
+
+### telix
+
+percentile: 63
+
+## mope
+
+### telix
+
+percentile: 90
+
+## mops
+
+### telix
+
+percentile: 82
+
+## moqi
+
+### telix
+
+percentile: 82
+
+## mord
+
+### telix
+
+percentile: 75
+
+## morp
+
+### telix
+
+percentile: 75
+
+## moue
+
+### telix
+
+percentile: 38
+
+## moun
+
+### telix
+
+percentile: 67
+
+## movi
+
+### telix
+
+percentile: 87
+
+## mown
+
+### telix
+
+percentile: 71
+
+## mows
+
+### telix
+
+percentile: 78
+
+## moza
+
+### telix
+
+percentile: 82
+
+## mpaa
+
+### telix
+
+percentile: 35
+
+## mpeg
+
+### telix
+
+percentile: 97
+meaning: Chuẩn nén video MPEG
+
+## mpen
+
+### telix
+
+percentile: 67
+
+## mpla
+
+### telix
+
+percentile: 32
+
+## mqat
+
+### telix
+
+percentile: 51
+
+## mqbl
+
+### telix
+
+percentile: 10
+
+## mqda
+
+### telix
+
+percentile: 26
+
+## mqdd
 
 ### telix
 
 percentile: 1
 
-## myrt
+## mqly
+
+### telix
+
+percentile: 7
+
+## mqma
+
+### telix
+
+percentile: 26
+
+## mqmf
+
+### telix
+
+percentile: 4
+
+## mqrb
+
+### telix
+
+percentile: 10
+
+## mqrf
+
+### telix
+
+percentile: 7
+
+## mqsm
+
+### telix
+
+percentile: 10
+
+## mqta
+
+### telix
+
+percentile: 27
+
+## mqtl
+
+### telix
+
+percentile: 14
+
+## mqwl
+
+### telix
+
+percentile: 7
+
+## mqym
+
+### telix
+
+percentile: 4
+
+## mqyt
+
+### telix
+
+percentile: 7
+
+## mqzz
+
+### telix
+
+percentile: 0
+
+## mrad
+
+### telix
+
+percentile: 67
+
+## mrat
+
+### telix
+
+percentile: 73
+
+## mrbt
+
+### telix
+
+percentile: 22
+
+## mrdh
+
+### telix
+
+percentile: 17
+
+## mrdi
+
+### telix
+
+percentile: 32
+
+## mrdk
+
+### telix
+
+percentile: 10
+
+## mres
+
+### telix
+
+percentile: 80
+
+## mrfa
+
+### telix
+
+percentile: 31
+
+## mrfq
+
+### telix
+
+percentile: 7
+
+## mrha
+
+### telix
+
+percentile: 31
+
+## mrhf
+
+### telix
+
+percentile: 14
+
+## mrhm
+
+### telix
+
+percentile: 17
+
+## mrhu
+
+### telix
+
+percentile: 28
+
+## mrhy
+
+### telix
+
+percentile: 14
+
+## mris
+
+### telix
+
+percentile: 80
+
+## mrkz
+
+### telix
+
+percentile: 3
+
+## mrmy
+
+### telix
+
+percentile: 17
+
+## mrph
+
+### telix
+
+percentile: 17
+
+## mrrt
+
+### telix
+
+percentile: 13
+
+## mrsa
+
+### telix
+
+percentile: 35
+
+## mrsd
+
+### telix
+
+percentile: 22
+
+## mrtf
+
+### telix
+
+percentile: 20
+
+## mrtk
+
+### telix
+
+percentile: 14
+
+## mrwb
+
+### telix
+
+percentile: 17
+
+## mrwh
+
+### telix
+
+percentile: 14
+
+## mrwj
+
+### telix
+
+percentile: 7
+
+## mrwr
+
+### telix
+
+percentile: 20
+
+## mryd
+
+### telix
+
+percentile: 17
+
+## mryh
+
+### telix
+
+percentile: 14
+
+## mryr
+
+### telix
+
+percentile: 20
+
+## msab
+
+### telix
+
+percentile: 67
+
+## msaj
+
+### telix
+
+percentile: 51
+
+## msar
+
+### telix
+
+percentile: 73
+
+## msas
+
+### telix
+
+percentile: 80
+
+## mskr
+
+### telix
+
+percentile: 14
+
+## msmw
+
+### telix
+
+percentile: 17
+
+## msna
+
+### telix
+
+percentile: 35
+
+## msnd
+
+### telix
+
+percentile: 22
+
+## msnw
+
+### telix
+
+percentile: 20
+
+## msny
+
+### telix
+
+percentile: 20
+
+## msqt
+
+### telix
+
+percentile: 15
+
+## msta
+
+### telix
+
+percentile: 35
+
+## mstd
+
+### telix
+
+percentile: 22
+
+## mstm
+
+### telix
+
+percentile: 22
+
+## mswd
+
+### telix
+
+percentile: 17
+
+## msyr
+
+### telix
+
+percentile: 20
+
+## mtac
+
+### telix
+
+percentile: 67
+
+## mtar
+
+### telix
+
+percentile: 73
+
+## mtba
+
+### telix
+
+percentile: 32
+
+## mtbq
+
+### telix
+
+percentile: 10
+
+## mtby
+
+### telix
+
+percentile: 17
+
+## mtdy
+
+### telix
+
+percentile: 17
+
+## mtfa
+
+### telix
+
+percentile: 31
+
+## mtfh
+
+### telix
+
+percentile: 15
+
+## mthl
+
+### telix
+
+percentile: 20
+
+## mthy
+
+### telix
+
+percentile: 15
+
+## mtjl
+
+### telix
+
+percentile: 15
+
+## mtki
+
+### telix
+
+percentile: 27
+
+## mtkr
+
+### telix
+
+percentile: 15
+
+## mtlq
+
+### telix
+
+percentile: 15
+
+## mtma
+
+### telix
+
+percentile: 32
+
+## mtmh
+
+### telix
+
+percentile: 17
+
+## mtmy
+
+### telix
+
+percentile: 17
+
+## mtna
+
+### telix
+
+percentile: 35
+
+## mtql
+
+### telix
+
+percentile: 15
+
+## mtqn
+
+### telix
+
+percentile: 15
+
+## mtra
+
+### telix
+
+percentile: 35
+
+## mtrj
+
+### telix
+
+percentile: 15
+
+## mtry
+
+### telix
+
+percentile: 20
+
+## mtsb
+
+### telix
+
+percentile: 22
+
+## mtsh
+
+### telix
+
+percentile: 20
+
+## mttw
+
+### telix
+
+percentile: 6
+
+## mtwh
+
+### telix
+
+percentile: 15
+
+## mtwk
+
+### telix
+
+percentile: 7
+
+## mtwq
+
+### telix
+
+percentile: 7
+
+## muac
+
+### telix
+
+percentile: 60
+
+## muad
+
+### telix
+
+percentile: 60
+
+## muck
+
+### telix
+
+percentile: 48
+
+## mudl
+
+### telix
+
+percentile: 69
+
+## muek
+
+### telix
+
+percentile: 47
+
+## muha
+
+### telix
+
+percentile: 84
+
+## muhq
+
+### telix
+
+percentile: 46
+
+## muir
+
+### telix
+
+percentile: 68
+
+## mujh
+
+### telix
+
+percentile: 46
+
+## muke
+
+### telix
+
+percentile: 76
+
+## mull
+
+### telix
+
+percentile: 51
+
+## mult
+
+### telix
+
+percentile: 75
+
+## mumh
+
+### telix
+
+percentile: 57
+
+## muml
+
+### telix
+
+percentile: 69
+
+## mums
+
+### telix
+
+percentile: 76
+
+## mund
+
+### telix
+
+percentile: 69
+
+## munk
+
+### telix
+
+percentile: 53
+
+## munn
+
+### telix
+
+percentile: 51
+
+## muoi
+
+### telix
+
+percentile: 38
+
+## muou
+
+### telix
+
+percentile: 36
+
+## muqn
+
+### telix
+
+percentile: 53
+
+## murd
+
+### telix
+
+percentile: 69
+
+## murr
+
+### telix
+
+percentile: 51
+
+## mutb
+
+### telix
+
+percentile: 69
+
+## muth
+
+### telix
+
+percentile: 63
+
+## muty
+
+### telix
+
+percentile: 63
+
+## muul
+
+### telix
+
+percentile: 44
+
+## muxu
+
+### telix
+
+percentile: 71
+
+## mwad
+
+### telix
+
+percentile: 55
+
+## mwah
+
+### telix
+
+percentile: 51
+
+## mwaq
+
+### telix
+
+percentile: 45
+
+## mwbd
+
+### telix
+
+percentile: 13
+
+## mwja
+
+### telix
+
+percentile: 25
+
+## mwkd
+
+### telix
+
+percentile: 4
+
+## mwkl
+
+### telix
+
+percentile: 7
+
+## mwlm
+
+### telix
+
+percentile: 17
+
+## mwly
+
+### telix
+
+percentile: 15
+
+## mwma
+
+### telix
+
+percentile: 28
+
+## mwmy
+
+### telix
+
+percentile: 10
+
+## mwna
+
+### telix
+
+percentile: 31
+
+## mwnk
+
+### telix
+
+percentile: 7
+
+## mwnt
+
+### telix
+
+percentile: 20
+
+## mwny
+
+### telix
+
+percentile: 15
+
+## mwqd
+
+### telix
+
+percentile: 4
+
+## mwqi
+
+### telix
+
+percentile: 25
+
+## mwqn
+
+### telix
+
+percentile: 7
+
+## mwqt
+
+### telix
+
+percentile: 7
+
+## mwrt
+
+### telix
+
+percentile: 20
+
+## mwsf
+
+### telix
+
+percentile: 15
+
+## mwsm
+
+### telix
+
+percentile: 17
+
+## mwta
+
+### telix
+
+percentile: 31
+
+## mwth
+
+### telix
+
+percentile: 15
+
+## mwwr
 
 ### telix
 
 percentile: 2
 
+## mwyr
+
+### telix
+
+percentile: 15
+
+## mwza
+
+### telix
+
+percentile: 25
+
+## mwzf
+
+### telix
+
+percentile: 3
+
+## mwzy
+
+### telix
+
+percentile: 3
+
+## myah
+
+### telix
+
+percentile: 51
+
+## myar
+
+### telix
+
+percentile: 62
+
+## myba
+
+### telix
+
+percentile: 28
+
+## myea
+
+### telix
+
+percentile: 40
+
+## myjn
+
+### telix
+
+percentile: 8
+
+## myjy
+
+### telix
+
+percentile: 3
+
+## mykw
+
+### telix
+
+percentile: 3
+
+## myky
+
+### telix
+
+percentile: 3
+
+## mylr
+
+### telix
+
+percentile: 20
+
+## myly
+
+### telix
+
+percentile: 15
+
+## myma
+
+### telix
+
+percentile: 28
+
+## mymw
+
+### telix
+
+percentile: 10
+
+## mynh
+
+### telix
+
+percentile: 15
+
+## mynz
+
+### telix
+
+percentile: 8
+
+## myqh
+
+### telix
+
+percentile: 3
+
+## myrl
+
+### telix
+
+percentile: 20
+
+## myrr
+
+### telix
+
+percentile: 6
+
+## myrt
+
+### telix
+
+percentile: 20
+
 ## mytu
+
+### telix
+
+percentile: 28
 
 ## mytz
 
+### telix
+
+percentile: 8
+
 ## mywl
+
+### telix
+
+percentile: 15
 
 ## mywn
 
+### telix
+
+percentile: 15
+
 ## mzaj
+
+### telix
+
+percentile: 42
 
 ## mzam
 
+### telix
+
+percentile: 47
+
 ## mzha
+
+### telix
+
+percentile: 25
 
 ## mzja
 
+### telix
+
+percentile: 24
+
 ## mzlm
+
+### telix
+
+percentile: 10
 
 ## mzmh
 
+### telix
+
+percentile: 4
+
 ## mzra
+
+### telix
+
+percentile: 27
 
 ## mzrw
 
+### telix
+
+percentile: 8
+
 ## mzwd
+
+### telix
+
+percentile: 4
 
 ## mzwl
 
+### telix
+
+percentile: 8
+
 ## mzwr
+
+### telix
+
+percentile: 8
 
 ## mzyd
 
+### telix
+
+percentile: 4
+
 ## mzyf
 
+### telix
+
+percentile: 3
+
 ## mzyl
+
+### telix
+
+percentile: 8

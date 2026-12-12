@@ -4,34 +4,38 @@
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Gaj
 
 ## gbf
 
 ### telix
 
-percentile: 31
+percentile: 54
 
 ## gbh
 
 ### telix
 
-percentile: 31
+percentile: 54
 
 ## gce
+
+### telix
+
+percentile: 95
 
 ## gdf
 
 ### telix
 
-percentile: 31
+percentile: 54
 
 ## gdr
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## geh
 
@@ -44,7 +48,7 @@ meaning: Thán từ (tiếng Đức/Anh)
 
 ### telix
 
-percentile: 96
+percentile: 98
 
 ## gey
 
@@ -57,20 +61,20 @@ meaning: Đọc như "gay" biến thể
 
 ### telix
 
-percentile: 31
+percentile: 54
 
 ## gik
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Đọc như "geek" biến thể
 
 ## gll
 
 ### telix
 
-percentile: 25
+percentile: 50
 
 ## glu
 
@@ -83,19 +87,19 @@ meaning: Keo dán (glue, viết tắt); axit glutamic
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## gne
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## gnp
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## gpo
 
@@ -108,44 +112,44 @@ meaning: Group Policy Object (Windows)
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## grs
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## gry
 
 ### telix
 
-percentile: 96
+percentile: 98
 meaning: Đọc như "gray" — dễ nhớ
 
 ## gsc
 
 ### telix
 
-percentile: 48
+percentile: 67
 
 ## gse
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## gsw
 
 ### telix
 
-percentile: 40
+percentile: 61
 
 ## gtf
 
 ### telix
 
-percentile: 40
+percentile: 61
 
 ## guk
 
@@ -158,4 +162,4 @@ meaning: Tên riêng Guk
 
 ### telix
 
-percentile: 91
+percentile: 95

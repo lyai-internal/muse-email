@@ -11,109 +11,162 @@ meaning: Đọc như "half" rút gọn
 
 ### telix
 
-percentile: 31
+percentile: 55
 
 ## hef
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## heg
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## heu
 
 ### telix
 
-percentile: 96
+percentile: 98
 
 ## hfa
 
+### telix
+
+percentile: 95
+
 ## hfl
 
+### telix
+
+percentile: 56
+
 ## hfz
+
+### telix
+
+percentile: 43
 
 ## hgv
 
 ### telix
 
-percentile: 26
+percentile: 51
 
 ## hlm
+
+### telix
+
+percentile: 61
 
 ## hmv
 
 ### telix
 
-percentile: 26
+percentile: 51
 
 ## hmx
 
 ### telix
 
-percentile: 18
+percentile: 45
 
 ## hpv
 
 ### telix
 
-percentile: 26
+percentile: 51
 
 ## hqa
+
+### telix
+
+percentile: 94
 
 ## hrc
 
 ### telix
 
-percentile: 40
+percentile: 61
 
 ## hrf
+
+### telix
+
+percentile: 56
 
 ## hrh
 
 ### telix
 
-percentile: 33
+percentile: 56
 
 ## hsl
 
+### telix
+
+percentile: 69
+
 ## hte
+
+### telix
+
+percentile: 95
 
 ## htf
 
+### telix
+
+percentile: 56
+
 ## hul
+
+### telix
+
+percentile: 99
+meaning: Tên riêng Hul
 
 ## huw
 
 ### telix
 
-percentile: 97
+percentile: 98
 
 ## hvt
 
 ### telix
 
-percentile: 33
+percentile: 56
 
 ## hwe
 
 ### telix
 
-percentile: 90
+percentile: 95
 
 ## hya
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Hya
 
 ## hza
 
+### telix
+
+percentile: 94
+
 ## hzi
 
+### telix
+
+percentile: 94
+
 ## hzu
+
+### telix
+
+percentile: 94

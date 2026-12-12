@@ -4,7 +4,7 @@
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## ocd
 
@@ -17,148 +17,184 @@ meaning: Rối loạn ám ảnh cưỡng chế (OCD)
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## oer
 
 ### telix
 
-percentile: 95
+percentile: 97
 
 ## oex
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## ofe
 
 ### telix
 
-percentile: 96
+percentile: 98
 
 ## ofr
 
 ### telix
 
-percentile: 95
+percentile: 97
 
 ## ogh
-
-## ogl
-
-### telix
-
-percentile: 95
-
-## ohd
-
-### telix
-
-percentile: 93
-
-## ohe
-
-### telix
-
-percentile: 96
-
-## ohl
-
-### telix
-
-percentile: 95
-
-## ohn
-
-### telix
-
-percentile: 95
-
-## oir
-
-## oja
-
-### telix
-
-percentile: 96
-
-## ojt
-
-### telix
-
-percentile: 92
-
-## olt
-
-### telix
-
-percentile: 95
-
-## olv
-
-## onr
-
-## opb
-
-## opd
-
-## opr
-
-### telix
-
-percentile: 95
-
-## orf
-
-### telix
-
-percentile: 95
-
-## orp
-
-## oti
 
 ### telix
 
 percentile: 97
 
-## otu
-
-## ouh
+## ogl
 
 ### telix
 
-percentile: 92
+percentile: 98
 
-## oul
-
-### telix
-
-percentile: 94
-
-## owh
+## ohd
 
 ### telix
 
-percentile: 92
+percentile: 97
 
-## ows
-
-### telix
-
-percentile: 95
-
-## owt
+## ohe
 
 ### telix
 
-percentile: 95
+percentile: 98
 
-## oxe
+## ohl
+
+### telix
+
+percentile: 97
+
+## ohn
+
+### telix
+
+percentile: 97
+
+## oir
+
+### telix
+
+percentile: 97
+
+## oja
+
+### telix
+
+percentile: 98
+
+## ojt
 
 ### telix
 
 percentile: 96
 
+## olt
+
+### telix
+
+percentile: 98
+
+## olv
+
+### telix
+
+percentile: 97
+
+## onr
+
+### telix
+
+percentile: 98
+
+## opb
+
+### telix
+
+percentile: 97
+
+## opd
+
+### telix
+
+percentile: 97
+
+## opr
+
+### telix
+
+percentile: 98
+
+## orf
+
+### telix
+
+percentile: 97
+
+## orp
+
+### telix
+
+percentile: 98
+
+## oti
+
+### telix
+
+percentile: 98
+
+## otu
+
+### telix
+
+percentile: 98
+
+## ouh
+
+### telix
+
+percentile: 96
+
+## oul
+
+### telix
+
+percentile: 97
+
+## owh
+
+### telix
+
+percentile: 96
+
+## ows
+
+### telix
+
+percentile: 97
+
+## owt
+
+### telix
+
+percentile: 97
+
+## oxe
+
+### telix
+
+percentile: 98
+
 ## ozn
+
+### telix
+
+percentile: 96

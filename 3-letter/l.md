@@ -2,74 +2,131 @@
 
 ## laj
 
+### telix
+
+percentile: 99
+meaning: Tên riêng Laj
+
 ## lba
 
+### telix
+
+percentile: 96
+
 ## lbd
+
+### telix
+
+percentile: 67
 
 ## lce
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Đọc như "lace" rút gọn
 
 ## lci
 
+### telix
+
+percentile: 96
+
 ## lcr
-
-## ldi
-
-## ldk
-
-## ldr
-
-## ldt
-
-## lfe
 
 ### telix
 
-percentile: 91
+percentile: 73
 
-## lfm
+## ldi
 
-## lft
+### telix
+
+percentile: 96
+
+## ldk
 
 ### telix
 
 percentile: 51
 
+## ldr
+
+### telix
+
+percentile: 73
+
+## ldt
+
+### telix
+
+percentile: 73
+
+## lfe
+
+### telix
+
+percentile: 95
+
+## lfm
+
+### telix
+
+percentile: 61
+
+## lft
+
+### telix
+
+percentile: 69
+
 ## lha
 
+### telix
+
+percentile: 95
+
 ## lhu
+
+### telix
+
+percentile: 95
 
 ## lke
 
 ### telix
 
-percentile: 90
+percentile: 95
 
 ## lkg
 
 ### telix
 
-percentile: 27
+percentile: 51
 
 ## lme
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## lmg
 
 ### telix
 
-percentile: 49
+percentile: 67
 
 ## lnf
 
+### telix
+
+percentile: 69
+
 ## lnq
+
+### telix
+
+percentile: 56
 
 ## loh
 
@@ -80,38 +137,54 @@ meaning: Họ Loh/Lô; âm đọc dễ
 
 ## lqn
 
+### telix
+
+percentile: 56
+
 ## lqr
 
+### telix
+
+percentile: 56
+
 ## lre
+
+### telix
+
+percentile: 97
 
 ## lsb
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## lto
 
 ### telix
 
-percentile: 93
+percentile: 97
 
 ## lvs
 
 ### telix
 
-percentile: 51
+percentile: 69
 
 ## lvt
 
 ### telix
 
-percentile: 51
+percentile: 69
 
 ## lwo
 
 ### telix
 
-percentile: 92
+percentile: 95
 
 ## lxs
+
+### telix
+
+percentile: 57

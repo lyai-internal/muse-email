@@ -4,33 +4,33 @@
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## eah
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## eal
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Đọc như "eel" biến thể
 
 ## eam
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Đọc như "aim" biến thể
 
 ## ebe
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Ebe
 
 ## ecm
@@ -51,55 +51,55 @@ meaning: Đồng tiền ECU (tiền thân euro); bộ điều khiển động c�
 
 ### telix
 
-percentile: 90
+percentile: 94
 
 ## efc
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## efi
 
 ### telix
 
-percentile: 96
+percentile: 98
 
 ## egh
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## ehi
 
 ### telix
 
-percentile: 96
+percentile: 98
 
 ## eht
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## ehy
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## eig
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## eje
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Eje
 
 ## ekg
@@ -120,78 +120,78 @@ meaning: Suất điện động / trường điện từ (EMF)
 
 ### telix
 
-percentile: 93
+percentile: 96
 
 ## enh
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## eom
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Cuối tháng (end of month)
 
 ## epr
 
 ### telix
 
-percentile: 95
+percentile: 97
 
 ## erh
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## ers
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Đọc như "hers" rút gọn
 
 ## esb
 
 ### telix
 
-percentile: 95
+percentile: 97
 
 ## esr
 
 ### telix
 
-percentile: 95
+percentile: 98
 
 ## eua
 
 ### telix
 
-percentile: 90
+percentile: 95
 
 ## euh
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## eui
 
 ### telix
 
-percentile: 90
+percentile: 95
 
 ## eul
 
 ### telix
 
-percentile: 94
+percentile: 97
 
 ## ews
 
 ### telix
 
-percentile: 94
+percentile: 97

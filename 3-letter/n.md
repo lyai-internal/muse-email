@@ -11,55 +11,79 @@ meaning: Tên riêng Naj
 
 ### telix
 
-percentile: 57
+percentile: 73
 
 ## nbt
+
+### telix
+
+percentile: 73
 
 ## nde
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## ndf
 
 ### telix
 
-percentile: 40
+percentile: 62
 
 ## ndo
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## ndq
 
+### telix
+
+percentile: 51
+
 ## ndr
+
+### telix
+
+percentile: 73
 
 ## ndt
 
+### telix
+
+percentile: 73
+
 ## ndu
+
+### telix
+
+percentile: 95
 
 ## neh
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## nej
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## nfh
+
+### telix
+
+percentile: 57
 
 ## nge
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## nha
 
@@ -84,61 +108,105 @@ meaning: Tên nữ Việt phổ biến: Nhi
 
 ## nhm
 
+### telix
+
+percentile: 62
+
 ## nhr
-
-## nhw
-
-## nhy
-
-## njd
-
-## njf
-
-## njl
-
-## nlm
 
 ### telix
 
-percentile: 58
+percentile: 69
 
-## nly
+## nhw
+
+### telix
+
+percentile: 57
+
+## nhy
+
+### telix
+
+percentile: 57
+
+## njd
 
 ### telix
 
 percentile: 51
 
+## njf
+
+### telix
+
+percentile: 48
+
+## njl
+
+### telix
+
+percentile: 57
+
+## nlm
+
+### telix
+
+percentile: 73
+
+## nly
+
+### telix
+
+percentile: 69
+
 ## nme
 
 ### telix
 
-percentile: 92
+percentile: 96
 
 ## nps
 
 ### telix
 
-percentile: 58
+percentile: 73
 
 ## nql
 
+### telix
+
+percentile: 57
+
 ## nqs
+
+### telix
+
+percentile: 57
 
 ## nra
 
 ### telix
 
-percentile: 93
+percentile: 97
 
 ## nrf
+
+### telix
+
+percentile: 69
 
 ## nsg
 
 ### telix
 
-percentile: 58
+percentile: 73
 
 ## nsl
+
+### telix
+
+percentile: 79
 
 ## nup
 
@@ -151,48 +219,64 @@ meaning: Đọc như "nope" biến thể
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## nvl
 
 ### telix
 
-percentile: 51
+percentile: 69
 
 ## nvq
 
 ### telix
 
-percentile: 23
+percentile: 48
 
 ## nwe
 
 ### telix
 
-percentile: 92
+percentile: 95
 
 ## nwh
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## nyd
+
+### telix
+
+percentile: 62
 
 ## nyi
 
 ### telix
 
-percentile: 92
+percentile: 95
 
 ## nyj
 
+### telix
+
+percentile: 48
+
 ## nyw
 
+### telix
+
+percentile: 57
+
 ## nzq
+
+### telix
+
+percentile: 43
 
 ## nzt
 
 ### telix
 
-percentile: 34
+percentile: 57

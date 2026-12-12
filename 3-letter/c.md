@@ -18,13 +18,13 @@ meaning: Tên riêng Caj
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## cbl
 
 ### telix
 
-percentile: 47
+percentile: 66
 
 ## cet
 
@@ -37,22 +37,26 @@ meaning: Giờ Trung Âu (CET)
 
 ### telix
 
-percentile: 97
+percentile: 99
 meaning: Code of Federal Regulations (Mỹ); cũng là điều kiện giao hàng CFR
 
 ## cfs
+
+### telix
+
+percentile: 61
 
 ## cgt
 
 ### telix
 
-percentile: 47
+percentile: 66
 
 ## cik
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Đọc như "sick" biến thể
 
 ## cip
@@ -66,15 +70,20 @@ meaning: Đọc như "sip/chip" biến thể
 
 ### telix
 
-percentile: 31
+percentile: 54
 
 ## coj
+
+### telix
+
+percentile: 99
+meaning: Âm đọc dễ, kiểu tên riêng
 
 ## crf
 
 ### telix
 
-percentile: 39
+percentile: 61
 
 ## cul
 
@@ -84,3 +93,8 @@ percentile: 99
 meaning: Đọc như "cool" rút gọn
 
 ## cuy
+
+### telix
+
+percentile: 99
+meaning: Chuột lang (tiếng Tây Ban Nha); tên riêng

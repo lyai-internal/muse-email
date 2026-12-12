@@ -4,7 +4,7 @@
 
 ### telix
 
-percentile: 96
+percentile: 98
 
 ## zah
 
@@ -15,18 +15,43 @@ meaning: Tên riêng Zah
 
 ## zaj
 
+### telix
+
+percentile: 99
+meaning: Tên riêng Zaj
+
 ## zde
+
+### telix
+
+percentile: 94
 
 ## zln
 
+### telix
+
+percentile: 58
+
 ## znw
+
+### telix
+
+percentile: 49
 
 ## zpm
 
 ### telix
 
-percentile: 22
+percentile: 47
 
 ## ztn
 
+### telix
+
+percentile: 58
+
 ## zwq
+
+### telix
+
+percentile: 42

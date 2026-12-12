@@ -11,77 +11,81 @@ meaning: Thán từ; tên riêng Pah
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## pbj
 
 ### telix
 
-percentile: 22
+percentile: 47
 
 ## pby
 
 ### telix
 
-percentile: 31
+percentile: 55
 
 ## pco
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tổ chức hội nghị chuyên nghiệp (PCO)
 
 ## pdb
 
 ### telix
 
-percentile: 97
+percentile: 99
 meaning: Protein Data Bank; định dạng sách PDB
 
 ## pdq
 
 ### telix
 
-percentile: 22
+percentile: 47
 
 ## pdr
 
 ### telix
 
-percentile: 49
+percentile: 68
 
 ## peu
 
 ### telix
 
-percentile: 96
+percentile: 98
 
 ## pfc
 
 ### telix
 
-percentile: 31
+percentile: 55
 
 ## pff
 
 ### telix
 
-percentile: 15
+percentile: 42
 
 ## pfi
+
+### telix
+
+percentile: 95
 
 ## pft
 
 ### telix
 
-percentile: 40
+percentile: 62
 
 ## pgi
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## phu
 
@@ -101,39 +105,43 @@ meaning: Tên riêng Pib
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## pjs
 
 ### telix
 
-percentile: 27
+percentile: 51
 
 ## plf
 
 ### telix
 
-percentile: 40
+percentile: 62
 
 ## pma
 
 ### telix
 
-percentile: 91
+percentile: 95
 
 ## pmd
+
+### telix
+
+percentile: 60
 
 ## pms
 
 ### telix
 
-percentile: 49
+percentile: 68
 
 ## pmt
 
 ### telix
 
-percentile: 49
+percentile: 68
 
 ## poa
 
@@ -146,7 +154,7 @@ meaning: Cỏ Poa (chi cỏ); tên riêng
 
 ### telix
 
-percentile: 49
+percentile: 68
 
 ## psu
 
@@ -157,13 +165,22 @@ meaning: Bộ nguồn máy tính (PSU)
 
 ## pte
 
+### telix
+
+percentile: 96
+
 ## puc
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## pue
+
+### telix
+
+percentile: 99
+meaning: Âm đọc dễ, kiểu tên riêng
 
 ## puk
 
@@ -183,24 +200,24 @@ meaning: Đọc như "pull" rút gọn
 
 ### telix
 
-percentile: 96
+percentile: 98
 
 ## pye
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Pye
 
 ## pyg
 
 ### telix
 
-percentile: 92
+percentile: 96
 meaning: Đọc như "pig" biến thể
 
 ## pym
 
 ### telix
 
-percentile: 31
+percentile: 55

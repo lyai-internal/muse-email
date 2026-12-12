@@ -2,1575 +2,2469 @@
 
 ## saaf
 
+### telix
+
+percentile: 47
+
 ## saal
+
+### telix
+
+percentile: 55
 
 ## saar
 
 ### telix
 
-percentile: 31
+percentile: 55
 
 ## saat
 
+### telix
+
+percentile: 55
+
 ## sabd
+
+### telix
+
+percentile: 75
 
 ## sabe
 
 ### telix
 
-percentile: 88
+percentile: 93
 
 ## saby
 
 ### telix
 
-percentile: 54
+percentile: 71
 
 ## saca
+
+### telix
+
+percentile: 93
 
 ## saci
 
 ### telix
 
-percentile: 88
+percentile: 93
 
 ## sadf
 
+### telix
+
+percentile: 71
+
 ## sadm
 
+### telix
+
+percentile: 75
+
 ## sadq
+
+### telix
+
+percentile: 59
 
 ## sadr
 
 ### telix
 
-percentile: 68
+percentile: 80
 
 ## sads
 
+### telix
+
+percentile: 85
+
 ## sadt
+
+### telix
+
+percentile: 80
 
 ## sadu
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## saer
+
+### telix
+
+percentile: 79
 
 ## safa
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## safl
 
+### telix
+
+percentile: 77
+
 ## safo
+
+### telix
+
+percentile: 91
 
 ## sags
 
 ### telix
 
-percentile: 76
+percentile: 85
 
 ## sahb
 
+### telix
+
+percentile: 71
+
 ## sahh
 
+### telix
+
+percentile: 46
+
 ## sahr
+
+### telix
+
+percentile: 77
 
 ## sahu
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## sair
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## sais
 
 ### telix
 
-percentile: 73
+percentile: 84
 
 ## sait
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## sajd
 
+### telix
+
+percentile: 59
+
 ## sajl
+
+### telix
+
+percentile: 65
 
 ## sajm
 
+### telix
+
+percentile: 59
+
 ## sajn
+
+### telix
+
+percentile: 65
 
 ## sakn
 
+### telix
+
+percentile: 65
+
 ## salh
+
+### telix
+
+percentile: 77
 
 ## salk
 
 ### telix
 
-percentile: 46
+percentile: 65
 
 ## sall
+
+### telix
+
+percentile: 64
 
 ## salm
 
 ### telix
 
-percentile: 68
+percentile: 80
 
 ## salq
+
+### telix
+
+percentile: 65
 
 ## sanh
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## sanz
 
 ### telix
 
-percentile: 46
+percentile: 65
 
 ## sapi
 
 ### telix
 
-percentile: 88
+percentile: 93
 
 ## saqd
 
+### telix
+
+percentile: 59
+
 ## saqy
+
+### telix
+
+percentile: 54
 
 ## sare
 
 ### telix
 
-percentile: 89
+percentile: 94
 
 ## sarh
+
+### telix
+
+percentile: 77
 
 ## sark
 
 ### telix
 
-percentile: 46
+percentile: 65
 
 ## sarn
 
 ### telix
 
-percentile: 73
+percentile: 84
 
 ## sarp
 
 ### telix
 
-percentile: 68
+percentile: 80
 
 ## sash
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## sasi
 
 ### telix
 
-percentile: 89
+percentile: 94
 
 ## sasm
 
+### telix
+
+percentile: 80
+
 ## sasy
+
+### telix
+
+percentile: 77
 
 ## sate
 
 ### telix
 
-percentile: 89
+percentile: 94
 
 ## saty
+
+### telix
+
+percentile: 77
 
 ## saur
 
 ### telix
 
-percentile: 58
+percentile: 74
 
 ## saux
 
 ### telix
 
-percentile: 27
+percentile: 52
 
 ## sawd
 
+### telix
+
+percentile: 71
+
 ## sawf
+
+### telix
+
+percentile: 65
 
 ## sawn
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## sawq
+
+### telix
+
+percentile: 54
 
 ## saws
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## saxe
 
 ### telix
 
-percentile: 76
+percentile: 85
 
 ## saye
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## sayi
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## sbah
 
+### telix
+
+percentile: 62
+
 ## sban
+
+### telix
+
+percentile: 74
 
 ## sbaq
 
+### telix
+
+percentile: 52
+
 ## sbat
+
+### telix
+
+percentile: 74
 
 ## sbbk
 
+### telix
+
+percentile: 1
+
 ## sbns
+
+### telix
+
+percentile: 24
 
 ## sbpd
 
 ### telix
 
-percentile: 2
+percentile: 20
 
 ## sbqh
-
-## sbqt
-
-## sbra
-
-## sbwn
-
-## sbwr
-
-## sbyd
-
-## sbyk
-
-## scab
-
-### telix
-
-percentile: 50
-
-## scag
-
-### telix
-
-percentile: 50
-
-## scat
-
-### telix
-
-percentile: 58
-
-## scav
-
-### telix
-
-percentile: 41
-
-## schl
-
-### telix
-
-percentile: 2
-
-## scid
-
-### telix
-
-percentile: 50
-
-## scif
-
-### telix
-
-percentile: 41
-
-## sciu
-
-### telix
-
-percentile: 13
-
-## scna
 
 ### telix
 
 percentile: 8
 
+## sbqt
+
+### telix
+
+percentile: 15
+
+## sbra
+
+### telix
+
+percentile: 35
+
+## sbwn
+
+### telix
+
+percentile: 21
+
+## sbwr
+
+### telix
+
+percentile: 21
+
+## sbyd
+
+### telix
+
+percentile: 17
+
+## sbyk
+
+### telix
+
+percentile: 8
+
+## scab
+
+### telix
+
+percentile: 68
+
+## scag
+
+### telix
+
+percentile: 68
+
+## scat
+
+### telix
+
+percentile: 74
+
+## scav
+
+### telix
+
+percentile: 62
+
+## schl
+
+### telix
+
+percentile: 21
+
+## scid
+
+### telix
+
+percentile: 68
+
+## scif
+
+### telix
+
+percentile: 62
+
+## sciu
+
+### telix
+
+percentile: 40
+
+## scna
+
+### telix
+
+percentile: 35
+
 ## scow
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## scpd
 
 ### telix
 
-percentile: 2
+percentile: 20
 
 ## scud
 
 ### telix
 
-percentile: 39
+percentile: 60
 
 ## scum
 
 ### telix
 
-percentile: 39
+percentile: 60
 
 ## sdad
-
-## sdfa
-
-## sdma
-
-## sdmh
-
-## sdny
-
-## sdqk
-
-## sdqy
-
-## sdry
-
-## sdwa
-
-## sdyq
-
-## sead
-
-### telix
-
-percentile: 58
-
-## seam
-
-### telix
-
-percentile: 58
-
-## sear
-
-### telix
-
-percentile: 66
-
-## sebo
-
-### telix
-
-percentile: 88
-
-## seca
-
-### telix
-
-percentile: 88
-
-## seco
-
-### telix
-
-percentile: 88
-
-## secr
 
 ### telix
 
 percentile: 68
 
-## secs
-
-### telix
-
-percentile: 76
-
-## sect
-
-## sede
-
-## seel
+## sdfa
 
 ### telix
 
 percentile: 31
 
-## seep
+## sdma
 
 ### telix
 
-percentile: 25
+percentile: 33
 
-## sefu
+## sdmh
+
+### telix
+
+percentile: 17
+
+## sdny
+
+### telix
+
+percentile: 21
+
+## sdqk
+
+### telix
+
+percentile: 3
+
+## sdqy
+
+### telix
+
+percentile: 8
+
+## sdry
+
+### telix
+
+percentile: 21
+
+## sdwa
+
+### telix
+
+percentile: 31
+
+## sdyq
+
+### telix
+
+percentile: 8
+
+## sead
+
+### telix
+
+percentile: 74
+
+## seam
+
+### telix
+
+percentile: 74
+
+## sear
 
 ### telix
 
 percentile: 79
 
-## segu
-
-## sehr
+## sebo
 
 ### telix
 
-percentile: 63
+percentile: 93
 
-## sein
-
-### telix
-
-percentile: 66
-
-## seit
-
-## sejr
-
-## seko
+## seca
 
 ### telix
 
-percentile: 76
+percentile: 93
 
-## semo
+## seco
+
+### telix
+
+percentile: 93
+
+## secr
+
+### telix
+
+percentile: 80
+
+## secs
+
+### telix
+
+percentile: 85
+
+## sect
+
+### telix
+
+percentile: 80
+
+## sede
+
+### telix
+
+percentile: 93
+
+## seel
+
+### telix
+
+percentile: 55
+
+## seep
+
+### telix
+
+percentile: 50
+
+## sefu
 
 ### telix
 
 percentile: 88
 
+## segu
+
+### telix
+
+percentile: 90
+
+## sehr
+
+### telix
+
+percentile: 77
+
+## sein
+
+### telix
+
+percentile: 79
+
+## seit
+
+### telix
+
+percentile: 79
+
+## sejr
+
+### telix
+
+percentile: 65
+
+## seko
+
+### telix
+
+percentile: 85
+
+## semo
+
+### telix
+
+percentile: 93
+
 ## seni
+
+### telix
+
+percentile: 94
 
 ## seol
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## seop
 
 ### telix
 
-percentile: 58
+percentile: 74
 
 ## seow
 
+### telix
+
+percentile: 69
+
 ## sepa
+
+### telix
+
+percentile: 93
 
 ## sepp
 
 ### telix
 
-percentile: 27
+percentile: 52
 
 ## serb
 
 ### telix
 
-percentile: 68
+percentile: 80
 
 ## sern
 
 ### telix
 
-percentile: 73
+percentile: 84
 
 ## sert
 
 ### telix
 
-percentile: 73
+percentile: 84
 
 ## serv
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## sesh
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## sesi
 
 ### telix
 
-percentile: 89
+percentile: 94
 
 ## seso
 
+### telix
+
+percentile: 94
+
 ## sesu
+
+### telix
+
+percentile: 93
 
 ## sete
 
 ### telix
 
-percentile: 89
+percentile: 94
 
 ## sets
 
 ### telix
 
-percentile: 97
+percentile: 99
 meaning: Bộ, tập hợp; cài đặt
 
 ## sett
 
 ### telix
 
-percentile: 43
+percentile: 64
 
 ## setu
 
 ### telix
 
-percentile: 88
+percentile: 93
 
 ## seve
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## sewn
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## sews
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## seye
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## seym
 
 ### telix
 
-percentile: 54
+percentile: 71
 
 ## seze
 
+### telix
+
+percentile: 85
+
 ## sezi
+
+### telix
+
+percentile: 85
 
 ## sfha
 
+### telix
+
+percentile: 29
+
 ## sfhm
+
+### telix
+
+percentile: 15
 
 ## sfla
 
+### telix
+
+percentile: 33
+
 ## sfna
+
+### telix
+
+percentile: 33
 
 ## sfpd
 
 ### telix
 
-percentile: 2
+percentile: 17
 
 ## sfqa
 
+### telix
+
+percentile: 26
+
 ## sfqh
+
+### telix
+
+percentile: 5
 
 ## sfrk
 
+### telix
+
+percentile: 11
+
 ## sfwa
+
+### telix
+
+percentile: 29
 
 ## sfwr
 
+### telix
+
+percentile: 18
+
 ## sfyn
 
+### telix
+
+percentile: 18
+
 ## sfyr
+
+### telix
+
+percentile: 18
 
 ## sgae
 
 ### telix
 
-percentile: 14
+percentile: 41
 
 ## sgto
 
+### telix
+
+percentile: 35
+
 ## shaa
+
+### telix
+
+percentile: 36
 
 ## shad
 
+### telix
+
+percentile: 62
+
 ## shag
+
+### telix
+
+percentile: 62
 
 ## shal
 
 ### telix
 
-percentile: 52
+percentile: 69
 
 ## shap
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## shat
 
 ### telix
 
-percentile: 52
+percentile: 69
 
 ## shau
 
 ### telix
 
-percentile: 12
+percentile: 40
 
 ## shbh
 
+### telix
+
+percentile: 15
+
 ## shbl
+
+### telix
+
+percentile: 21
 
 ## shch
 
 ### telix
 
-percentile: 2
+percentile: 15
 
 ## shee
 
 ### telix
 
-percentile: 9
+percentile: 36
 
 ## shes
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## shew
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## shft
 
+### telix
+
+percentile: 18
+
 ## shfy
 
+### telix
+
+percentile: 11
+
 ## shhr
+
+### telix
+
+percentile: 4
 
 ## shht
 
 ### telix
 
-percentile: 1
+percentile: 4
 
 ## shil
 
 ### telix
 
-percentile: 52
+percentile: 69
 
 ## shja
 
+### telix
+
+percentile: 26
+
 ## shjr
+
+### telix
+
+percentile: 11
 
 ## shkk
 
+### telix
+
+percentile: 0
+
 ## shkr
+
+### telix
+
+percentile: 11
 
 ## shla
 
+### telix
+
+percentile: 33
+
 ## shlh
+
+### telix
+
+percentile: 18
 
 ## shmh
 
+### telix
+
+percentile: 15
+
 ## shmw
+
+### telix
+
+percentile: 15
 
 ## shod
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## shok
 
 ### telix
 
-percentile: 23
+percentile: 48
 
 ## shqa
 
+### telix
+
+percentile: 26
+
 ## shqh
+
+### telix
+
+percentile: 5
 
 ## shqt
 
+### telix
+
+percentile: 11
+
 ## shra
+
+### telix
+
+percentile: 33
 
 ## shrb
 
+### telix
+
+percentile: 21
+
 ## shrf
+
+### telix
+
+percentile: 18
 
 ## shrh
 
+### telix
+
+percentile: 18
+
 ## shrk
+
+### telix
+
+percentile: 11
 
 ## shrq
 
+### telix
+
+percentile: 11
+
 ## shrs
+
+### telix
+
+percentile: 24
 
 ## shrt
 
+### telix
+
+percentile: 23
+
 ## shtu
 
+### telix
+
+percentile: 31
+
 ## shty
+
+### telix
+
+percentile: 18
 
 ## shul
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## shwn
 
+### telix
+
+percentile: 18
+
 ## shwq
+
+### telix
+
+percentile: 5
 
 ## shwr
 
+### telix
+
+percentile: 18
+
 ## shww
+
+### telix
+
+percentile: 1
 
 ## shya
 
+### telix
+
+percentile: 29
+
 ## shyd
+
+### telix
+
+percentile: 15
 
 ## shye
 
+### telix
+
+percentile: 29
+
 ## shyh
+
+### telix
+
+percentile: 11
 
 ## shyi
 
+### telix
+
+percentile: 29
+
 ## shyn
 
+### telix
+
+percentile: 18
+
 ## shyz
+
+### telix
+
+percentile: 5
 
 ## sibs
 
 ### telix
 
-percentile: 76
+percentile: 85
 
 ## sich
 
 ### telix
 
-percentile: 54
+percentile: 71
 
 ## sida
 
 ### telix
 
-percentile: 88
+percentile: 93
 
 ## siem
 
 ### telix
 
-percentile: 58
+percentile: 74
 
 ## sien
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## sies
-
-## siew
-
-### telix
-
-percentile: 52
-
-## sigi
-
-### telix
-
-percentile: 88
-
-## sigo
-
-## sigs
-
-### telix
-
-percentile: 76
-
-## siia
-
-## sike
-
-### telix
-
-percentile: 76
-
-## sikh
-
-### telix
-
-percentile: 30
-
-## siku
-
-### telix
-
-percentile: 71
-
-## sile
-
-### telix
-
-percentile: 89
-
-## sili
-
-### telix
-
-percentile: 89
-
-## sill
-
-### telix
-
-percentile: 44
-
-## silt
-
-### telix
-
-percentile: 73
-
-## silu
-
-### telix
-
-percentile: 88
-
-## sint
-
-### telix
-
-percentile: 73
-
-## sipe
-
-### telix
-
-percentile: 88
-
-## sipi
-
-## sips
-
-### telix
-
-percentile: 76
-
-## sirk
-
-### telix
-
-percentile: 46
-
-## sisk
-
-## sits
-
-### telix
-
-percentile: 80
-
-## sitz
-
-### telix
-
-percentile: 46
-
-## siwy
-
-### telix
-
-percentile: 46
-
-## sixe
-
-### telix
-
-percentile: 76
-
-## sixu
-
-### telix
-
-percentile: 71
-
-## siyi
 
 ### telix
 
 percentile: 84
 
+## siew
+
+### telix
+
+percentile: 69
+
+## sigi
+
+### telix
+
+percentile: 93
+
+## sigo
+
+### telix
+
+percentile: 93
+
+## sigs
+
+### telix
+
+percentile: 85
+
+## siia
+
+### telix
+
+percentile: 34
+
+## sike
+
+### telix
+
+percentile: 85
+
+## sikh
+
+### telix
+
+percentile: 54
+
+## siku
+
+### telix
+
+percentile: 82
+
+## sile
+
+### telix
+
+percentile: 94
+
+## sili
+
+### telix
+
+percentile: 94
+
+## sill
+
+### telix
+
+percentile: 64
+
+## silt
+
+### telix
+
+percentile: 84
+
+## silu
+
+### telix
+
+percentile: 93
+
+## sint
+
+### telix
+
+percentile: 84
+
+## sipe
+
+### telix
+
+percentile: 93
+
+## sipi
+
+### telix
+
+percentile: 93
+
+## sips
+
+### telix
+
+percentile: 85
+
+## sirk
+
+### telix
+
+percentile: 65
+
+## sisk
+
+### telix
+
+percentile: 65
+
+## sits
+
+### telix
+
+percentile: 88
+
+## sitz
+
+### telix
+
+percentile: 65
+
+## siwy
+
+### telix
+
+percentile: 65
+
+## sixe
+
+### telix
+
+percentile: 85
+
+## sixu
+
+### telix
+
+percentile: 82
+
+## siyi
+
+### telix
+
+percentile: 91
+
 ## siza
 
+### telix
+
+percentile: 85
+
 ## size
+
+### telix
+
+percentile: 99
+meaning: Kích thước, cỡ (size)
 
 ## sizi
 
 ### telix
 
-percentile: 76
+percentile: 85
 
 ## sjly
 
+### telix
+
+percentile: 11
+
 ## sjnh
 
+### telix
+
+percentile: 11
+
 ## sjyn
+
+### telix
+
+percentile: 12
 
 ## skag
 
 ### telix
 
-percentile: 27
+percentile: 52
 
 ## skal
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## skan
+
+### telix
+
+percentile: 57
 
 ## skee
 
 ### telix
 
-percentile: 6
+percentile: 31
 
 ## skel
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## skew
 
 ### telix
 
-percentile: 23
+percentile: 48
 
 ## skha
+
+### telix
+
+percentile: 26
 
 ## skis
 
 ### telix
 
-percentile: 46
+percentile: 65
 
 ## skov
 
+### telix
+
+percentile: 48
+
 ## skrt
 
+### telix
+
+percentile: 18
+
 ## skth
+
+### telix
+
+percentile: 12
 
 ## skur
 
 ### telix
 
-percentile: 27
+percentile: 52
 
 ## skwb
 
+### telix
+
+percentile: 8
+
 ## skwt
 
+### telix
+
+percentile: 12
+
 ## skyn
+
+### telix
+
+percentile: 12
 
 ## slab
 
 ### telix
 
-percentile: 58
+percentile: 74
 
 ## slag
 
 ### telix
 
-percentile: 58
+percentile: 74
 
 ## slah
 
+### telix
+
+percentile: 69
+
 ## slal
+
+### telix
+
+percentile: 79
 
 ## slap
 
 ### telix
 
-percentile: 58
+percentile: 74
 
 ## slav
 
 ### telix
 
-percentile: 52
+percentile: 69
 
 ## slaw
 
 ### telix
 
-percentile: 52
+percentile: 69
 
 ## sled
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## slew
 
 ### telix
 
-percentile: 52
+percentile: 69
 
 ## slid
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## slip
 
 ### telix
 
-percentile: 95
+percentile: 98
 meaning: Trượt; phiếu, mảnh giấy
 
 ## slit
 
+### telix
+
+percentile: 79
+
 ## slkh
+
+### telix
+
+percentile: 12
 
 ## slkt
 
+### telix
+
+percentile: 18
+
 ## slky
+
+### telix
+
+percentile: 12
 
 ## slmy
 
+### telix
+
+percentile: 21
+
 ## slna
 
+### telix
+
+percentile: 37
+
 ## slny
+
+### telix
+
+percentile: 23
 
 ## slob
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## slog
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## slsa
 
+### telix
+
+percentile: 37
+
 ## slta
 
+### telix
+
+percentile: 37
+
 ## sltk
+
+### telix
+
+percentile: 19
 
 ## slue
 
 ### telix
 
-percentile: 14
+percentile: 41
 
 ## slum
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## slur
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## slve
 
 ### telix
 
-percentile: 7
+percentile: 33
 
 ## slwa
 
+### telix
+
+percentile: 33
+
 ## slwk
+
+### telix
+
+percentile: 12
 
 ## slwn
 
+### telix
+
+percentile: 23
+
 ## slyd
+
+### telix
+
+percentile: 21
 
 ## slyk
 
+### telix
+
+percentile: 12
+
 ## slym
+
+### telix
+
+percentile: 21
 
 ## slyt
 
+### telix
+
+percentile: 23
+
 ## smah
+
+### telix
+
+percentile: 62
 
 ## smal
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## sman
 
+### telix
+
+percentile: 74
+
 ## smay
+
+### telix
+
+percentile: 62
 
 ## smht
 
+### telix
+
+percentile: 21
+
 ## smka
+
+### telix
+
+percentile: 27
 
 ## smkh
 
+### telix
+
+percentile: 8
+
 ## smna
+
+### telix
+
+percentile: 35
 
 ## smog
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## smos
 
 ### telix
 
-percentile: 68
+percentile: 80
 
 ## smti
 
+### telix
+
+percentile: 35
+
 ## smtk
+
+### telix
+
+percentile: 15
 
 ## smtm
 
+### telix
+
+percentile: 22
+
 ## smtu
 
+### telix
+
+percentile: 33
+
 ## smty
+
+### telix
+
+percentile: 21
 
 ## smut
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## smwm
 
+### telix
+
+percentile: 17
+
 ## smya
 
+### telix
+
+percentile: 31
+
 ## snaa
+
+### telix
+
+percentile: 39
 
 ## snag
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## snah
 
+### telix
+
+percentile: 69
+
 ## snbr
+
+### telix
+
+percentile: 24
 
 ## sncc
 
+### telix
+
+percentile: 9
+
 ## snfl
+
+### telix
+
+percentile: 23
 
 ## snhl
 
+### telix
+
+percentile: 23
+
 ## snhm
+
+### telix
+
+percentile: 21
 
 ## snik
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## snit
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## snjd
 
+### telix
+
+percentile: 15
+
 ## snln
+
+### telix
+
+percentile: 24
 
 ## snlq
 
+### telix
+
+percentile: 19
+
 ## snml
 
+### telix
+
+percentile: 24
+
 ## snob
+
+### telix
+
+percentile: 74
 
 ## snog
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## snot
 
+### telix
+
+percentile: 79
+
 ## snra
+
+### telix
+
+percentile: 37
 
 ## snrf
 
+### telix
+
+percentile: 23
+
 ## snrj
+
+### telix
+
+percentile: 19
 
 ## snsl
 
+### telix
+
+percentile: 24
+
 ## snsn
+
+### telix
+
+percentile: 24
 
 ## snta
 
+### telix
+
+percentile: 37
+
 ## sntk
 
+### telix
+
+percentile: 19
+
 ## snty
+
+### telix
+
+percentile: 23
 
 ## snub
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## snwd
 
+### telix
+
+percentile: 21
+
 ## snyn
+
+### telix
+
+percentile: 23
 
 ## soak
 
+### telix
+
+percentile: 57
+
 ## sobr
+
+### telix
+
+percentile: 80
 
 ## sobs
 
 ### telix
 
-percentile: 76
+percentile: 85
 
 ## soca
+
+### telix
+
+percentile: 93
 
 ## sods
 
 ### telix
 
-percentile: 76
+percentile: 85
 
 ## soin
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## soio
+
+### telix
+
+percentile: 40
 
 ## sois
 
 ### telix
 
-percentile: 73
+percentile: 84
 
 ## soit
 
+### telix
+
+percentile: 79
+
 ## soja
+
+### telix
+
+percentile: 85
 
 ## soll
 
 ### telix
 
-percentile: 44
+percentile: 64
 
 ## sons
 
 ### telix
 
-percentile: 96
+percentile: 98
 meaning: Con trai (số nhiều)
 
 ## sont
 
 ### telix
 
-percentile: 73
+percentile: 84
 
 ## soof
 
 ### telix
 
-percentile: 22
+percentile: 47
 
 ## sool
+
+### telix
+
+percentile: 55
 
 ## soot
 
 ### telix
 
-percentile: 31
+percentile: 55
 
 ## sopa
 
 ### telix
 
-percentile: 88
+percentile: 93
 
 ## sorr
 
 ### telix
 
-percentile: 44
+percentile: 64
 
 ## sors
 
 ### telix
 
-percentile: 80
+percentile: 88
 
 ## sory
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## soui
+
+### telix
+
+percentile: 39
 
 ## souk
 
 ### telix
 
-percentile: 27
+percentile: 52
 
 ## sown
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## sows
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## soys
 
+### telix
+
+percentile: 83
+
 ## soza
+
+### telix
+
+percentile: 85
 
 ## spab
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## spag
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## span
+
+### telix
+
+percentile: 97
+meaning: Khoảng, nhịp; bao phủ
 
 ## spas
 
 ### telix
 
-percentile: 95
+percentile: 97
 meaning: Spa (số nhiều)
 
 ## spat
+
+### telix
+
+percentile: 74
 
 ## spay
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## spca
 
 ### telix
 
-percentile: 7
+percentile: 33
 
 ## sped
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## spew
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## spit
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## spiv
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## spry
 
 ### telix
 
-percentile: 2
+percentile: 21
 
 ## spun
 
+### telix
+
+percentile: 68
+
 ## sqfy
+
+### telix
+
+percentile: 5
 
 ## sqwt
 
+### telix
+
+percentile: 12
+
 ## sqym
+
+### telix
+
+percentile: 8
 
 ## srah
 
+### telix
+
+percentile: 69
+
 ## srbt
+
+### telix
+
+percentile: 24
 
 ## srem
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## sren
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## sres
 
+### telix
+
+percentile: 84
+
 ## srfh
 
+### telix
+
+percentile: 19
+
 ## srny
+
+### telix
+
+percentile: 23
 
 ## sroi
 
 ### telix
 
-percentile: 14
+percentile: 41
 
 ## srqa
 
+### telix
+
+percentile: 29
+
 ## srrt
+
+### telix
+
+percentile: 17
 
 ## srry
 
 ### telix
 
-percentile: 1
+percentile: 10
 
 ## srta
 
 ### telix
 
-percentile: 10
+percentile: 37
 
 ## srth
 
+### telix
+
+percentile: 23
+
 ## srto
+
+### telix
+
+percentile: 37
 
 ## srwr
 
+### telix
+
+percentile: 23
+
 ## srya
 
+### telix
+
+percentile: 33
+
 ## sryr
+
+### telix
+
+percentile: 23
 
 ## ssay
 
 ### telix
 
-percentile: 22
+percentile: 47
 
 ## ssen
 
 ### telix
 
-percentile: 31
+percentile: 55
 
 ## sshe
 
 ### telix
 
-percentile: 4
+percentile: 26
 
 ## sshi
 
 ### telix
 
-percentile: 4
+percentile: 26
 
 ## ssir
 
 ### telix
 
-percentile: 31
+percentile: 55
 
 ## ssri
+
+### telix
+
+percentile: 28
 
 ## sssh
 
@@ -1579,6 +2473,10 @@ percentile: 31
 percentile: 0
 
 ## ssso
+
+### telix
+
+percentile: 3
 
 ## ssst
 
@@ -1590,474 +2488,862 @@ percentile: 0
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## stag
+
+### telix
+
+percentile: 74
 
 ## stai
 
 ### telix
 
-percentile: 14
+percentile: 41
 
 ## stak
+
+### telix
+
+percentile: 57
 
 ## stax
 
 ### telix
 
-percentile: 34
+percentile: 57
 
 ## stdf
 
+### telix
+
+percentile: 21
+
 ## stdh
+
+### telix
+
+percentile: 21
 
 ## stds
 
 ### telix
 
-percentile: 3
+percentile: 24
 
 ## steg
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## stet
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## stew
 
 ### telix
 
-percentile: 52
+percentile: 69
 
 ## stfl
+
+### telix
+
+percentile: 23
 
 ## sthe
 
 ### telix
 
-percentile: 7
+percentile: 33
 
 ## sthl
+
+### telix
+
+percentile: 23
 
 ## stil
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## stim
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## stir
 
+### telix
+
+percentile: 79
+
 ## stjd
+
+### telix
+
+percentile: 15
 
 ## stln
 
+### telix
+
+percentile: 24
+
 ## stlq
+
+### telix
+
+percentile: 19
 
 ## stml
 
+### telix
+
+percentile: 24
+
 ## stnf
 
+### telix
+
+percentile: 23
+
 ## stol
+
+### telix
+
+percentile: 79
 
 ## stor
 
 ### telix
 
-percentile: 66
+percentile: 79
 
 ## stow
 
 ### telix
 
-percentile: 52
+percentile: 69
 
 ## stoy
 
 ### telix
 
-percentile: 52
+percentile: 70
 
 ## stra
 
 ### telix
 
-percentile: 10
+percentile: 37
 
 ## strf
 
+### telix
+
+percentile: 23
+
 ## strh
+
+### telix
+
+percentile: 23
 
 ## stsl
 
+### telix
+
+percentile: 24
+
 ## stsm
+
+### telix
+
+percentile: 24
 
 ## stub
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## stuf
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## stum
 
 ### telix
 
-percentile: 50
+percentile: 68
 
 ## stun
 
+### telix
+
+percentile: 74
+
 ## stwd
+
+### telix
+
+percentile: 21
 
 ## stwn
 
+### telix
+
+percentile: 23
+
 ## styf
+
+### telix
+
+percentile: 19
 
 ## styt
 
+### telix
+
+percentile: 23
+
 ## stzf
 
+### telix
+
+percentile: 12
+
 ## stzn
+
+### telix
+
+percentile: 19
 
 ## suat
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## suay
+
+### telix
+
+percentile: 62
 
 ## subq
 
 ### telix
 
-percentile: 29
+percentile: 53
 
 ## subs
+
+### telix
+
+percentile: 82
 
 ## sudd
 
 ### telix
 
-percentile: 22
+percentile: 47
 
 ## sude
 
+### telix
+
+percentile: 90
+
 ## sudt
 
+### telix
+
+percentile: 75
+
 ## suer
+
+### telix
+
+percentile: 74
 
 ## suez
 
 ### telix
 
-percentile: 27
+percentile: 52
 
 ## suff
 
 ### telix
 
-percentile: 17
+percentile: 43
 
 ## sugu
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## suha
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## suho
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## suin
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## sukr
+
+### telix
+
+percentile: 59
 
 ## sulk
 
 ### telix
 
-percentile: 37
+percentile: 59
 
 ## sume
 
+### telix
+
+percentile: 90
+
 ## sumh
+
+### telix
+
+percentile: 64
 
 ## sump
 
 ### telix
 
-percentile: 52
+percentile: 70
 
 ## sunk
 
+### telix
+
+percentile: 59
+
 ## sunr
+
+### telix
+
+percentile: 80
 
 ## sunt
 
 ### telix
 
-percentile: 68
+percentile: 80
 
 ## sups
 
 ### telix
 
-percentile: 71
+percentile: 82
 
 ## supt
 
 ### telix
 
-percentile: 61
+percentile: 75
 
 ## suqi
 
 ### telix
 
-percentile: 71
+percentile: 82
 
 ## surd
 
 ### telix
 
-percentile: 61
+percentile: 75
 
 ## surg
 
 ### telix
 
-percentile: 61
+percentile: 75
 
 ## suri
 
 ### telix
 
-percentile: 88
+percentile: 93
 
 ## surq
+
+### telix
+
+percentile: 59
 
 ## suru
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## suvi
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## suvs
 
 ### telix
 
-percentile: 65
+percentile: 78
 
 ## suxi
 
 ### telix
 
-percentile: 71
+percentile: 82
 
 ## svea
 
 ### telix
 
-percentile: 13
+percentile: 40
 
 ## svet
 
 ### telix
 
-percentile: 52
+percentile: 70
 
 ## swab
 
+### telix
+
+percentile: 62
+
 ## swad
+
+### telix
+
+percentile: 62
 
 ## swal
 
+### telix
+
+percentile: 70
+
 ## swam
 
+### telix
+
+percentile: 62
+
 ## swba
-
-## swbh
-
-## swda
-
-## swfy
-
-## swig
-
-### telix
-
-percentile: 41
-
-## swks
-
-## swla
-
-## swlt
-
-## swmr
-
-## swna
-
-## swop
-
-## swot
-
-### telix
-
-percentile: 52
-
-## swra
-
-## swrk
-
-## swta
-
-## swth
-
-## swtk
-
-## swtr
-
-## swtu
-
-## swty
-
-## swum
 
 ### telix
 
 percentile: 31
 
+## swbh
+
+### telix
+
+percentile: 15
+
+## swda
+
+### telix
+
+percentile: 31
+
+## swfy
+
+### telix
+
+percentile: 12
+
+## swig
+
+### telix
+
+percentile: 62
+
+## swks
+
+### telix
+
+percentile: 16
+
+## swla
+
+### telix
+
+percentile: 33
+
+## swlt
+
+### telix
+
+percentile: 23
+
+## swmr
+
+### telix
+
+percentile: 21
+
+## swna
+
+### telix
+
+percentile: 33
+
+## swop
+
+### telix
+
+percentile: 62
+
+## swot
+
+### telix
+
+percentile: 70
+
+## swra
+
+### telix
+
+percentile: 33
+
+## swrk
+
+### telix
+
+percentile: 12
+
+## swta
+
+### telix
+
+percentile: 33
+
+## swth
+
+### telix
+
+percentile: 19
+
+## swtk
+
+### telix
+
+percentile: 12
+
+## swtr
+
+### telix
+
+percentile: 23
+
+## swtu
+
+### telix
+
+percentile: 31
+
+## swty
+
+### telix
+
+percentile: 19
+
+## swum
+
+### telix
+
+percentile: 55
+
 ## swzn
+
+### telix
+
+percentile: 12
 
 ## swzy
 
+### telix
+
+percentile: 5
+
 ## syan
+
+### telix
+
+percentile: 70
 
 ## syaq
 
+### telix
+
+percentile: 48
+
 ## sybd
+
+### telix
+
+percentile: 17
 
 ## syda
 
+### telix
+
+percentile: 31
+
 ## sydf
+
+### telix
+
+percentile: 15
 
 ## sydh
 
+### telix
+
+percentile: 15
+
 ## sydr
+
+### telix
+
+percentile: 21
 
 ## sydy
 
+### telix
+
+percentile: 15
+
 ## syfh
+
+### telix
+
+percentile: 12
 
 ## syha
 
+### telix
+
+percentile: 29
+
 ## syhb
+
+### telix
+
+percentile: 15
 
 ## syjb
 
+### telix
+
+percentile: 8
+
 ## syjl
+
+### telix
+
+percentile: 12
 
 ## syjy
 
+### telix
+
+percentile: 5
+
 ## syks
+
+### telix
+
+percentile: 16
 
 ## syla
 
+### telix
+
+percentile: 33
+
 ## syly
+
+### telix
+
+percentile: 19
 
 ## syme
 
 ### telix
 
-percentile: 6
+percentile: 31
 
 ## syms
 
+### telix
+
+percentile: 23
+
 ## symz
+
+### telix
+
+percentile: 8
 
 ## syne
 
 ### telix
 
-percentile: 7
+percentile: 33
 
 ## synf
 
+### telix
+
+percentile: 19
+
 ## synj
+
+### telix
+
+percentile: 12
 
 ## syph
 
+### telix
+
+percentile: 15
+
 ## syqf
 
+### telix
+
+percentile: 5
+
 ## syql
+
+### telix
+
+percentile: 12
 
 ## syra
 
 ### telix
 
-percentile: 7
+percentile: 33
 
 ## syrd
 
+### telix
+
+percentile: 21
+
 ## syrf
+
+### telix
+
+percentile: 19
 
 ## syrn
 
+### telix
+
+percentile: 23
+
 ## syrs
+
+### telix
+
+percentile: 24
 
 ## sysl
 
+### telix
+
+percentile: 23
+
 ## sysn
+
+### telix
+
+percentile: 23
 
 ## sytb
 
+### telix
+
+percentile: 21
+
 ## syth
+
+### telix
+
+percentile: 19
 
 ## sytm
 
+### telix
+
+percentile: 21
+
 ## syty
+
+### telix
+
+percentile: 19
 
 ## sywd
 
+### telix
+
+percentile: 15
+
 ## syye
+
+### telix
+
+percentile: 24
 
 ## syzr
 
+### telix
+
+percentile: 12
+
 ## szma
+
+### telix
+
+percentile: 27

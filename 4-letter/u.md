@@ -4,113 +4,145 @@
 
 ### telix
 
-percentile: 14
+percentile: 41
 
 ## ubre
+
+### telix
+
+percentile: 52
 
 ## ucav
 
 ### telix
 
-percentile: 24
+percentile: 49
 
 ## ucca
-
-## ucch
-
-### telix
-
-percentile: 4
-
-## ucit
-
-## ucky
-
-### telix
-
-percentile: 4
-
-## ucmj
-
-## ucos
-
-### telix
-
-percentile: 50
-
-## ucsf
-
-### telix
-
-percentile: 7
-
-## udad
-
-## udes
-
-## ueto
-
-### telix
-
-percentile: 8
-
-## uffe
-
-### telix
-
-percentile: 14
-
-## ufff
-
-## ufma
-
-## ufos
 
 ### telix
 
 percentile: 41
 
-## ugga
+## ucch
 
 ### telix
 
-percentile: 14
+percentile: 25
 
-## uggh
-
-### telix
-
-percentile: 4
-
-## uggs
+## ucit
 
 ### telix
 
-percentile: 5
+percentile: 59
 
-## ughh
+## ucky
 
 ### telix
 
-percentile: 3
+percentile: 27
 
-## ugne
+## ucmj
 
 ### telix
 
 percentile: 28
 
+## ucos
+
+### telix
+
+percentile: 68
+
+## ucsf
+
+### telix
+
+percentile: 34
+
+## udad
+
+### telix
+
+percentile: 53
+
+## udes
+
+### telix
+
+percentile: 68
+
+## ueto
+
+### telix
+
+percentile: 35
+
+## uffe
+
+### telix
+
+percentile: 41
+
+## ufff
+
+### telix
+
+percentile: 0
+
+## ufma
+
+### telix
+
+percentile: 45
+
+## ufos
+
+### telix
+
+percentile: 62
+
+## ugga
+
+### telix
+
+percentile: 41
+
+## uggh
+
+### telix
+
+percentile: 25
+
+## uggs
+
+### telix
+
+percentile: 30
+
+## ughh
+
+### telix
+
+percentile: 25
+
+## ugne
+
+### telix
+
+percentile: 52
+
 ## ugur
 
 ### telix
 
-percentile: 29
+percentile: 53
 
 ## uhah
 
 ### telix
 
-percentile: 21
+percentile: 46
 
 ## uhhh
 
@@ -122,416 +154,546 @@ percentile: 0
 
 ### telix
 
-percentile: 3
+percentile: 25
 
 ## uhmm
 
 ### telix
 
-percentile: 4
+percentile: 25
 
 ## uhoh
 
 ### telix
 
-percentile: 21
+percentile: 46
 
 ## uhuh
 
 ### telix
 
-percentile: 17
+percentile: 44
 
 ## uhum
 
 ### telix
 
-percentile: 20
+percentile: 46
 
 ## uhwe
+
+### telix
+
+percentile: 43
 
 ## ukip
 
 ### telix
 
-percentile: 17
+percentile: 44
 
 ## ulaz
 
 ### telix
 
-percentile: 21
+percentile: 46
 
 ## ulba
+
+### telix
+
+percentile: 52
 
 ## ulds
 
 ### telix
 
-percentile: 11
+percentile: 39
 
 ## ulee
 
 ### telix
 
-percentile: 8
+percentile: 35
 
 ## ulio
+
+### telix
+
+percentile: 40
 
 ## ulla
 
 ### telix
 
-percentile: 16
+percentile: 43
 
 ## ulli
 
 ### telix
 
-percentile: 16
+percentile: 43
 
 ## ully
+
+### telix
+
+percentile: 28
 
 ## ulna
 
 ### telix
 
-percentile: 35
+percentile: 58
 
 ## uman
 
 ### telix
 
-percentile: 37
+percentile: 59
 
 ## umay
 
 ### telix
 
-percentile: 24
+percentile: 49
 
 ## umhm
 
 ### telix
 
-percentile: 6
+percentile: 31
 
 ## umit
 
 ### telix
 
-percentile: 37
+percentile: 59
 
 ## umma
 
 ### telix
 
-percentile: 14
+percentile: 41
 
 ## umon
 
 ### telix
 
-percentile: 37
+percentile: 59
 
 ## umpa
+
+### telix
+
+percentile: 47
 
 ## umph
 
 ### telix
 
-percentile: 6
+percentile: 31
 
 ## umra
 
+### telix
+
+percentile: 52
+
 ## umrk
+
+### telix
+
+percentile: 30
 
 ## unai
 
 ### telix
 
-percentile: 12
+percentile: 40
 
 ## unan
+
+### telix
+
+percentile: 66
 
 ## unas
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## unca
 
 ### telix
 
-percentile: 28
+percentile: 52
 
 ## unde
 
 ### telix
 
-percentile: 28
+percentile: 52
 
 ## unen
 
+### telix
+
+percentile: 66
+
 ## unes
+
+### telix
+
+percentile: 74
 
 ## ungh
 
 ### telix
 
-percentile: 7
+percentile: 34
 
 ## unhh
 
 ### telix
 
-percentile: 4
+percentile: 25
 
 ## unia
 
+### telix
+
+percentile: 40
+
 ## unid
 
+### telix
+
+percentile: 59
+
 ## unir
+
+### telix
+
+percentile: 66
 
 ## unny
 
 ### telix
 
-percentile: 4
+percentile: 28
 
 ## unte
+
+### telix
+
+percentile: 58
 
 ## unti
 
 ### telix
 
-percentile: 35
+percentile: 58
 
 ## unto
 
 ### telix
 
-percentile: 90
+percentile: 94
 meaning: Đến, tới (cổ ngữ)
 
 ## unum
 
 ### telix
 
-percentile: 29
+percentile: 53
 
 ## unun
-
-## upah
-
-## upin
-
-### telix
-
-percentile: 37
-
-## upir
-
-### telix
-
-percentile: 37
-
-## upma
-
-### telix
-
-percentile: 22
-
-## upon
-
-## upto
-
-### telix
-
-percentile: 28
-
-## uraz
-
-### telix
-
-percentile: 21
-
-## urca
-
-### telix
-
-percentile: 28
-
-## urdu
-
-### telix
-
-percentile: 22
-
-## urea
-
-### telix
-
-percentile: 12
-
-## urfa
-
-### telix
-
-percentile: 23
-
-## urge
-
-## urgh
-
-### telix
-
-percentile: 7
-
-## urgo
-
-## uric
-
-### telix
-
-percentile: 37
-
-## uris
 
 ### telix
 
 percentile: 59
 
+## upah
+
+### telix
+
+percentile: 49
+
+## upin
+
+### telix
+
+percentile: 59
+
+## upir
+
+### telix
+
+percentile: 59
+
+## upma
+
+### telix
+
+percentile: 47
+
+## upon
+
+### telix
+
+percentile: 98
+meaning: Trên, khi (upon)
+
+## upto
+
+### telix
+
+percentile: 52
+
+## uraz
+
+### telix
+
+percentile: 46
+
+## urca
+
+### telix
+
+percentile: 52
+
+## urdu
+
+### telix
+
+percentile: 47
+
+## urea
+
+### telix
+
+percentile: 40
+
+## urfa
+
+### telix
+
+percentile: 49
+
+## urge
+
+### telix
+
+percentile: 94
+meaning: Thúc giục; sự thôi thúc
+
+## urgh
+
+### telix
+
+percentile: 34
+
+## urgo
+
+### telix
+
+percentile: 52
+
+## uric
+
+### telix
+
+percentile: 59
+
+## uris
+
+### telix
+
+percentile: 74
+
 ## urja
 
 ### telix
 
-percentile: 17
+percentile: 44
 
 ## urko
 
 ### telix
 
-percentile: 17
+percentile: 44
 
 ## urmi
 
 ### telix
 
-percentile: 28
+percentile: 52
 
 ## urna
+
+### telix
+
+percentile: 58
 
 ## urns
 
 ### telix
 
-percentile: 12
+percentile: 40
 
 ## urry
 
 ### telix
 
-percentile: 5
+percentile: 28
 
 ## urso
 
 ### telix
 
-percentile: 35
+percentile: 58
 
 ## urss
+
+### telix
+
+percentile: 35
 
 ## urug
 
 ### telix
 
-percentile: 29
+percentile: 53
 
 ## uruk
 
 ### telix
 
-percentile: 17
+percentile: 44
 
 ## usad
 
+### telix
+
+percentile: 59
+
 ## usag
+
+### telix
+
+percentile: 59
 
 ## usan
 
+### telix
+
+percentile: 66
+
 ## usas
 
+### telix
+
+percentile: 74
+
 ## usen
+
+### telix
+
+percentile: 66
 
 ## uses
 
 ### telix
 
-percentile: 96
+percentile: 98
 meaning: Công dụng; sử dụng
 
 ## usgs
 
 ### telix
 
-percentile: 65
+percentile: 78
 meaning: Cục Khảo sát Địa chất Mỹ (USGS)
 
 ## ushe
 
 ### telix
 
-percentile: 23
+percentile: 49
 
 ## usia
+
+### telix
+
+percentile: 40
 
 ## usic
 
 ### telix
 
-percentile: 37
+percentile: 59
 
 ## usii
-
-## usin
-
-### telix
-
-percentile: 46
-
-## usoa
-
-### telix
-
-percentile: 12
-
-## usos
-
-## uste
-
-## usto
 
 ### telix
 
 percentile: 35
 
+## usin
+
+### telix
+
+percentile: 66
+
+## usoa
+
+### telix
+
+percentile: 40
+
+## usos
+
+### telix
+
+percentile: 74
+
+## uste
+
+### telix
+
+percentile: 58
+
+## usto
+
+### telix
+
+percentile: 58
+
 ## utau
 
 ### telix
 
-percentile: 11
+percentile: 39
 
 ## utes
 
 ### telix
 
-percentile: 59
+percentile: 74
 
 ## util
 
+### telix
+
+percentile: 66
+
 ## uuno
+
+### telix
+
+percentile: 25
 
 ## uuuh
 
@@ -543,22 +705,22 @@ percentile: 0
 
 ### telix
 
-percentile: 7
+percentile: 33
 
 ## uzis
 
 ### telix
 
-percentile: 28
+percentile: 52
 
 ## uzma
 
 ### telix
 
-percentile: 15
+percentile: 42
 
 ## uzun
 
 ### telix
 
-percentile: 17
+percentile: 44

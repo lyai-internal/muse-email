@@ -2,532 +2,1104 @@
 
 ## qaai
 
+### telix
+
+percentile: 27
+
 ## qabl
+
+### telix
+
+percentile: 59
 
 ## qabs
 
+### telix
+
+percentile: 68
+
 ## qadh
+
+### telix
+
+percentile: 49
 
 ## qadk
 
+### telix
+
+percentile: 44
+
 ## qadm
+
+### telix
+
+percentile: 53
 
 ## qadt
 
+### telix
+
+percentile: 59
+
 ## qahr
-
-## qali
-
-### telix
-
-percentile: 75
-
-## qalt
-
-## qama
-
-## qamt
-
-## qamw
-
-## qara
-
-## qarb
-
-## qard
-
-## qarn
-
-## qary
-
-## qasa
-
-## qasi
-
-## qasm
-
-## qasr
-
-## qasy
-
-## qata
-
-## qatl
-
-## qazi
-
-### telix
-
-percentile: 50
-
-## qbal
-
-## qbat
-
-## qbla
-
-## qblt
-
-## qbrh
-
-## qbrk
-
-## qbwl
-
-## qbyh
-
-## qdan
-
-## qdma
-
-## qdmi
-
-## qdmk
-
-## qdmt
-
-## qdmy
-
-## qdra
-
-## qdya
-
-## qdyb
-
-## qhry
-
-## qhwh
-
-## qibl
-
-## qibo
-
-## qibu
-
-### telix
-
-percentile: 62
-
-## qici
-
-## qide
-
-### telix
-
-percentile: 71
-
-## qidi
-
-### telix
-
-percentile: 71
-
-## qier
-
-## qifa
-
-### telix
-
-percentile: 65
-
-## qihe
-
-## qiju
-
-### telix
-
-percentile: 38
-
-## qika
-
-### telix
-
-percentile: 50
-
-## qike
-
-### telix
-
-percentile: 50
-
-## qila
-
-## qile
-
-## qimu
-
-## qine
-
-### telix
-
-percentile: 75
-
-## qinu
-
-### telix
-
-percentile: 71
-
-## qipa
-
-### telix
-
-percentile: 71
-
-## qipo
-
-## qipu
-
-### telix
-
-percentile: 62
-
-## qiqu
-
-### telix
-
-percentile: 38
-
-## qise
-
-## qisi
-
-### telix
-
-percentile: 75
-
-## qite
-
-## qiwu
-
-### telix
-
-percentile: 56
-
-## qiyi
-
-### telix
-
-percentile: 65
-
-## qkay
-
-### telix
-
-percentile: 15
-
-## qlbh
-
-## qlbt
-
-## qlby
-
-## qlha
-
-## qlhm
-
-## qlki
-
-## qllt
-
-## qlmy
-
-## qlna
-
-## qlqy
-
-## qlta
-
-## qlth
-
-## qltm
-
-## qlty
-
-## qlyl
-
-## qmai
-
-## qmna
-
-## qmra
-
-## qmti
-
-## qmtu
-
-## qmty
-
-## qmys
-
-## qnaa
-
-## qnay
-
-## qnds
-
-## qque
-
-## qraa
-
-## qrbh
-
-## qrbk
-
-## qrbt
-
-## qrda
-
-## qrra
-
-## qrrt
-
-## qrry
-
-## qrsh
-
-## qrwd
-
-## qrya
-
-## qryb
-
-## qsba
-
-## qsdt
-
-## qsma
-
-## qsmh
-
-## qsmi
-
-## qsmk
-
-## qssh
-
-## qssk
-
-## qsta
-
-## qstk
-
-## qswr
-
-## qsyr
-
-## qtal
-
-## qtan
-
-## qtar
-
-## qtha
-
-## qthr
-
-## qtlk
-
-## qtlt
-
-## qtlu
-
-## qtly
-
-## qtny
-
-## qtrh
-
-## qtth
-
-## qtyl
-
-## qual
-
-### telix
-
-percentile: 27
-
-## quat
-
-## qudi
-
-### telix
-
-percentile: 62
-
-## qudt
-
-## qudu
-
-## quee
-
-## quel
-
-### telix
-
-percentile: 27
-
-## quem
-
-### telix
-
-percentile: 22
-
-## quge
-
-### telix
-
-percentile: 62
-
-## quia
-
-## quid
-
-### telix
-
-percentile: 22
-
-## quie
-
-## quik
-
-### telix
-
-percentile: 15
-
-## quim
-
-### telix
-
-percentile: 22
-
-## quis
-
-### telix
-
-percentile: 37
-
-## quke
-
-### telix
-
-percentile: 39
-
-## qule
-
-### telix
-
-percentile: 71
-
-## quli
-
-## qult
-
-## qulu
-
-### telix
-
-percentile: 63
-
-## qumt
-
-## qumu
 
 ### telix
 
 percentile: 54
 
-## quoc
+## qali
 
 ### telix
 
-percentile: 22
+percentile: 85
 
-## quod
-
-### telix
-
-percentile: 22
-
-## quoi
+## qalt
 
 ### telix
 
-percentile: 7
+percentile: 65
 
-## quot
+## qama
+
+### telix
+
+percentile: 82
+
+## qamt
+
+### telix
+
+percentile: 59
+
+## qamw
+
+### telix
+
+percentile: 49
+
+## qara
+
+### telix
+
+percentile: 85
+
+## qarb
+
+### telix
+
+percentile: 59
+
+## qard
+
+### telix
+
+percentile: 59
+
+## qarn
+
+### telix
+
+percentile: 65
+
+## qary
+
+### telix
+
+percentile: 54
+
+## qasa
+
+### telix
+
+percentile: 85
+
+## qasi
+
+### telix
+
+percentile: 85
+
+## qasm
+
+### telix
+
+percentile: 59
+
+## qasr
+
+### telix
+
+percentile: 65
+
+## qasy
+
+### telix
+
+percentile: 54
+
+## qata
+
+### telix
+
+percentile: 85
+
+## qatl
+
+### telix
+
+percentile: 65
+
+## qazi
+
+### telix
+
+percentile: 68
+
+## qbal
+
+### telix
+
+percentile: 52
+
+## qbat
+
+### telix
+
+percentile: 52
+
+## qbla
 
 ### telix
 
 percentile: 27
 
-## qupi
-
-## quqi
+## qblt
 
 ### telix
 
-percentile: 39
+percentile: 15
 
-## qurb
-
-## quru
+## qbrh
 
 ### telix
 
-percentile: 63
+percentile: 8
 
-## qusu
+## qbrk
 
 ### telix
 
-percentile: 63
+percentile: 3
 
-## qutb
+## qbwl
+
+### telix
+
+percentile: 8
+
+## qbyh
+
+### telix
+
+percentile: 3
+
+## qdan
+
+### telix
+
+percentile: 52
+
+## qdma
+
+### telix
+
+percentile: 26
+
+## qdmi
+
+### telix
+
+percentile: 26
+
+## qdmk
+
+### telix
+
+percentile: 1
+
+## qdmt
+
+### telix
+
+percentile: 10
+
+## qdmy
+
+### telix
+
+percentile: 4
+
+## qdra
+
+### telix
+
+percentile: 27
+
+## qdya
+
+### telix
+
+percentile: 25
+
+## qdyb
+
+### telix
+
+percentile: 4
+
+## qhry
+
+### telix
+
+percentile: 5
+
+## qhwh
+
+### telix
+
+percentile: 2
+
+## qibl
+
+### telix
+
+percentile: 59
+
+## qibo
+
+### telix
+
+percentile: 82
+
+## qibu
+
+### telix
+
+percentile: 77
+
+## qici
+
+### telix
+
+percentile: 82
+
+## qide
+
+### telix
+
+percentile: 82
+
+## qidi
+
+### telix
+
+percentile: 82
+
+## qier
+
+### telix
+
+percentile: 57
+
+## qifa
+
+### telix
+
+percentile: 78
+
+## qihe
+
+### telix
+
+percentile: 78
+
+## qiju
+
+### telix
+
+percentile: 60
+
+## qika
+
+### telix
+
+percentile: 68
+
+## qike
+
+### telix
+
+percentile: 68
+
+## qila
+
+### telix
+
+percentile: 85
+
+## qile
+
+### telix
+
+percentile: 85
+
+## qimu
+
+### telix
+
+percentile: 77
+
+## qine
+
+### telix
+
+percentile: 85
+
+## qinu
+
+### telix
+
+percentile: 82
+
+## qipa
+
+### telix
+
+percentile: 82
+
+## qipo
+
+### telix
+
+percentile: 82
+
+## qipu
+
+### telix
+
+percentile: 77
+
+## qiqu
+
+### telix
+
+percentile: 60
+
+## qise
+
+### telix
+
+percentile: 85
+
+## qisi
+
+### telix
+
+percentile: 85
+
+## qite
+
+### telix
+
+percentile: 85
+
+## qiwu
+
+### telix
+
+percentile: 72
+
+## qiyi
+
+### telix
+
+percentile: 78
+
+## qkay
+
+### telix
+
+percentile: 42
+
+## qlbh
+
+### telix
+
+percentile: 8
+
+## qlbt
+
+### telix
+
+percentile: 15
+
+## qlby
+
+### telix
+
+percentile: 8
+
+## qlha
+
+### telix
+
+percentile: 26
+
+## qlhm
+
+### telix
+
+percentile: 8
+
+## qlki
+
+### telix
+
+percentile: 25
+
+## qllt
+
+### telix
+
+percentile: 4
+
+## qlmy
+
+### telix
+
+percentile: 8
+
+## qlna
 
 ### telix
 
 percentile: 29
 
-## quti
+## qlqy
+
+### telix
+
+percentile: 2
+
+## qlta
+
+### telix
+
+percentile: 29
+
+## qlth
+
+### telix
+
+percentile: 11
+
+## qltm
+
+### telix
+
+percentile: 15
+
+## qlty
+
+### telix
+
+percentile: 11
+
+## qlyl
+
+### telix
+
+percentile: 11
+
+## qmai
+
+### telix
+
+percentile: 38
+
+## qmna
+
+### telix
+
+percentile: 27
+
+## qmra
+
+### telix
+
+percentile: 27
+
+## qmti
+
+### telix
+
+percentile: 27
+
+## qmtu
+
+### telix
+
+percentile: 26
+
+## qmty
+
+### telix
+
+percentile: 8
+
+## qmys
+
+### telix
+
+percentile: 13
+
+## qnaa
+
+### telix
+
+percentile: 31
+
+## qnay
+
+### telix
+
+percentile: 48
+
+## qnds
+
+### telix
+
+percentile: 20
+
+## qque
+
+### telix
+
+percentile: 25
+
+## qraa
+
+### telix
+
+percentile: 31
+
+## qrbh
+
+### telix
+
+percentile: 8
+
+## qrbk
+
+### telix
+
+percentile: 3
+
+## qrbt
+
+### telix
+
+percentile: 15
+
+## qrda
+
+### telix
+
+percentile: 27
+
+## qrra
+
+### telix
+
+percentile: 24
+
+## qrrt
+
+### telix
+
+percentile: 4
+
+## qrry
+
+### telix
+
+percentile: 1
+
+## qrsh
+
+### telix
+
+percentile: 11
+
+## qrwd
+
+### telix
+
+percentile: 8
+
+## qrya
+
+### telix
+
+percentile: 26
+
+## qryb
+
+### telix
+
+percentile: 8
+
+## qsba
+
+### telix
+
+percentile: 27
+
+## qsdt
+
+### telix
+
+percentile: 15
+
+## qsma
+
+### telix
+
+percentile: 27
+
+## qsmh
+
+### telix
+
+percentile: 8
+
+## qsmi
+
+### telix
+
+percentile: 27
+
+## qsmk
+
+### telix
+
+percentile: 3
+
+## qssh
+
+### telix
+
+percentile: 1
+
+## qssk
+
+### telix
+
+percentile: 1
+
+## qsta
+
+### telix
+
+percentile: 29
+
+## qstk
+
+### telix
+
+percentile: 5
+
+## qswr
+
+### telix
+
+percentile: 11
+
+## qsyr
+
+### telix
+
+percentile: 11
+
+## qtal
+
+### telix
+
+percentile: 57
+
+## qtan
+
+### telix
+
+percentile: 57
+
+## qtar
+
+### telix
+
+percentile: 57
+
+## qtha
+
+### telix
+
+percentile: 26
+
+## qthr
+
+### telix
+
+percentile: 11
+
+## qtlk
+
+### telix
+
+percentile: 5
+
+## qtlt
+
+### telix
+
+percentile: 18
+
+## qtlu
+
+### telix
+
+percentile: 27
+
+## qtly
+
+### telix
+
+percentile: 11
+
+## qtny
+
+### telix
+
+percentile: 11
+
+## qtrh
+
+### telix
+
+percentile: 11
+
+## qtth
+
+### telix
+
+percentile: 1
+
+## qtyl
+
+### telix
+
+percentile: 11
+
+## qual
+
+### telix
+
+percentile: 52
+
+## quat
+
+### telix
+
+percentile: 52
+
+## qudi
+
+### telix
+
+percentile: 77
+
+## qudt
+
+### telix
+
+percentile: 53
+
+## qudu
 
 ### telix
 
 percentile: 71
 
+## quee
+
+### telix
+
+percentile: 25
+
+## quel
+
+### telix
+
+percentile: 52
+
+## quem
+
+### telix
+
+percentile: 47
+
+## quge
+
+### telix
+
+percentile: 77
+
+## quia
+
+### telix
+
+percentile: 33
+
+## quid
+
+### telix
+
+percentile: 47
+
+## quie
+
+### telix
+
+percentile: 33
+
+## quik
+
+### telix
+
+percentile: 42
+
+## quim
+
+### telix
+
+percentile: 47
+
+## quis
+
+### telix
+
+percentile: 59
+
+## quke
+
+### telix
+
+percentile: 60
+
+## qule
+
+### telix
+
+percentile: 82
+
+## quli
+
+### telix
+
+percentile: 82
+
+## qult
+
+### telix
+
+percentile: 59
+
+## qulu
+
+### telix
+
+percentile: 77
+
+## qumt
+
+### telix
+
+percentile: 53
+
+## qumu
+
+### telix
+
+percentile: 71
+
+## quoc
+
+### telix
+
+percentile: 47
+
+## quod
+
+### telix
+
+percentile: 47
+
+## quoi
+
+### telix
+
+percentile: 33
+
+## quot
+
+### telix
+
+percentile: 52
+
+## qupi
+
+### telix
+
+percentile: 77
+
+## quqi
+
+### telix
+
+percentile: 60
+
+## qurb
+
+### telix
+
+percentile: 53
+
+## quru
+
+### telix
+
+percentile: 77
+
+## qusu
+
+### telix
+
+percentile: 77
+
+## qutb
+
+### telix
+
+percentile: 53
+
+## quti
+
+### telix
+
+percentile: 82
+
 ## qutl
 
+### telix
+
+percentile: 59
+
 ## qutt
+
+### telix
+
+percentile: 43
 
 ## quxi
 
 ### telix
 
-percentile: 39
+percentile: 60
 
 ## qwaa
 
+### telix
+
+percentile: 28
+
 ## qwah
+
+### telix
+
+percentile: 43
 
 ## qwat
 
+### telix
+
+percentile: 48
+
 ## qwba
+
+### telix
+
+percentile: 25
 
 ## qwlh
 
+### telix
+
+percentile: 5
+
 ## qwlk
+
+### telix
+
+percentile: 2
 
 ## qwlt
 
+### telix
+
+percentile: 11
+
 ## qwmy
+
+### telix
+
+percentile: 3
 
 ## qwtk
 
+### telix
+
+percentile: 2
+
 ## qwya
+
+### telix
+
+percentile: 25
 
 ## qydh
 
+### telix
+
+percentile: 3
+
 ## qydt
 
+### telix
+
+percentile: 8
+
 ## qydy
+
+### telix
+
+percentile: 3

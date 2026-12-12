@@ -2,1258 +2,2051 @@
 
 ## fabu
 
+### telix
+
+percentile: 83
+
 ## faci
+
+### telix
+
+percentile: 87
 
 ## fado
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## fads
 
 ### telix
 
-percentile: 64
+percentile: 77
 
 ## faer
 
 ### telix
 
-percentile: 51
+percentile: 68
 
 ## faes
+
+### telix
+
+percentile: 76
 
 ## faff
 
 ### telix
 
-percentile: 16
+percentile: 42
 
 ## fafu
+
+### telix
+
+percentile: 81
 
 ## fahy
 
 ### telix
 
-percentile: 30
+percentile: 53
 
 ## faii
 
 ### telix
 
-percentile: 5
+percentile: 30
 
 ## faik
 
 ### telix
 
-percentile: 22
+percentile: 48
 
 ## fail
+
+### telix
+
+percentile: 98
+meaning: Thất bại; trượt
 
 ## fain
 
 ### telix
 
-percentile: 51
+percentile: 68
 
 ## fais
 
 ### telix
 
-percentile: 61
+percentile: 76
 
 ## faja
 
+### telix
+
+percentile: 77
+
 ## faji
+
+### telix
+
+percentile: 77
 
 ## fajl
 
+### telix
+
+percentile: 53
+
 ## faks
 
+### telix
+
+percentile: 61
+
 ## fale
+
+### telix
+
+percentile: 90
 
 ## fali
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## falk
 
 ### telix
 
-percentile: 30
+percentile: 53
 
 ## falz
+
+### telix
+
+percentile: 53
 
 ## fane
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## fanj
+
+### telix
+
+percentile: 53
 
 ## fano
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## fanu
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## faqt
+
+### telix
+
+percentile: 53
 
 ## farc
 
 ### telix
 
-percentile: 53
+percentile: 70
 
 ## fare
+
+### telix
+
+percentile: 98
+meaning: Giá vé, cước phí
 
 ## farr
 
 ### telix
 
-percentile: 29
+percentile: 53
 
 ## farw
+
+### telix
+
+percentile: 64
 
 ## fash
 
 ### telix
 
-percentile: 44
+percentile: 64
 
 ## fasl
+
+### telix
+
+percentile: 76
 
 ## faso
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## fasq
-
-## fass
-
-## fath
-
-### telix
-
-percentile: 44
-
-## fati
-
-### telix
-
-percentile: 83
-
-## fats
-
-### telix
-
-percentile: 72
-
-## fatt
-
-### telix
-
-percentile: 29
-
-## fauj
-
-### telix
-
-percentile: 18
-
-## faul
-
-## faun
-
-### telix
-
-percentile: 39
-
-## faut
-
-### telix
-
-percentile: 39
-
-## faux
-
-### telix
-
-percentile: 18
-
-## fawd
-
-## fawz
-
-### telix
-
-percentile: 20
-
-## fayd
-
-## fayr
-
-## fazi
-
-### telix
-
-percentile: 64
-
-## fdla
-
-## fdle
-
-### telix
-
-percentile: 5
-
-## fdlk
-
-## fdlt
-
-## fdna
-
-## feas
-
-## feck
-
-### telix
-
-percentile: 24
-
-## feda
-
-### telix
-
-percentile: 78
-
-## feds
-
-### telix
-
-percentile: 64
-
-## feeb
-
-### telix
-
-percentile: 18
-
-## fees
-
-## feie
-
-### telix
-
-percentile: 10
-
-## fela
-
-### telix
-
-percentile: 83
-
-## feld
 
 ### telix
 
 percentile: 53
 
+## fass
+
+### telix
+
+percentile: 60
+
+## fath
+
+### telix
+
+percentile: 64
+
+## fati
+
+### telix
+
+percentile: 90
+
+## fats
+
+### telix
+
+percentile: 83
+
+## fatt
+
+### telix
+
+percentile: 53
+
+## fauj
+
+### telix
+
+percentile: 44
+
+## faul
+
+### telix
+
+percentile: 61
+
+## faun
+
+### telix
+
+percentile: 61
+
+## faut
+
+### telix
+
+percentile: 61
+
+## faux
+
+### telix
+
+percentile: 44
+
+## fawd
+
+### telix
+
+percentile: 58
+
+## fawz
+
+### telix
+
+percentile: 46
+
+## fayd
+
+### telix
+
+percentile: 58
+
+## fayr
+
+### telix
+
+percentile: 64
+
+## fazi
+
+### telix
+
+percentile: 77
+
+## fdla
+
+### telix
+
+percentile: 30
+
+## fdle
+
+### telix
+
+percentile: 30
+
+## fdlk
+
+### telix
+
+percentile: 7
+
+## fdlt
+
+### telix
+
+percentile: 20
+
+## fdna
+
+### telix
+
+percentile: 30
+
+## feas
+
+### telix
+
+percentile: 76
+
+## feck
+
+### telix
+
+percentile: 49
+
+## feda
+
+### telix
+
+percentile: 87
+
+## feds
+
+### telix
+
+percentile: 78
+
+## feeb
+
+### telix
+
+percentile: 44
+
+## fees
+
+### telix
+
+percentile: 98
+meaning: Phí, lệ phí (số nhiều)
+
+## feie
+
+### telix
+
+percentile: 38
+
+## fela
+
+### telix
+
+percentile: 90
+
+## feld
+
+### telix
+
+percentile: 70
+
 ## fell
 
 ### telix
 
-percentile: 91
+percentile: 95
 meaning: Đã ngã; đốn hạ
 
 ## felt
 
 ### telix
 
-percentile: 96
+percentile: 98
 meaning: Đã cảm thấy; nỉ
 
 ## fely
 
 ### telix
 
-percentile: 44
+percentile: 64
 
 ## fene
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## fenr
 
 ### telix
 
-percentile: 61
+percentile: 76
 
 ## fens
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## feor
 
 ### telix
 
-percentile: 51
+percentile: 68
 
 ## feos
+
+### telix
+
+percentile: 76
 
 ## ferd
 
 ### telix
 
-percentile: 53
+percentile: 70
 
 ## fere
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## fess
 
 ### telix
 
-percentile: 38
+percentile: 60
 
 ## feta
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## fete
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## feto
 
+### telix
+
+percentile: 90
+
 ## feud
+
+### telix
+
+percentile: 54
 
 ## feyd
 
 ### telix
 
-percentile: 36
+percentile: 58
 
 ## ffor
 
 ### telix
 
-percentile: 16
+percentile: 43
 
 ## fhla
 
+### telix
+
+percentile: 29
+
 ## fhma
+
+### telix
+
+percentile: 27
 
 ## fhmt
 
+### telix
+
+percentile: 14
+
 ## fhsa
+
+### telix
+
+percentile: 29
 
 ## fhsb
 
+### telix
+
+percentile: 14
+
 ## fhsh
-
-## fhum
-
-## fhya
-
-## fhyn
-
-## fiaa
-
-## fian
-
-## fiar
-
-## fias
-
-## fibs
-
-### telix
-
-percentile: 64
-
-## fief
-
-### telix
-
-percentile: 33
-
-## fien
-
-## fies
-
-## fife
-
-### telix
-
-percentile: 74
-
-## figg
-
-### telix
-
-percentile: 18
-
-## fihi
-
-## fiin
-
-## fiit
-
-### telix
-
-percentile: 21
-
-## fija
-
-## fije
-
-## fijo
-
-## fill
-
-## fils
-
-### telix
-
-percentile: 72
-
-## fima
-
-### telix
-
-percentile: 78
-
-## fira
-
-### telix
-
-percentile: 83
-
-## firm
-
-## fisa
-
-### telix
-
-percentile: 83
-
-## fite
-
-### telix
-
-percentile: 83
-
-## fiti
-
-### telix
-
-percentile: 83
-
-## fits
-
-### telix
-
-percentile: 96
-meaning: Vừa vặn; cơn co giật
-
-## fixe
-
-## fiyi
-
-## fiyo
-
-### telix
-
-percentile: 74
-
-## fiza
-
-### telix
-
-percentile: 64
-
-## fjaa
-
-## fjmy
-
-## fjra
-
-## fkhm
-
-## fknt
-
-## fkra
-
-## fkrh
-
-## fkrk
-
-## fkrt
-
-## fkry
-
-## fkwa
-
-## fkyf
-
-## flak
-
-### telix
-
-percentile: 22
-
-## flam
-
-### telix
-
-percentile: 39
-
-## flav
-
-### telix
-
-percentile: 33
-
-## flaw
-
-## flay
-
-### telix
-
-percentile: 33
-
-## fldy
-
-## flea
-
-## fled
-
-### telix
-
-percentile: 39
-
-## flee
-
-### telix
-
-percentile: 8
-
-## fleg
-
-### telix
-
-percentile: 39
-
-## flem
-
-### telix
-
-percentile: 39
-
-## fleo
-
-## flew
-
-### telix
-
-percentile: 33
-
-## flha
-
-## flik
-
-### telix
-
-percentile: 22
-
-## flim
-
-### telix
-
-percentile: 40
-
-## flir
-
-### telix
-
-percentile: 51
-
-## flit
-
-### telix
-
-percentile: 51
-
-## flki
-
-## flky
-
-## flmk
-
-## flmy
-
-## flnr
-
-## flnt
-
-## floe
-
-### telix
-
-percentile: 13
-
-## flom
-
-## floy
-
-### telix
-
-percentile: 33
-
-## flqd
-
-## flth
-
-## flti
-
-## fltk
-
-## fltm
-
-## fltr
-
-## fltu
-
-## flty
-
-## flub
-
-## flue
-
-### telix
-
-percentile: 12
-
-## flwa
-
-## flws
-
-## flyb
-
-## flyh
-
-## flys
-
-## fman
-
-## fmka
-
-## fmki
-
-## fmri
-
-### telix
-
-percentile: 6
-
-## fmta
-
-## fnan
-
-## fnom
-
-### telix
-
-percentile: 40
-
-## fobs
-
-### telix
-
-percentile: 64
-
-## foch
-
-### telix
-
-percentile: 36
-
-## foco
-
-## foes
-
-### telix
-
-percentile: 61
-
-## fogg
-
-### telix
-
-percentile: 18
-
-## fogs
-
-### telix
-
-percentile: 64
-
-## fogy
-
-### telix
-
-percentile: 36
-
-## foie
 
 ### telix
 
 percentile: 10
 
-## foil
+## fhum
 
 ### telix
 
-percentile: 51
+percentile: 47
 
-## fois
+## fhya
+
+### telix
+
+percentile: 26
+
+## fhyn
+
+### telix
+
+percentile: 10
+
+## fiaa
+
+### telix
+
+percentile: 30
+
+## fian
+
+### telix
+
+percentile: 69
+
+## fiar
+
+### telix
+
+percentile: 69
+
+## fias
+
+### telix
+
+percentile: 76
+
+## fibs
+
+### telix
+
+percentile: 78
+
+## fief
+
+### telix
+
+percentile: 56
+
+## fien
+
+### telix
+
+percentile: 69
+
+## fies
+
+### telix
+
+percentile: 76
+
+## fife
+
+### telix
+
+percentile: 84
+
+## figg
+
+### telix
+
+percentile: 44
+
+## fihi
+
+### telix
+
+percentile: 84
+
+## fiin
+
+### telix
+
+percentile: 47
+
+## fiit
+
+### telix
+
+percentile: 47
+
+## fija
+
+### telix
+
+percentile: 78
+
+## fije
+
+### telix
+
+percentile: 78
+
+## fijo
+
+### telix
+
+percentile: 78
+
+## fill
+
+### telix
+
+percentile: 98
+meaning: Lấp đầy, điền vào
+
+## fils
+
+### telix
+
+percentile: 83
+
+## fima
+
+### telix
+
+percentile: 87
+
+## fira
+
+### telix
+
+percentile: 90
+
+## firm
+
+### telix
+
+percentile: 99
+meaning: Công ty, hãng; vững chắc
+
+## fisa
+
+### telix
+
+percentile: 90
+
+## fite
+
+### telix
+
+percentile: 90
+
+## fiti
+
+### telix
+
+percentile: 90
+
+## fits
+
+### telix
+
+percentile: 98
+meaning: Vừa vặn; cơn co giật
+
+## fixe
+
+### telix
+
+percentile: 78
+
+## fiyi
+
+### telix
+
+percentile: 84
+
+## fiyo
+
+### telix
+
+percentile: 84
+
+## fiza
+
+### telix
+
+percentile: 78
+
+## fjaa
+
+### telix
+
+percentile: 28
+
+## fjmy
+
+### telix
+
+percentile: 2
+
+## fjra
+
+### telix
+
+percentile: 26
+
+## fkhm
+
+### telix
+
+percentile: 2
+
+## fknt
+
+### telix
+
+percentile: 10
+
+## fkra
+
+### telix
+
+percentile: 26
+
+## fkrh
+
+### telix
+
+percentile: 4
+
+## fkrk
+
+### telix
+
+percentile: 1
+
+## fkrt
+
+### telix
+
+percentile: 10
+
+## fkry
+
+### telix
+
+percentile: 4
+
+## fkwa
+
+### telix
+
+percentile: 25
+
+## fkyf
+
+### telix
+
+percentile: 1
+
+## flak
+
+### telix
+
+percentile: 48
+
+## flam
 
 ### telix
 
 percentile: 61
 
-## foix
+## flav
+
+### telix
+
+percentile: 56
+
+## flaw
+
+### telix
+
+percentile: 56
+
+## flay
+
+### telix
+
+percentile: 56
+
+## fldy
+
+### telix
+
+percentile: 14
+
+## flea
+
+### telix
+
+percentile: 40
+
+## fled
+
+### telix
+
+percentile: 61
+
+## flee
+
+### telix
+
+percentile: 36
+
+## fleg
+
+### telix
+
+percentile: 61
+
+## flem
+
+### telix
+
+percentile: 61
+
+## fleo
+
+### telix
+
+percentile: 40
+
+## flew
+
+### telix
+
+percentile: 56
+
+## flha
+
+### telix
+
+percentile: 29
+
+## flik
+
+### telix
+
+percentile: 48
+
+## flim
+
+### telix
+
+percentile: 61
+
+## flir
+
+### telix
+
+percentile: 69
+
+## flit
+
+### telix
+
+percentile: 69
+
+## flki
+
+### telix
+
+percentile: 26
+
+## flky
+
+### telix
+
+percentile: 4
+
+## flmk
+
+### telix
+
+percentile: 7
+
+## flmy
+
+### telix
+
+percentile: 14
+
+## flnr
 
 ### telix
 
 percentile: 22
 
+## flnt
+
+### telix
+
+percentile: 22
+
+## floe
+
+### telix
+
+percentile: 40
+
+## flom
+
+### telix
+
+percentile: 61
+
+## floy
+
+### telix
+
+percentile: 56
+
+## flqd
+
+### telix
+
+percentile: 7
+
+## flth
+
+### telix
+
+percentile: 17
+
+## flti
+
+### telix
+
+percentile: 33
+
+## fltk
+
+### telix
+
+percentile: 10
+
+## fltm
+
+### telix
+
+percentile: 20
+
+## fltr
+
+### telix
+
+percentile: 22
+
+## fltu
+
+### telix
+
+percentile: 30
+
+## flty
+
+### telix
+
+percentile: 17
+
+## flub
+
+### telix
+
+percentile: 54
+
+## flue
+
+### telix
+
+percentile: 40
+
+## flwa
+
+### telix
+
+percentile: 29
+
+## flws
+
+### telix
+
+percentile: 22
+
+## flyb
+
+### telix
+
+percentile: 14
+
+## flyh
+
+### telix
+
+percentile: 10
+
+## flys
+
+### telix
+
+percentile: 22
+
+## fman
+
+### telix
+
+percentile: 61
+
+## fmka
+
+### telix
+
+percentile: 25
+
+## fmki
+
+### telix
+
+percentile: 25
+
+## fmri
+
+### telix
+
+percentile: 30
+
+## fmta
+
+### telix
+
+percentile: 30
+
+## fnan
+
+### telix
+
+percentile: 69
+
+## fnom
+
+### telix
+
+percentile: 61
+
+## fobs
+
+### telix
+
+percentile: 78
+
+## foch
+
+### telix
+
+percentile: 58
+
+## foco
+
+### telix
+
+percentile: 87
+
+## foes
+
+### telix
+
+percentile: 76
+
+## fogg
+
+### telix
+
+percentile: 44
+
+## fogs
+
+### telix
+
+percentile: 78
+
+## fogy
+
+### telix
+
+percentile: 58
+
+## foie
+
+### telix
+
+percentile: 38
+
+## foil
+
+### telix
+
+percentile: 69
+
+## fois
+
+### telix
+
+percentile: 76
+
+## foix
+
+### telix
+
+percentile: 48
+
 ## foja
+
+### telix
+
+percentile: 78
 
 ## folk
 
 ### telix
 
-percentile: 94
+percentile: 97
 meaning: Dân gian; mọi người
 
 ## foma
 
 ### telix
 
-percentile: 78
+percentile: 87
 
 ## fono
+
+### telix
+
+percentile: 90
 
 ## fonz
 
 ### telix
 
-percentile: 30
+percentile: 53
 
 ## foom
 
 ### telix
 
-percentile: 18
+percentile: 44
 
 ## foop
 
 ### telix
 
-percentile: 18
+percentile: 44
 
 ## foor
 
+### telix
+
+percentile: 47
+
 ## fops
+
+### telix
+
+percentile: 78
 
 ## fors
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## fosa
 
+### telix
+
+percentile: 90
+
 ## foso
+
+### telix
+
+percentile: 90
 
 ## foti
 
 ### telix
 
-percentile: 83
+percentile: 90
 
 ## foto
 
 ### telix
 
-percentile: 97
+percentile: 98
 meaning: Ảnh (photo, cách viết quốc tế)
 
 ## foul
 
 ### telix
 
-percentile: 90
+percentile: 94
 meaning: Phạm lỗi; hôi, bẩn
 
 ## fous
 
 ### telix
 
-percentile: 53
+percentile: 70
 
 ## fowl
 
 ### telix
 
-percentile: 44
+percentile: 64
 
 ## fqaa
 
+### telix
+
+percentile: 28
+
 ## fqam
+
+### telix
+
+percentile: 44
 
 ## fqat
 
+### telix
+
+percentile: 48
+
 ## fqbl
+
+### telix
+
+percentile: 7
 
 ## fqdt
 
+### telix
+
+percentile: 7
+
 ## fqmt
+
+### telix
+
+percentile: 7
 
 ## fqry
 
+### telix
+
+percentile: 4
+
 ## frac
-
-## frae
-
-## frag
-
-### telix
-
-percentile: 40
-
-## frak
-
-### telix
-
-percentile: 22
-
-## fras
 
 ### telix
 
 percentile: 61
 
+## frae
+
+### telix
+
+percentile: 40
+
+## frag
+
+### telix
+
+percentile: 61
+
+## frak
+
+### telix
+
+percentile: 48
+
+## fras
+
+### telix
+
+percentile: 76
+
 ## frdt
 
+### telix
+
+percentile: 20
+
 ## frdy
+
+### telix
+
+percentile: 14
 
 ## frei
 
 ### telix
 
-percentile: 13
+percentile: 40
 
 ## frej
 
 ### telix
 
-percentile: 23
+percentile: 48
 
 ## frig
 
 ### telix
 
-percentile: 40
+percentile: 61
 
 ## frik
 
 ### telix
 
-percentile: 23
+percentile: 48
 
 ## frip
 
 ### telix
 
-percentile: 40
+percentile: 61
 
 ## friz
 
 ### telix
 
-percentile: 23
+percentile: 48
 
 ## frol
 
 ### telix
 
-percentile: 51
+percentile: 69
 
 ## fron
 
 ### telix
 
-percentile: 51
+percentile: 69
 
 ## frou
 
 ### telix
 
-percentile: 12
+percentile: 40
 
 ## froy
 
 ### telix
 
-percentile: 33
+percentile: 56
 
 ## frrt
 
+### telix
+
+percentile: 9
+
 ## frsa
 
+### telix
+
+percentile: 33
+
 ## frsh
+
+### telix
+
+percentile: 17
 
 ## frst
 
 ### telix
 
-percentile: 3
+percentile: 22
 
 ## frum
 
 ### telix
 
-percentile: 31
+percentile: 54
 
 ## frwa
 
+### telix
+
+percentile: 29
+
 ## frwm
 
+### telix
+
+percentile: 14
+
 ## fryd
+
+### telix
+
+percentile: 14
 
 ## frye
 
 ### telix
 
-percentile: 5
+percentile: 29
 
 ## fryk
 
+### telix
+
+percentile: 4
+
 ## fryq
 
+### telix
+
+percentile: 4
+
 ## fryt
+
+### telix
+
+percentile: 17
 
 ## fscx
 
 ### telix
 
-percentile: 1
+percentile: 7
 
 ## fscy
 
 ### telix
 
-percentile: 2
+percentile: 14
 
 ## fshl
 
+### telix
+
+percentile: 17
+
 ## fslh
+
+### telix
+
+percentile: 17
 
 ## fslt
 
+### telix
+
+percentile: 22
+
 ## fsrt
 
+### telix
+
+percentile: 22
+
 ## ftaa
-
-## ftah
-
-## fter
-
-### telix
-
-percentile: 51
-
-## ftha
-
-## ftht
-
-## ftna
-
-## ftra
-
-## ftry
-
-## ftsh
-
-## fuad
-
-### telix
-
-percentile: 31
-
-## fuai
-
-## fuat
-
-### telix
-
-percentile: 40
-
-## fudd
-
-### telix
-
-percentile: 16
-
-## fudu
-
-## fuen
-
-## fuer
-
-### telix
-
-percentile: 40
-
-## fufa
-
-### telix
-
-percentile: 69
-
-## fuff
-
-## fugo
-
-## fuko
-
-### telix
-
-percentile: 55
-
-## fula
-
-### telix
-
-percentile: 78
-
-## fuld
-
-### telix
-
-percentile: 43
-
-## fume
-
-### telix
-
-percentile: 73
-
-## fump
-
-## funf
 
 ### telix
 
 percentile: 36
 
-## funt
+## ftah
 
 ### telix
 
-percentile: 53
+percentile: 56
 
-## furi
-
-### telix
-
-percentile: 78
-
-## furl
-
-## furs
-
-### telix
-
-percentile: 64
-
-## fusa
-
-### telix
-
-percentile: 78
-
-## fusi
-
-## fuss
-
-### telix
-
-percentile: 30
-
-## futi
-
-### telix
-
-percentile: 78
-
-## futz
-
-## fuun
-
-### telix
-
-percentile: 16
-
-## fuxu
-
-## fuye
-
-## fuyi
+## fter
 
 ### telix
 
 percentile: 69
 
+## ftha
+
+### telix
+
+percentile: 29
+
+## ftht
+
+### telix
+
+percentile: 17
+
+## ftna
+
+### telix
+
+percentile: 33
+
+## ftra
+
+### telix
+
+percentile: 33
+
+## ftry
+
+### telix
+
+percentile: 17
+
+## ftsh
+
+### telix
+
+percentile: 18
+
+## fuad
+
+### telix
+
+percentile: 54
+
+## fuai
+
+### telix
+
+percentile: 36
+
+## fuat
+
+### telix
+
+percentile: 61
+
+## fudd
+
+### telix
+
+percentile: 43
+
+## fudu
+
+### telix
+
+percentile: 79
+
+## fuen
+
+### telix
+
+percentile: 61
+
+## fuer
+
+### telix
+
+percentile: 61
+
+## fufa
+
+### telix
+
+percentile: 81
+
+## fuff
+
+### telix
+
+percentile: 42
+
+## fugo
+
+### telix
+
+percentile: 83
+
+## fuko
+
+### telix
+
+percentile: 72
+
+## fula
+
+### telix
+
+percentile: 87
+
+## fuld
+
+### telix
+
+percentile: 63
+
+## fume
+
+### telix
+
+percentile: 83
+
+## fump
+
+### telix
+
+percentile: 56
+
+## funf
+
+### telix
+
+percentile: 58
+
+## funt
+
+### telix
+
+percentile: 70
+
+## furi
+
+### telix
+
+percentile: 87
+
+## furl
+
+### telix
+
+percentile: 70
+
+## furs
+
+### telix
+
+percentile: 78
+
+## fusa
+
+### telix
+
+percentile: 87
+
+## fusi
+
+### telix
+
+percentile: 87
+
+## fuss
+
+### telix
+
+percentile: 53
+
+## futi
+
+### telix
+
+percentile: 87
+
+## futz
+
+### telix
+
+percentile: 49
+
+## fuun
+
+### telix
+
+percentile: 43
+
+## fuxu
+
+### telix
+
+percentile: 64
+
+## fuye
+
+### telix
+
+percentile: 81
+
+## fuyi
+
+### telix
+
+percentile: 81
+
 ## fuzu
 
 ### telix
 
-percentile: 44
+percentile: 64
 
 ## fwaa
 
+### telix
+
+percentile: 31
+
 ## fwda
+
+### telix
+
+percentile: 27
 
 ## fwdw
 
+### telix
+
+percentile: 7
+
 ## fwha
+
+### telix
+
+percentile: 26
 
 ## fwks
 
+### telix
+
+percentile: 9
+
 ## fwlk
+
+### telix
+
+percentile: 4
 
 ## fwly
 
+### telix
+
+percentile: 10
+
 ## fwnj
+
+### telix
+
+percentile: 4
 
 ## fwqa
 
+### telix
+
+percentile: 25
+
 ## fwra
+
+### telix
+
+percentile: 29
 
 ## fwrd
 
+### telix
+
+percentile: 14
+
 ## fwrs
+
+### telix
+
+percentile: 22
 
 ## fwry
 
+### telix
+
+percentile: 10
+
 ## fwth
+
+### telix
+
+percentile: 10
 
 ## fwyb
 
+### telix
+
+percentile: 7
+
 ## fwyt
+
+### telix
+
+percentile: 10
 
 ## fwzh
 
+### telix
+
+percentile: 1
+
 ## fwzy
+
+### telix
+
+percentile: 1
 
 ## fyat
 
+### telix
+
+percentile: 56
+
 ## fybs
+
+### telix
+
+percentile: 19
 
 ## fyby
 
+### telix
+
+percentile: 7
+
 ## fybz
-
-## fydl
-
-## fydw
-
-## fyha
-
-## fyhi
-
-## fyhm
-
-## fyja
-
-## fyjb
-
-## fyka
-
-## fyks
-
-## fykw
-
-## fyky
-
-## fyld
-
-## fylm
-
-## fylq
-
-## fylw
-
-## fyma
-
-## fynd
 
 ### telix
 
 percentile: 2
 
+## fydl
+
+### telix
+
+percentile: 14
+
+## fydw
+
+### telix
+
+percentile: 7
+
+## fyha
+
+### telix
+
+percentile: 26
+
+## fyhi
+
+### telix
+
+percentile: 26
+
+## fyhm
+
+### telix
+
+percentile: 7
+
+## fyja
+
+### telix
+
+percentile: 25
+
+## fyjb
+
+### telix
+
+percentile: 2
+
+## fyka
+
+### telix
+
+percentile: 25
+
+## fyks
+
+### telix
+
+percentile: 9
+
+## fykw
+
+### telix
+
+percentile: 1
+
+## fyky
+
+### telix
+
+percentile: 1
+
+## fyld
+
+### telix
+
+percentile: 14
+
+## fylm
+
+### telix
+
+percentile: 14
+
+## fylq
+
+### telix
+
+percentile: 4
+
+## fylw
+
+### telix
+
+percentile: 10
+
+## fyma
+
+### telix
+
+percentile: 27
+
+## fynd
+
+### telix
+
+percentile: 14
+
 ## fyne
 
 ### telix
 
-percentile: 5
+percentile: 29
 
 ## fynn
 
+### telix
+
+percentile: 3
+
 ## fyns
+
+### telix
+
+percentile: 22
 
 ## fyny
 
+### telix
+
+percentile: 10
+
 ## fysn
+
+### telix
+
+percentile: 18
 
 ## fyta
 
+### telix
+
+percentile: 29
+
 ## fyth
+
+### telix
+
+percentile: 10
 
 ## fyza
 
+### telix
+
+percentile: 25
+
 ## fzan
+
+### telix
+
+percentile: 48
 
 ## fzty
 
+### telix
+
+percentile: 4
+
 ## fzya
 
+### telix
+
+percentile: 25
+
 ## fzyu
+
+### telix
+
+percentile: 24

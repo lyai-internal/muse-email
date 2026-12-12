@@ -2,371 +2,467 @@
 
 ## vaah
 
+### telix
+
+percentile: 43
+
 ## vade
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## vagn
 
 ### telix
 
-percentile: 55
+percentile: 71
 
 ## vaho
+
+### telix
+
+percentile: 86
 
 ## vain
 
 ### telix
 
-percentile: 52
+percentile: 70
 
 ## vamo
+
+### telix
+
+percentile: 88
 
 ## vamp
 
 ### telix
 
-percentile: 44
+percentile: 64
 
 ## vanc
 
 ### telix
 
-percentile: 55
+percentile: 71
 
 ## vano
+
+### telix
+
+percentile: 91
 
 ## varg
 
 ### telix
 
-percentile: 55
+percentile: 71
 
 ## vart
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## vary
 
 ### telix
 
-percentile: 95
+percentile: 98
 meaning: Thay đổi, biến thiên
 
 ## vase
+
+### telix
+
+percentile: 91
 
 ## vasi
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## vato
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## vats
 
 ### telix
 
-percentile: 72
+percentile: 83
 
 ## vaux
 
 ### telix
 
-percentile: 19
+percentile: 45
 
 ## vaya
 
 ### telix
 
-percentile: 76
+percentile: 86
 
 ## vayu
 
 ### telix
 
-percentile: 72
+percentile: 82
 
 ## vcds
 
 ### telix
 
-percentile: 3
+percentile: 22
 
 ## vcrs
 
 ### telix
 
-percentile: 3
+percentile: 24
 
 ## vday
 
 ### telix
 
-percentile: 28
+percentile: 52
 
 ## veal
 
+### telix
+
+percentile: 70
+
 ## vean
 
+### telix
+
+percentile: 70
+
 ## veas
+
+### telix
+
+percentile: 77
 
 ## veau
 
 ### telix
 
-percentile: 9
+percentile: 37
 
 ## veck
 
 ### telix
 
-percentile: 24
+percentile: 49
 
 ## vedi
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## vedo
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## veen
 
 ### telix
 
-percentile: 22
+percentile: 47
 
 ## veep
 
 ### telix
 
-percentile: 18
+percentile: 44
 
 ## veev
 
 ### telix
 
-percentile: 16
+percentile: 43
 
 ## veha
 
 ### telix
 
-percentile: 76
+percentile: 86
 
 ## veia
 
+### telix
+
+percentile: 38
+
 ## veis
+
+### telix
+
+percentile: 77
 
 ## veld
 
 ### telix
 
-percentile: 55
+percentile: 71
 
 ## vele
+
+### telix
+
+percentile: 91
 
 ## velu
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## vely
 
 ### telix
 
-percentile: 46
+percentile: 66
 
 ## veme
+
+### telix
+
+percentile: 88
 
 ## veno
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## vent
+
+### telix
+
+percentile: 77
 
 ## venu
 
 ### telix
 
-percentile: 79
+percentile: 88
 
 ## verb
 
 ### telix
 
-percentile: 55
+percentile: 71
 
 ## vert
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## verv
 
 ### telix
 
-percentile: 46
+percentile: 66
 
 ## veta
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## vete
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## vety
 
 ### telix
 
-percentile: 46
+percentile: 66
 
 ## veum
 
 ### telix
 
-percentile: 32
+percentile: 55
 
 ## veut
+
+### telix
+
+percentile: 62
 
 ## veux
 
 ### telix
 
-percentile: 19
+percentile: 45
 
 ## vfib
 
 ### telix
 
-percentile: 28
+percentile: 52
 
 ## vger
 
+### telix
+
+percentile: 62
+
 ## vghs
+
+### telix
+
+percentile: 20
 
 ## vhat
 
 ### telix
 
-percentile: 35
+percentile: 58
 
 ## vial
 
 ### telix
 
-percentile: 52
+percentile: 70
 
 ## vias
+
+### telix
+
+percentile: 77
 
 ## vibs
 
 ### telix
 
-percentile: 65
+percentile: 78
 
 ## vici
 
 ### telix
 
-percentile: 80
+percentile: 88
 
 ## vicp
+
+### telix
+
+percentile: 64
 
 ## vide
 
 ### telix
 
-percentile: 80
+percentile: 88
 
 ## vidi
 
 ### telix
 
-percentile: 80
+percentile: 88
 
 ## vido
+
+### telix
+
+percentile: 88
 
 ## vids
 
 ### telix
 
-percentile: 93
+percentile: 97
 meaning: Video (viết tắt, số nhiều)
 
 ## vier
 
 ### telix
 
-percentile: 52
+percentile: 70
 
 ## viga
+
+### telix
+
+percentile: 88
 
 ## vigo
 
 ### telix
 
-percentile: 80
+percentile: 88
 
 ## viim
+
+### telix
+
+percentile: 44
 
 ## viju
 
 ### telix
 
-percentile: 56
+percentile: 72
 
 ## vile
+
+### telix
+
+percentile: 91
 
 ## vimy
 
 ### telix
 
-percentile: 37
+percentile: 59
 
 ## viro
+
+### telix
+
+percentile: 91
 
 ## vite
 
 ### telix
 
-percentile: 84
+percentile: 91
 
 ## vith
 
 ### telix
 
-percentile: 46
+percentile: 66
 
 ## vive
 
 ### telix
 
-percentile: 76
+percentile: 86
 
 ## vivr
+
+### telix
+
+percentile: 66
 
 ## vlll
 
@@ -378,152 +474,208 @@ percentile: 0
 
 ### telix
 
-percentile: 3
+percentile: 24
 
 ## voce
 
 ### telix
 
-percentile: 80
+percentile: 88
 
 ## voda
+
+### telix
+
+percentile: 88
 
 ## voga
 
 ### telix
 
-percentile: 80
+percentile: 88
 
 ## vogt
 
 ### telix
 
-percentile: 55
+percentile: 71
 
 ## voil
 
 ### telix
 
-percentile: 52
+percentile: 70
 
 ## voir
 
 ### telix
 
-percentile: 52
+percentile: 70
 
 ## vois
 
 ### telix
 
-percentile: 63
+percentile: 77
 
 ## vola
 
 ### telix
 
-percentile: 85
+percentile: 91
 
 ## vole
 
 ### telix
 
-percentile: 85
+percentile: 91
 
 ## volk
 
 ### telix
 
-percentile: 30
+percentile: 54
 
 ## volm
 
 ### telix
 
-percentile: 55
+percentile: 71
 
 ## vong
 
+### telix
+
+percentile: 71
+
 ## vonn
+
+### telix
+
+percentile: 53
 
 ## voom
 
 ### telix
 
-percentile: 18
+percentile: 44
 
 ## vorc
 
 ### telix
 
-percentile: 55
+percentile: 71
 
 ## vore
 
+### telix
+
+percentile: 91
+
 ## vorg
+
+### telix
+
+percentile: 71
 
 ## vork
 
 ### telix
 
-percentile: 30
+percentile: 54
 
 ## vory
 
 ### telix
 
-percentile: 46
+percentile: 66
 
 ## vosa
 
+### telix
+
+percentile: 91
+
 ## vota
+
+### telix
+
+percentile: 91
 
 ## voto
 
 ### telix
 
-percentile: 85
+percentile: 91
 
 ## vott
+
+### telix
+
+percentile: 53
 
 ## vour
 
 ### telix
 
-percentile: 41
+percentile: 62
 
 ## vous
 
+### telix
+
+percentile: 71
+
 ## voya
+
+### telix
+
+percentile: 86
 
 ## vrai
 
 ### telix
 
-percentile: 13
+percentile: 40
 
 ## vron
 
+### telix
+
+percentile: 70
+
 ## vule
+
+### telix
+
+percentile: 88
 
 ## vvas
 
 ### telix
 
-percentile: 20
+percentile: 46
 
 ## vvdp
+
+### telix
+
+percentile: 1
 
 ## vvho
 
 ### telix
 
-percentile: 3
+percentile: 24
 
 ## vvhy
 
 ### telix
 
-percentile: 0
+percentile: 1
 
 ## vwll
+
+### telix
+
+percentile: 4

@@ -4,29 +4,29 @@
 
 ### telix
 
-percentile: 22
+percentile: 47
 
 ## xhp
 
 ### telix
 
-percentile: 19
+percentile: 45
 
 ## xlr
 
 ### telix
 
-percentile: 35
+percentile: 58
 
 ## xpj
 
 ### telix
 
-percentile: 16
+percentile: 42
 
 ## xur
 
 ### telix
 
-percentile: 98
+percentile: 99
 meaning: Tên riêng Xur

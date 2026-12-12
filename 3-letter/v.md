@@ -11,43 +11,43 @@ meaning: Tên riêng Vad
 
 ### telix
 
-percentile: 90
+percentile: 94
 
 ## vem
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## vew
 
 ### telix
 
-percentile: 97
+percentile: 99
 
 ## vfb
 
 ### telix
 
-percentile: 28
+percentile: 52
 
 ## vfr
 
 ### telix
 
-percentile: 35
+percentile: 58
 
 ## vfw
 
 ### telix
 
-percentile: 23
+percentile: 49
 
 ## vhf
 
 ### telix
 
-percentile: 23
+percentile: 49
 
 ## vij
 
@@ -60,42 +60,46 @@ meaning: Tên riêng Vij
 
 ### telix
 
-percentile: 32
+percentile: 55
 
 ## vph
-
-## vra
-
-### telix
-
-percentile: 92
-
-## vse
-
-### telix
-
-percentile: 92
-
-## vsi
-
-### telix
-
-percentile: 92
-
-## vtg
-
-### telix
-
-percentile: 41
-
-## vtr
 
 ### telix
 
 percentile: 52
 
+## vra
+
+### telix
+
+percentile: 95
+
+## vse
+
+### telix
+
+percentile: 96
+
+## vsi
+
+### telix
+
+percentile: 96
+
+## vtg
+
+### telix
+
+percentile: 62
+
+## vtr
+
+### telix
+
+percentile: 70
+
 ## vuh
 
 ### telix
 
-percentile: 97
+percentile: 99

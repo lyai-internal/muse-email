@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — G (320)
+# 4-letter @muse.ai — G (472)
 
 ## gaad
 
@@ -12,6 +12,8 @@ percentile: 46
 
 percentile: 44
 
+## gaai
+
 ## gaal
 
 ### telix
@@ -23,6 +25,10 @@ percentile: 50
 ### telix
 
 percentile: 50
+
+## gaao
+
+## gach
 
 ## gack
 
@@ -41,6 +47,12 @@ percentile: 63
 ### telix
 
 percentile: 47
+
+## gadi
+
+## gado
+
+## gads
 
 ## gaez
 
@@ -61,6 +73,16 @@ percentile: 63
 ### telix
 
 percentile: 81
+
+## gahh
+
+## gaib
+
+## gaie
+
+## gaii
+
+## gaio
 
 ## gair
 
@@ -85,6 +107,10 @@ percentile: 73
 ### telix
 
 percentile: 81
+
+## gaji
+
+## gajo
 
 ## gaju
 
@@ -151,6 +177,8 @@ percentile: 75
 ### telix
 
 percentile: 92
+
+## ganh
 
 ## ganj
 
@@ -231,6 +259,8 @@ percentile: 84
 
 ## garv
 
+## garw
+
 ## gasa
 
 ### telix
@@ -296,6 +326,8 @@ percentile: 58
 ### telix
 
 percentile: 67
+
+## gaun
 
 ## gaut
 
@@ -370,6 +402,12 @@ percentile: 16
 
 percentile: 32
 
+## gdub
+
+## gdur
+
+## geai
+
 ## gean
 
 ### telix
@@ -377,6 +415,8 @@ percentile: 32
 percentile: 73
 
 ## geat
+
+## gebo
 
 ## gebu
 
@@ -386,6 +426,8 @@ percentile: 86
 
 ## gece
 
+## geci
+
 ## geck
 
 ## geco
@@ -393,6 +435,8 @@ percentile: 86
 ### telix
 
 percentile: 89
+
+## gede
 
 ## geel
 
@@ -450,6 +494,8 @@ percentile: 81
 
 percentile: 81
 
+## geju
+
 ## geki
 
 ### telix
@@ -468,6 +514,8 @@ percentile: 92
 
 percentile: 75
 
+## gele
+
 ## gelf
 
 ### telix
@@ -479,6 +527,8 @@ percentile: 71
 ### telix
 
 percentile: 56
+
+## gelo
 
 ## gels
 
@@ -510,6 +560,8 @@ percentile: 89
 
 percentile: 69
 
+## geme
+
 ## gemo
 
 ### telix
@@ -534,6 +586,10 @@ percentile: 73
 
 percentile: 89
 
+## gequ
+
+## gers
+
 ## gery
 
 ### telix
@@ -551,6 +607,8 @@ percentile: 92
 ### telix
 
 percentile: 92
+
+## gesi
 
 ## gesu
 
@@ -589,6 +647,8 @@ percentile: 58
 
 percentile: 67
 
+## gewa
+
 ## gewu
 
 ### telix
@@ -619,6 +679,8 @@ percentile: 87
 
 percentile: 81
 
+## gezi
+
 ## gfrr
 
 ## gget
@@ -645,6 +707,8 @@ percentile: 1
 
 percentile: 46
 
+## ghab
+
 ## ghai
 
 ## ghal
@@ -659,6 +723,8 @@ percentile: 61
 
 percentile: 61
 
+## ghas
+
 ## ghat
 
 ### telix
@@ -670,6 +736,8 @@ percentile: 61
 ### telix
 
 percentile: 51
+
+## ghay
 
 ## ghaz
 
@@ -701,6 +769,10 @@ percentile: 28
 
 percentile: 13
 
+## ghdd
+
+## ghdr
+
 ## ghdt
 
 ### telix
@@ -713,17 +785,41 @@ percentile: 17
 
 percentile: 34
 
+## ghem
+
+## ghen
+
+## gheo
+
+## ghep
+
+## ghet
+
+## gheu
+
 ## ghez
 
 ### telix
 
 percentile: 44
 
+## ghfm
+
 ## ghfr
 
 ### telix
 
 percentile: 14
+
+## ghim
+
+## ghir
+
+## ghjr
+
+## ghlq
+
+## ghlr
 
 ## ghlt
 
@@ -739,6 +835,16 @@ percentile: 14
 
 ## ghmr
 
+## ghms
+
+## ghmz
+
+## ghna
+
+## ghnh
+
+## ghnm
+
 ## ghnt
 
 ### telix
@@ -750,6 +856,10 @@ percentile: 20
 ### telix
 
 percentile: 14
+
+## ghom
+
+## ghor
 
 ## ghra
 
@@ -775,6 +885,12 @@ percentile: 17
 
 percentile: 14
 
+## ghrm
+
+## ghrq
+
+## ghrs
+
 ## ghrw
 
 ### telix
@@ -789,11 +905,17 @@ percentile: 14
 
 percentile: 7
 
+## ghsl
+
 ## ghsn
 
 ### telix
 
 percentile: 20
+
+## ghsq
+
+## ghst
 
 ## ghta
 
@@ -801,11 +923,19 @@ percentile: 20
 
 percentile: 30
 
+## ghth
+
+## ghts
+
+## ghtt
+
 ## ghul
 
 ### telix
 
 percentile: 55
+
+## ghwa
 
 ## ghwb
 
@@ -818,6 +948,8 @@ percentile: 9
 ### telix
 
 percentile: 9
+
+## ghwf
 
 ## ghwk
 
@@ -851,11 +983,17 @@ percentile: 14
 
 percentile: 19
 
+## ghwt
+
 ## ghww
 
 ### telix
 
 percentile: 1
+
+## ghyb
+
+## ghyd
 
 ## ghyj
 
@@ -863,11 +1001,15 @@ percentile: 1
 
 percentile: 2
 
+## ghyl
+
 ## ghyr
 
 ### telix
 
 percentile: 14
+
+## ghyt
 
 ## ghyw
 
@@ -875,9 +1017,19 @@ percentile: 14
 
 percentile: 7
 
+## ghza
+
 ## ghzl
 
+## ghzr
+
 ## ghzt
+
+## ghzw
+
+## giai
+
+## giam
 
 ## giap
 
@@ -885,11 +1037,21 @@ percentile: 7
 
 percentile: 67
 
+## giat
+
+## giau
+
+## giay
+
+## giba
+
 ## gibb
 
 ### telix
 
 percentile: 47
+
+## gibi
 
 ## gibt
 
@@ -917,11 +1079,23 @@ percentile: 89
 
 percentile: 89
 
+## giel
+
+## giem
+
+## gieo
+
+## gier
+
 ## gies
 
 ### telix
 
 percentile: 80
+
+## giet
+
+## gieu
 
 ## gifs
 
@@ -940,6 +1114,10 @@ percentile: 75
 ### telix
 
 percentile: 81
+
+## giia
+
+## giie
 
 ## giit
 
@@ -985,6 +1163,18 @@ percentile: 75
 
 percentile: 84
 
+## gioi
+
+## giot
+
+## giph
+
+## gips
+
+## gire
+
+## girt
+
 ## giry
 
 ### telix
@@ -1003,11 +1193,15 @@ percentile: 92
 
 percentile: 71
 
+## giss
+
 ## gisu
 
 ### telix
 
 percentile: 89
+
+## gite
 
 ## gits
 
@@ -1020,6 +1214,28 @@ percentile: 84
 ### telix
 
 percentile: 89
+
+## giua
+
+## giuc
+
+## gium
+
+## giun
+
+## giup
+
+## gius
+
+## giut
+
+## giuz
+
+## giwi
+
+## giye
+
+## gize
 
 ## gizi
 
@@ -1035,6 +1251,8 @@ percentile: 81
 
 percentile: 67
 
+## glie
+
 ## glob
 
 ### telix
@@ -1046,6 +1264,8 @@ percentile: 67
 ### telix
 
 percentile: 67
+
+## glou
 
 ## gloy
 
@@ -1120,6 +1340,8 @@ percentile: 20
 
 percentile: 75
 
+## gnam
+
 ## gnat
 
 ### telix
@@ -1132,6 +1354,16 @@ percentile: 73
 
 percentile: 61
 
+## gnna
+
+## gnod
+
+## gnon
+
+## gnou
+
+## gnus
+
 ## goad
 
 ### telix
@@ -1143,6 +1375,8 @@ percentile: 67
 ### telix
 
 percentile: 73
+
+## gobe
 
 ## gobs
 
@@ -1162,11 +1396,15 @@ percentile: 89
 
 percentile: 89
 
+## gode
+
 ## godl
 
 ### telix
 
 percentile: 75
+
+## goeb
 
 ## goer
 
@@ -1223,6 +1461,8 @@ percentile: 81
 
 percentile: 92
 
+## gole
+
 ## goli
 
 ### telix
@@ -1230,6 +1470,8 @@ percentile: 92
 percentile: 92
 
 ## goll
+
+## golz
 
 ## gond
 
@@ -1244,6 +1486,10 @@ percentile: 92
 ### telix
 
 percentile: 58
+
+## gono
+
+## gool
 
 ## goom
 
@@ -1299,6 +1545,8 @@ percentile: 84
 
 percentile: 89
 
+## goue
+
 ## gour
 
 ### telix
@@ -1337,6 +1585,8 @@ percentile: 81
 
 ## goze
 
+## gpas
+
 ## grac
 
 ### telix
@@ -1350,17 +1600,23 @@ percentile: 67
 percentile: 95
 meaning: Sinh viên tốt nghiệp (graduate, viết tắt)
 
+## grae
+
 ## grah
 
 ### telix
 
 percentile: 61
 
+## grak
+
 ## gral
 
 ### telix
 
 percentile: 73
+
+## grao
 
 ## grap
 
@@ -1399,6 +1655,10 @@ percentile: 61
 
 percentile: 41
 
+## grec
+
+## gres
+
 ## gret
 
 ### telix
@@ -1424,6 +1684,12 @@ percentile: 32
 
 percentile: 67
 
+## gril
+
+## grix
+
+## groe
+
 ## grog
 
 ### telix
@@ -1448,6 +1714,8 @@ percentile: 67
 
 percentile: 80
 
+## grou
+
 ## grrr
 
 ### telix
@@ -1471,6 +1739,12 @@ percentile: 60
 ### telix
 
 percentile: 67
+
+## grup
+
+## gruu
+
+## grwp
 
 ## gsdf
 
@@ -1514,11 +1788,15 @@ percentile: 36
 
 percentile: 55
 
+## guba
+
 ## guch
 
 ### telix
 
 percentile: 56
+
+## guci
 
 ## guck
 
@@ -1540,6 +1818,10 @@ percentile: 44
 
 percentile: 38
 
+## guej
+
+## guel
+
 ## guen
 
 ### telix
@@ -1554,6 +1836,8 @@ percentile: 67
 
 ## gues
 
+## guet
+
 ## guez
 
 ### telix
@@ -1565,6 +1849,8 @@ percentile: 47
 ### telix
 
 percentile: 42
+
+## gufo
 
 ## gufu
 
@@ -1595,6 +1881,10 @@ percentile: 38
 ### telix
 
 percentile: 71
+
+## gulo
+
+## gume
 
 ## gumm
 
@@ -1633,6 +1923,10 @@ percentile: 69
 ### telix
 
 percentile: 53
+
+## gunt
+
+## guoc
 
 ## gupi
 
@@ -1700,6 +1994,8 @@ percentile: 51
 
 percentile: 86
 
+## guud
+
 ## guus
 
 ## guwu
@@ -1727,6 +2023,8 @@ meaning: Các bạn / mọi người (thân mật)
 
 percentile: 76
 
+## gwah
+
 ## gwak
 
 ### telix
@@ -1738,6 +2036,8 @@ percentile: 44
 ### telix
 
 percentile: 45
+
+## gwli
 
 ## gwon
 
@@ -1751,6 +2051,8 @@ percentile: 61
 
 percentile: 14
 
+## gyah
+
 ## gyal
 
 ### telix
@@ -1762,6 +2064,8 @@ percentile: 61
 ### telix
 
 percentile: 28
+
+## gyei
 
 ## gyms
 

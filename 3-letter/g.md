@@ -1,4 +1,6 @@
-# 3-letter @muse.ai — G (26)
+# 3-letter @muse.ai — G (37)
+
+## gaf
 
 ## gaj
 
@@ -25,6 +27,8 @@ percentile: 54
 
 percentile: 95
 
+## gde
+
 ## gdf
 
 ### telix
@@ -44,6 +48,8 @@ percentile: 67
 percentile: 99
 meaning: Thán từ (tiếng Đức/Anh)
 
+## gek
+
 ## geu
 
 ### telix
@@ -57,11 +63,23 @@ percentile: 98
 percentile: 99
 meaning: Đọc như "gay" biến thể
 
+## gha
+
 ## ghb
 
 ### telix
 
 percentile: 54
+
+## ghf
+
+## ghn
+
+## ghr
+
+## ghw
+
+## gih
 
 ## gik
 
@@ -69,6 +87,8 @@ percentile: 54
 
 percentile: 99
 meaning: Đọc như "geek" biến thể
+
+## gjt
 
 ## gll
 
@@ -157,6 +177,8 @@ percentile: 61
 
 percentile: 99
 meaning: Tên riêng Guk
+
+## gvn
 
 ## gwi
 

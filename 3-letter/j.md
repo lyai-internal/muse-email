@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — J (19)
+# 3-letter @muse.ai — J (38)
 
 ## jaq
 
@@ -7,11 +7,17 @@
 percentile: 99
 meaning: Tên riêng Jaq
 
+## jbn
+
 ## jbr
 
 ### telix
 
 percentile: 51
+
+## jbt
+
+## jby
 
 ## jda
 
@@ -33,6 +39,8 @@ meaning: Tên riêng Jeh
 percentile: 99
 meaning: Tên riêng Jep
 
+## jgn
+
 ## jih
 
 ### telix
@@ -45,6 +53,8 @@ meaning: Tên riêng Jih
 ### telix
 
 percentile: 51
+
+## jld
 
 ## jlf
 
@@ -70,6 +80,10 @@ percentile: 56
 
 percentile: 94
 
+## jna
+
+## jnh
+
 ## jnj
 
 ### telix
@@ -88,11 +102,17 @@ percentile: 43
 
 percentile: 48
 
+## jrk
+
 ## jrn
 
 ### telix
 
 percentile: 56
+
+## jrt
+
+## jrw
 
 ## jsa
 
@@ -113,8 +133,26 @@ percentile: 48
 percentile: 99
 meaning: Âm đọc dễ, kiểu tên riêng
 
+## jwb
+
+## jwf
+
+## jwk
+
+## jya
+
+## jyb
+
 ## jyf
 
 ### telix
 
 percentile: 43
+
+## jyr
+
+## jza
+
+## jzr
+
+## jzt

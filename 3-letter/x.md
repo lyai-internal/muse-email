@@ -1,4 +1,6 @@
-# 3-letter @muse.ai — X (5)
+# 3-letter @muse.ai — X (7)
+
+## xep
 
 ## xgp
 
@@ -30,3 +32,5 @@ percentile: 42
 
 percentile: 99
 meaning: Tên riêng Xur
+
+## xve

@@ -1,4 +1,6 @@
-# 3-letter @muse.ai — B (44)
+# 3-letter @muse.ai — B (94)
+
+## baf
 
 ## baj
 
@@ -6,6 +8,8 @@
 
 percentile: 99
 meaning: Tên riêng Baj
+
+## baq
 
 ## bcu
 
@@ -19,6 +23,8 @@ percentile: 95
 
 percentile: 95
 
+## bdf
+
 ## bdk
 
 ### telix
@@ -31,11 +37,15 @@ percentile: 46
 
 percentile: 46
 
+## bdr
+
 ## bdt
 
 ### telix
 
 percentile: 66
+
+## bdu
 
 ## bdy
 
@@ -55,6 +65,12 @@ percentile: 99
 
 percentile: 99
 meaning: Tên riêng Bem; tiếng Bồ Đào Nha: tốt/lành
+
+## bfk
+
+## bfm
+
+## bfn
 
 ## bfr
 
@@ -80,11 +96,25 @@ percentile: 95
 
 percentile: 66
 
+## bhb
+
+## bhd
+
 ## bhi
 
 ### telix
 
 percentile: 95
+
+## bhk
+
+## bhl
+
+## bhn
+
+## bhu
+
+## bhz
 
 ## bij
 
@@ -92,11 +122,7 @@ percentile: 95
 
 percentile: 98
 
-## bjh
-
-### telix
-
-percentile: 44
+## bja
 
 ## bjq
 
@@ -104,11 +130,21 @@ percentile: 44
 
 percentile: 42
 
+## bjz
+
+## bkd
+
 ## bkf
 
 ### telix
 
 percentile: 44
+
+## bky
+
+## blf
+
+## blh
 
 ## blk
 
@@ -123,11 +159,15 @@ percentile: 50
 percentile: 99
 meaning: Đọc như "blow/flow" — dễ làm thương hiệu
 
+## blq
+
 ## bml
 
 ### telix
 
 percentile: 66
+
+## bmq
 
 ## bmr
 
@@ -135,11 +175,19 @@ percentile: 66
 
 percentile: 66
 
+## bmv
+
+## bmy
+
+## bnf
+
 ## bnh
 
 ### telix
 
 percentile: 61
+
+## bnj
 
 ## bnk
 
@@ -158,6 +206,8 @@ percentile: 66
 ### telix
 
 percentile: 50
+
+## bnw
 
 ## bny
 
@@ -184,11 +234,21 @@ meaning: Bit mỗi giây (bps)
 
 percentile: 94
 
+## bqb
+
 ## bqe
 
 ### telix
 
 percentile: 94
+
+## bql
+
+## bqm
+
+## bqr
+
+## bqs
 
 ## bqw
 
@@ -202,6 +262,10 @@ percentile: 44
 
 percentile: 44
 
+## brq
+
+## brw
+
 ## bse
 
 ### telix
@@ -213,6 +277,12 @@ percentile: 96
 ### telix
 
 percentile: 61
+
+## bsq
+
+## bsw
+
+## bsy
 
 ## btf
 
@@ -232,6 +302,8 @@ percentile: 96
 
 percentile: 50
 
+## btn
+
 ## btv
 
 ### telix
@@ -245,17 +317,35 @@ percentile: 61
 percentile: 99
 meaning: Tên riêng; đọc như "bull"
 
+## buv
+
+## bwf
+
+## bwk
+
+## bwq
+
+## bwr
+
+## bws
+
 ## bwv
 
 ### telix
 
 percentile: 50
 
+## bwy
+
 ## bya
 
 ### telix
 
 percentile: 95
+
+## byf
+
+## byh
 
 ## byi
 
@@ -268,3 +358,9 @@ percentile: 95
 ### telix
 
 percentile: 44
+
+## byr
+
+## bza
+
+## bzf

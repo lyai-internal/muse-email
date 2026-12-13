@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — U (46)
+# 3-letter @muse.ai — U (66)
 
 ## uac
 
@@ -11,6 +11,8 @@ percentile: 96
 ### telix
 
 percentile: 96
+
+## ubn
 
 ## ucd
 
@@ -25,6 +27,8 @@ percentile: 96
 percentile: 99
 meaning: Thán từ chê bai (yuck, biến thể)
 
+## uct
+
 ## udr
 
 ### telix
@@ -37,6 +41,12 @@ percentile: 97
 
 percentile: 97
 
+## udt
+
+## udw
+
+## udy
+
 ## ueb
 
 ### telix
@@ -48,6 +58,8 @@ percentile: 96
 ### telix
 
 percentile: 96
+
+## uel
 
 ## uex
 
@@ -66,6 +78,10 @@ percentile: 96
 ### telix
 
 percentile: 97
+
+## ufs
+
+## ugd
 
 ## uge
 
@@ -97,11 +113,9 @@ percentile: 96
 
 percentile: 97
 
-## uit
+## ukh
 
-### telix
-
-percentile: 97
+## ulb
 
 ## uld
 
@@ -128,6 +142,8 @@ percentile: 95
 
 percentile: 97
 
+## uln
+
 ## uly
 
 ### telix
@@ -146,6 +162,8 @@ percentile: 96
 
 percentile: 97
 
+## umq
+
 ## ums
 
 ### telix
@@ -158,12 +176,18 @@ percentile: 97
 
 percentile: 96
 
+## umy
+
 ## und
 
 ### telix
 
 percentile: 99
 meaning: Liên từ "và" trong tiếng Đức
+
+## unf
+
+## unq
 
 ## unr
 
@@ -176,6 +200,10 @@ percentile: 98
 ### telix
 
 percentile: 98
+
+## uoc
+
+## uop
 
 ## upd
 
@@ -200,6 +228,8 @@ percentile: 96
 ### telix
 
 percentile: 97
+
+## uqd
 
 ## uqe
 
@@ -226,11 +256,15 @@ percentile: 95
 
 percentile: 98
 
+## usv
+
 ## uth
 
 ### telix
 
 percentile: 97
+
+## utl
 
 ## utv
 
@@ -261,6 +295,8 @@ percentile: 96
 ### telix
 
 percentile: 98
+
+## uvy
 
 ## uyn
 

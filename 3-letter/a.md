@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — A (28)
+# 3-letter @muse.ai — A (56)
 
 ## aek
 
@@ -25,11 +25,17 @@ percentile: 96
 percentile: 99
 meaning: Âm đọc dễ, kiểu tên riêng
 
+## afq
+
 ## afr
 
 ### telix
 
 percentile: 97
+
+## afw
+
+## afz
 
 ## agh
 
@@ -49,17 +55,31 @@ percentile: 96
 
 percentile: 95
 
+## aht
+
 ## ahw
 
 ### telix
 
 percentile: 96
 
+## ahz
+
 ## ajd
 
 ### telix
 
 percentile: 95
+
+## ajn
+
+## ajw
+
+## ajy
+
+## akf
+
+## alj
 
 ## alq
 
@@ -73,11 +93,17 @@ percentile: 96
 
 percentile: 97
 
+## amq
+
 ## aof
 
 ### telix
 
 percentile: 96
+
+## aqb
+
+## aqd
 
 ## aqf
 
@@ -96,6 +122,12 @@ percentile: 96
 ### telix
 
 percentile: 95
+
+## aqn
+
+## aqr
+
+## aqt
 
 ## arj
 
@@ -120,6 +152,8 @@ percentile: 97
 ### telix
 
 percentile: 97
+
+## atq
 
 ## auf
 
@@ -157,11 +191,25 @@ percentile: 96
 
 percentile: 96
 
+## awj
+
+## awr
+
+## awy
+
+## awz
+
+## ayf
+
 ## ayh
 
 ### telix
 
 percentile: 96
+
+## ayq
+
+## ayr
 
 ## ays
 
@@ -169,3 +217,11 @@ percentile: 96
 
 percentile: 99
 meaning: Đọc như "ace" biến thể
+
+## ayw
+
+## azf
+
+## azh
+
+## azj

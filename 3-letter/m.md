@@ -1,4 +1,6 @@
-# 3-letter @muse.ai — M (23)
+# 3-letter @muse.ai — M (45)
+
+## maq
 
 ## mbf
 
@@ -31,11 +33,19 @@ percentile: 47
 percentile: 99
 meaning: Tên riêng Mej
 
+## mfj
+
+## mfk
+
 ## mfn
 
 ### telix
 
 percentile: 61
+
+## mfr
+
+## mfz
 
 ## mgh
 
@@ -54,6 +64,8 @@ percentile: 67
 ### telix
 
 percentile: 45
+
+## mif
 
 ## mij
 
@@ -79,11 +91,21 @@ percentile: 61
 
 percentile: 51
 
+## mnw
+
 ## mpa
 
 ### telix
 
 percentile: 95
+
+## mpz
+
+## mqa
+
+## mql
+
+## mqn
 
 ## mqr
 
@@ -91,11 +113,19 @@ percentile: 95
 
 percentile: 51
 
+## mqs
+
+## mqt
+
 ## mtb
 
 ### telix
 
 percentile: 68
+
+## mtd
+
+## mtq
 
 ## mva
 
@@ -115,6 +145,8 @@ percentile: 55
 
 percentile: 95
 
+## mwb
+
 ## mwd
 
 ### telix
@@ -127,14 +159,26 @@ percentile: 55
 
 percentile: 51
 
+## mwj
+
+## mwr
+
 ## mwt
 
 ### telix
 
 percentile: 61
 
+## mwy
+
+## mwz
+
+## mza
+
 ## mzl
 
 ### telix
 
 percentile: 51
+
+## mzq

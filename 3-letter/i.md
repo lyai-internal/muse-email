@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — I (60)
+# 3-letter @muse.ai — I (90)
 
 ## iab
 
@@ -11,6 +11,8 @@ percentile: 97
 ### telix
 
 percentile: 97
+
+## iar
 
 ## iaw
 
@@ -41,6 +43,8 @@ percentile: 97
 ### telix
 
 percentile: 95
+
+## ibr
 
 ## ibs
 
@@ -84,6 +88,8 @@ percentile: 96
 
 percentile: 95
 
+## idt
+
 ## idw
 
 ### telix
@@ -102,6 +108,8 @@ meaning: Thiết bị nổ tự chế (IED)
 ### telix
 
 percentile: 96
+
+## iem
 
 ## ier
 
@@ -147,6 +155,8 @@ percentile: 97
 
 percentile: 96
 
+## igd
+
 ## ige
 
 ### telix
@@ -166,11 +176,15 @@ percentile: 96
 
 percentile: 96
 
+## igr
+
 ## iha
 
 ### telix
 
 percentile: 98
+
+## ihd
 
 ## ihe
 
@@ -214,6 +228,12 @@ percentile: 95
 
 percentile: 98
 
+## ije
+
+## ijl
+
+## ijm
+
 ## ijo
 
 ### telix
@@ -227,17 +247,27 @@ meaning: Người Ijo/Ijaw (Nigeria)
 
 percentile: 96
 
+## ijy
+
 ## ikf
 
 ### telix
 
 percentile: 95
 
+## iks
+
+## ilb
+
+## ilf
+
 ## ilh
 
 ### telix
 
 percentile: 97
+
+## ilq
 
 ## ilw
 
@@ -270,17 +300,25 @@ percentile: 96
 percentile: 99
 meaning: Tên riêng Ipu
 
+## iqd
+
+## iqr
+
 ## iqs
 
 ### telix
 
 percentile: 96
 
+## iqt
+
 ## irb
 
 ### telix
 
 percentile: 98
+
+## irj
 
 ## irk
 
@@ -319,6 +357,8 @@ percentile: 97
 
 percentile: 98
 
+## itb
+
 ## itd
 
 ### telix
@@ -337,6 +377,8 @@ percentile: 96
 
 percentile: 97
 
+## ivg
+
 ## iwh
 
 ### telix
@@ -348,6 +390,12 @@ percentile: 96
 ### telix
 
 percentile: 95
+
+## iyb
+
+## iyd
+
+## iyf
 
 ## iyh
 
@@ -361,8 +409,20 @@ percentile: 96
 
 percentile: 95
 
+## iyk
+
+## iym
+
+## iyn
+
+## iyr
+
 ## iys
 
 ### telix
 
 percentile: 97
+
+## iyt
+
+## izf

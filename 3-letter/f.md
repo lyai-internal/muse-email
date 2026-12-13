@@ -1,4 +1,6 @@
-# 3-letter @muse.ai — F (41)
+# 3-letter @muse.ai — F (78)
+
+## fbd
 
 ## fbh
 
@@ -12,11 +14,17 @@ percentile: 51
 
 percentile: 54
 
+## fdh
+
 ## fdk
 
 ### telix
 
 percentile: 44
+
+## fdp
+
+## fdy
 
 ## feh
 
@@ -49,6 +57,8 @@ percentile: 56
 
 percentile: 51
 
+## fhn
+
 ## fhs
 
 ### telix
@@ -60,6 +70,12 @@ percentile: 56
 ### telix
 
 percentile: 48
+
+## fiy
+
+## fja
+
+## fjl
 
 ## fjz
 
@@ -85,11 +101,17 @@ percentile: 48
 
 percentile: 56
 
+## flk
+
 ## fln
 
 ### telix
 
 percentile: 69
+
+## flq
+
+## flw
 
 ## fmi
 
@@ -121,6 +143,18 @@ meaning: Quỹ / tìm kiếm (viết tắt fund/find)
 ### telix
 
 percentile: 95
+
+## fnh
+
+## fnj
+
+## fnk
+
+## fnm
+
+## fns
+
+## fny
 
 ## fnz
 
@@ -154,11 +188,21 @@ meaning: Tên riêng Foz
 
 percentile: 95
 
+## fqk
+
+## fqm
+
+## fqr
+
+## fqs
+
 ## fqt
 
 ### telix
 
 percentile: 48
+
+## fqz
 
 ## frd
 
@@ -172,11 +216,17 @@ percentile: 61
 
 percentile: 56
 
+## frh
+
 ## frs
 
 ### telix
 
 percentile: 69
+
+## frt
+
+## frw
 
 ## fsl
 
@@ -202,11 +252,9 @@ percentile: 95
 
 percentile: 95
 
-## ftv
+## ftq
 
-### telix
-
-percentile: 56
+## ftr
 
 ## fuh
 
@@ -226,6 +274,10 @@ percentile: 95
 
 percentile: 48
 
+## fwj
+
+## fwl
+
 ## fwn
 
 ### telix
@@ -238,11 +290,29 @@ percentile: 56
 
 percentile: 43
 
+## fwz
+
+## fxq
+
+## fyb
+
+## fyd
+
 ## fyj
 
 ### telix
 
 percentile: 43
+
+## fyr
+
+## fys
+
+## fyt
+
+## fyw
+
+## fyz
 
 ## fzt
 

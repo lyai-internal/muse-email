@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — Y (34)
+# 3-letter @muse.ai — Y (64)
 
 ## yad
 
@@ -7,11 +7,15 @@
 percentile: 99
 meaning: Tên riêng Yad
 
+## yba
+
 ## ybe
 
 ### telix
 
 percentile: 95
+
+## ybh
 
 ## ybj
 
@@ -24,6 +28,10 @@ percentile: 45
 ### telix
 
 percentile: 62
+
+## ybq
+
+## ybr
 
 ## ybt
 
@@ -55,6 +63,18 @@ percentile: 52
 
 percentile: 45
 
+## ydr
+
+## ydu
+
+## yfa
+
+## yfk
+
+## yfr
+
+## yfz
+
 ## ygn
 
 ### telix
@@ -85,17 +105,29 @@ percentile: 94
 
 percentile: 45
 
+## yjf
+
+## ykl
+
+## yku
+
 ## ylb
 
 ### telix
 
 percentile: 63
 
+## yld
+
 ## yle
 
 ### telix
 
 percentile: 96
+
+## ylj
+
+## yln
 
 ## ylo
 
@@ -115,6 +147,10 @@ percentile: 95
 
 percentile: 58
 
+## ynj
+
+## ynm
+
 ## ynq
 
 ### telix
@@ -126,6 +162,8 @@ percentile: 49
 ### telix
 
 percentile: 70
+
+## yns
 
 ## yny
 
@@ -145,6 +183,10 @@ percentile: 95
 
 percentile: 94
 
+## yqb
+
+## yqd
+
 ## yqf
 
 ### telix
@@ -156,6 +198,14 @@ percentile: 44
 ### telix
 
 percentile: 45
+
+## yqn
+
+## yqr
+
+## yqt
+
+## yrb
 
 ## yrf
 
@@ -169,6 +219,8 @@ percentile: 58
 
 percentile: 49
 
+## yrq
+
 ## yse
 
 ### telix
@@ -180,6 +232,10 @@ percentile: 96
 ### telix
 
 percentile: 70
+
+## ysr
+
+## ytd
 
 ## yte
 
@@ -198,6 +254,10 @@ percentile: 95
 ### telix
 
 percentile: 49
+
+## yva
+
+## ywf
 
 ## yzn
 

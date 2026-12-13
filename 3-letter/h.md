@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — H (28)
+# 3-letter @muse.ai — H (47)
 
 ## haf
 
@@ -12,6 +12,14 @@ meaning: Đọc như "half" rút gọn
 ### telix
 
 percentile: 55
+
+## hbi
+
+## hbt
+
+## hbu
+
+## hdi
 
 ## hef
 
@@ -43,6 +51,8 @@ percentile: 95
 
 percentile: 56
 
+## hfr
+
 ## hfz
 
 ### telix
@@ -61,6 +71,10 @@ percentile: 51
 
 percentile: 61
 
+## hlv
+
+## hmj
+
 ## hmv
 
 ### telix
@@ -73,6 +87,10 @@ percentile: 51
 
 percentile: 45
 
+## hnq
+
+## hny
+
 ## hpv
 
 ### telix
@@ -84,6 +102,14 @@ percentile: 51
 ### telix
 
 percentile: 94
+
+## hqd
+
+## hqk
+
+## hqn
+
+## hqu
 
 ## hrc
 
@@ -103,11 +129,15 @@ percentile: 56
 
 percentile: 56
 
+## hrj
+
 ## hsl
 
 ### telix
 
 percentile: 69
+
+## htb
 
 ## hte
 
@@ -145,6 +175,14 @@ percentile: 56
 ### telix
 
 percentile: 95
+
+## hwm
+
+## hwr
+
+## hws
+
+## hwy
 
 ## hya
 

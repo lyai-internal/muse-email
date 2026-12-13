@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — L (31)
+# 3-letter @muse.ai — L (58)
 
 ## laj
 
@@ -18,6 +18,12 @@ percentile: 96
 ### telix
 
 percentile: 67
+
+## lbk
+
+## lbq
+
+## lbu
 
 ## lce
 
@@ -50,6 +56,8 @@ percentile: 96
 
 percentile: 51
 
+## ldn
+
 ## ldr
 
 ### telix
@@ -61,6 +69,8 @@ percentile: 73
 ### telix
 
 percentile: 73
+
+## lfd
 
 ## lfe
 
@@ -74,11 +84,19 @@ percentile: 95
 
 percentile: 61
 
+## lfn
+
+## lfq
+
+## lfr
+
 ## lft
 
 ### telix
 
 percentile: 69
+
+## lgi
 
 ## lha
 
@@ -91,6 +109,8 @@ percentile: 95
 ### telix
 
 percentile: 95
+
+## lja
 
 ## lke
 
@@ -116,11 +136,19 @@ percentile: 96
 
 percentile: 67
 
+## lmw
+
+## lnd
+
 ## lnf
 
 ### telix
 
 percentile: 69
+
+## lnh
+
+## lni
 
 ## lnq
 
@@ -128,12 +156,22 @@ percentile: 69
 
 percentile: 56
 
+## lnr
+
+## lnz
+
 ## loh
 
 ### telix
 
 percentile: 99
 meaning: Họ Loh/Lô; âm đọc dễ
+
+## lqb
+
+## lqh
+
+## lqj
 
 ## lqn
 
@@ -147,11 +185,19 @@ percentile: 56
 
 percentile: 56
 
+## lqt
+
+## lrb
+
+## lrd
+
 ## lre
 
 ### telix
 
 percentile: 97
+
+## lrf
 
 ## lsb
 
@@ -159,17 +205,21 @@ percentile: 97
 
 percentile: 73
 
+## lsm
+
+## lsr
+
+## ltb
+
 ## lto
 
 ### telix
 
 percentile: 97
 
-## lvs
+## ltq
 
-### telix
-
-percentile: 69
+## ltr
 
 ## lvt
 

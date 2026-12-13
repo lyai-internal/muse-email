@@ -1,4 +1,8 @@
-# 3-letter @muse.ai — R (54)
+# 3-letter @muse.ai — R (92)
+
+## rbh
+
+## rbk
 
 ## rbm
 
@@ -24,17 +28,29 @@ percentile: 68
 
 percentile: 74
 
+## rde
+
 ## rdf
 
 ### telix
 
 percentile: 62
 
+## rdh
+
+## rdi
+
 ## rdt
 
 ### telix
 
 percentile: 74
+
+## rdu
+
+## rdv
+
+## rdw
 
 ## rdy
 
@@ -61,6 +77,8 @@ percentile: 95
 
 percentile: 62
 
+## rfh
+
 ## rfk
 
 ### telix
@@ -79,6 +97,14 @@ percentile: 69
 
 percentile: 69
 
+## rfw
+
+## rfy
+
+## rge
+
+## rha
+
 ## rhd
 
 ### telix
@@ -96,6 +122,8 @@ percentile: 95
 ### telix
 
 percentile: 69
+
+## rhw
 
 ## riq
 
@@ -122,11 +150,23 @@ percentile: 57
 
 percentile: 57
 
+## rjs
+
 ## rjt
 
 ### telix
 
 percentile: 57
+
+## rjw
+
+## rjy
+
+## rke
+
+## rkh
+
+## rkn
 
 ## rkw
 
@@ -153,6 +193,10 @@ percentile: 68
 percentile: 99
 meaning: Đọc như "army" rút gọn
 
+## rmh
+
+## rmq
+
 ## rne
 
 ### telix
@@ -165,6 +209,8 @@ percentile: 97
 
 percentile: 69
 
+## rnj
+
 ## rns
 
 ### telix
@@ -176,6 +222,8 @@ percentile: 79
 ### telix
 
 percentile: 79
+
+## rnu
 
 ## rof
 
@@ -190,11 +238,15 @@ meaning: Đọc như "rough" rút gọn
 
 percentile: 62
 
+## rqa
+
 ## rqd
 
 ### telix
 
 percentile: 52
+
+## rqk
 
 ## rql
 
@@ -214,12 +266,16 @@ percentile: 52
 
 percentile: 57
 
+## rqu
+
 ## rry
 
 ### telix
 
 percentile: 94
 meaning: Đọc như "rye" biến thể
+
+## rsb
 
 ## rsf
 
@@ -251,6 +307,8 @@ percentile: 97
 
 percentile: 57
 
+## rtu
+
 ## rud
 
 ### telix
@@ -277,6 +335,8 @@ percentile: 99
 
 percentile: 69
 
+## rwa
+
 ## rwf
 
 ### telix
@@ -295,11 +355,15 @@ percentile: 57
 
 percentile: 48
 
+## rwl
+
 ## rwn
 
 ### telix
 
 percentile: 69
+
+## rwq
 
 ## rws
 
@@ -319,14 +383,26 @@ percentile: 57
 
 percentile: 48
 
+## rxi
+
 ## ryd
 
 ### telix
 
 percentile: 62
 
+## ryf
+
+## ryq
+
+## ryt
+
 ## rzf
 
 ### telix
 
 percentile: 48
+
+## rzm
+
+## rzq

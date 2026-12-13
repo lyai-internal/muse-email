@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — P (35)
+# 3-letter @muse.ai — P (41)
 
 ## pah
 
@@ -31,6 +31,8 @@ percentile: 55
 
 percentile: 99
 meaning: Tổ chức hội nghị chuyên nghiệp (PCO)
+
+## pcv
 
 ## pdb
 
@@ -131,6 +133,8 @@ percentile: 95
 
 percentile: 60
 
+## pme
+
 ## pms
 
 ### telix
@@ -142,6 +146,8 @@ percentile: 68
 ### telix
 
 percentile: 68
+
+## pns
 
 ## poa
 
@@ -156,6 +162,8 @@ meaning: Cỏ Poa (chi cỏ); tên riêng
 
 percentile: 68
 
+## prl
+
 ## psu
 
 ### telix
@@ -168,6 +176,8 @@ meaning: Bộ nguồn máy tính (PSU)
 ### telix
 
 percentile: 96
+
+## pth
 
 ## puc
 
@@ -189,18 +199,13 @@ meaning: Âm đọc dễ, kiểu tên riêng
 percentile: 99
 meaning: Tên riêng Puk
 
-## pul
-
-### telix
-
-percentile: 99
-meaning: Đọc như "pull" rút gọn
-
 ## puo
 
 ### telix
 
 percentile: 98
+
+## puz
 
 ## pye
 
@@ -215,6 +220,8 @@ meaning: Tên riêng Pye
 
 percentile: 96
 meaning: Đọc như "pig" biến thể
+
+## pyl
 
 ## pym
 

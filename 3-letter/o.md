@@ -1,10 +1,12 @@
-# 3-letter @muse.ai — O (33)
+# 3-letter @muse.ai — O (35)
 
 ## oad
 
 ### telix
 
 percentile: 97
+
+## obn
 
 ## ocd
 
@@ -84,6 +86,8 @@ percentile: 97
 ### telix
 
 percentile: 97
+
+## oit
 
 ## oja
 

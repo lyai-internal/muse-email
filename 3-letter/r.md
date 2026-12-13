@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — R (92)
+# 3-letter @muse.ai — R (95)
 
 ## rbh
 
@@ -15,12 +15,6 @@ percentile: 68
 ### telix
 
 percentile: 95
-
-## rcp
-
-### telix
-
-percentile: 68
 
 ## rct
 
@@ -57,6 +51,8 @@ percentile: 74
 ### telix
 
 percentile: 62
+
+## rdz
 
 ## reh
 
@@ -211,6 +207,8 @@ percentile: 69
 
 ## rnj
 
+## rnl
+
 ## rns
 
 ### telix
@@ -329,11 +327,15 @@ meaning: Đồng rupee (viết tắt)
 
 percentile: 99
 
+## rvi
+
 ## rvs
 
 ### telix
 
 percentile: 69
+
+## rvu
 
 ## rwa
 

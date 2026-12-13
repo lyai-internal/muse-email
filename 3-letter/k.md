@@ -4,12 +4,6 @@
 
 ## kca
 
-## kdk
-
-### telix
-
-percentile: 42
-
 ## kdr
 
 ## kdt
@@ -31,8 +25,6 @@ percentile: 94
 ## kfr
 
 ## kfw
-
-## kfy
 
 ## khb
 
@@ -93,6 +85,8 @@ percentile: 45
 
 ## kpd
 
+## kpz
+
 ## kql
 
 ### telix
@@ -139,6 +133,8 @@ percentile: 51
 percentile: 99
 meaning: Đọc như "cup" biến thể
 
+## kvo
+
 ## kwb
 
 ### telix
@@ -146,8 +142,6 @@ meaning: Đọc như "cup" biến thể
 percentile: 45
 
 ## kwf
-
-## kwk
 
 ## kyi
 
@@ -173,3 +167,5 @@ percentile: 42
 ### telix
 
 percentile: 43
+
+## kzv

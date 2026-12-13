@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — W (66)
+# 3-letter @muse.ai — W (65)
 
 ## wab
 
@@ -114,8 +114,6 @@ percentile: 94
 ## wkf
 
 ## wkn
-
-## wlh
 
 ## wmd
 

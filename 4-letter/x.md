@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — X (72)
+# 4-letter @muse.ai — X (74)
 
 ## xabi
 
@@ -192,6 +192,8 @@ percentile: 68
 
 ## xlll
 
+## xmal
+
 ## xoan
 
 ## xoay
@@ -203,6 +205,8 @@ percentile: 68
 percentile: 83
 
 ## xong
+
+## xten
 
 ## xtra
 

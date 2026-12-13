@@ -1,10 +1,4 @@
-# 3-letter @muse.ai — S (37)
-
-## sbc
-
-### telix
-
-percentile: 68
+# 3-letter @muse.ai — S (38)
 
 ## sbl
 
@@ -61,6 +55,8 @@ percentile: 48
 
 percentile: 48
 
+## sgj
+
 ## sgu
 
 ### telix
@@ -82,6 +78,8 @@ percentile: 57
 percentile: 48
 
 ## slb
+
+## sle
 
 ## slf
 

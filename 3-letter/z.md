@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — Z (27)
+# 3-letter @muse.ai — Z (30)
 
 ## zaf
 
@@ -34,6 +34,8 @@ percentile: 94
 
 ## zdt
 
+## zeh
+
 ## zfh
 
 ## zfk
@@ -58,12 +60,6 @@ percentile: 58
 
 ## znk
 
-## znw
-
-### telix
-
-percentile: 49
-
 ## zpm
 
 ### telix
@@ -76,15 +72,21 @@ percentile: 47
 
 ## zrf
 
+## zti
+
 ## ztn
 
 ### telix
 
 percentile: 58
 
+## ztu
+
 ## zud
 
 ## zwn
+
+## zwo
 
 ## zwq
 

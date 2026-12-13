@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — X (7)
+# 3-letter @muse.ai — X (8)
 
 ## xep
 
@@ -19,6 +19,8 @@ percentile: 45
 ### telix
 
 percentile: 58
+
+## xot
 
 ## xpj
 

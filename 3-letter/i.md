@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — I (90)
+# 3-letter @muse.ai — I (96)
 
 ## iab
 
@@ -176,6 +176,8 @@ percentile: 96
 
 percentile: 96
 
+## igl
+
 ## igr
 
 ## iha
@@ -221,6 +223,8 @@ percentile: 97
 ### telix
 
 percentile: 95
+
+## iih
 
 ## ija
 
@@ -281,11 +285,15 @@ percentile: 97
 
 percentile: 97
 
+## iod
+
 ## iom
 
 ### telix
 
 percentile: 97
+
+## iov
 
 ## ioy
 
@@ -319,13 +327,6 @@ percentile: 96
 percentile: 98
 
 ## irj
-
-## irk
-
-### telix
-
-percentile: 99
-meaning: Làm khó chịu (tiếng Anh)
 
 ## irm
 
@@ -371,6 +372,8 @@ percentile: 98
 
 percentile: 96
 
+## iur
+
 ## ivc
 
 ### telix
@@ -378,6 +381,10 @@ percentile: 96
 percentile: 97
 
 ## ivg
+
+## ivl
+
+## iwf
 
 ## iwh
 

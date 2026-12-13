@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — F (78)
+# 3-letter @muse.ai — F (79)
 
 ## fbd
 
@@ -162,19 +162,6 @@ percentile: 95
 
 percentile: 48
 
-## fod
-
-### telix
-
-percentile: 99
-meaning: Đọc như "food" rút gọn
-
-## foh
-
-### telix
-
-percentile: 99
-
 ## foz
 
 ### telix
@@ -218,6 +205,8 @@ percentile: 56
 
 ## frh
 
+## frl
+
 ## frs
 
 ### telix
@@ -227,6 +216,8 @@ percentile: 69
 ## frt
 
 ## frw
+
+## fsg
 
 ## fsl
 
@@ -261,6 +252,8 @@ percentile: 95
 ### telix
 
 percentile: 98
+
+## fva
 
 ## fve
 

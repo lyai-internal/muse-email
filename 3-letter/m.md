@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — M (45)
+# 3-letter @muse.ai — M (48)
 
 ## maq
 
@@ -25,6 +25,8 @@ percentile: 60
 ### telix
 
 percentile: 47
+
+## mdv
 
 ## mej
 
@@ -133,6 +135,8 @@ percentile: 68
 
 percentile: 95
 
+## mvb
+
 ## mvd
 
 ### telix
@@ -144,6 +148,8 @@ percentile: 55
 ### telix
 
 percentile: 95
+
+## mvf
 
 ## mwb
 

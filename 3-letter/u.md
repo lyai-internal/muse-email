@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — U (66)
+# 3-letter @muse.ai — U (77)
 
 ## uac
 
@@ -13,6 +13,10 @@ percentile: 96
 percentile: 96
 
 ## ubn
+
+## ubt
+
+## uby
 
 ## ucd
 
@@ -59,6 +63,8 @@ percentile: 96
 
 percentile: 96
 
+## uef
+
 ## uel
 
 ## uex
@@ -80,6 +86,8 @@ percentile: 96
 percentile: 97
 
 ## ufs
+
+## uft
 
 ## ugd
 
@@ -107,11 +115,17 @@ percentile: 97
 
 percentile: 96
 
+## uhr
+
+## uik
+
 ## uin
 
 ### telix
 
 percentile: 97
+
+## uiz
 
 ## ukh
 
@@ -129,6 +143,8 @@ percentile: 97
 
 percentile: 99
 meaning: Tên riêng Ule
+
+## ulk
 
 ## ull
 
@@ -187,6 +203,8 @@ meaning: Liên từ "và" trong tiếng Đức
 
 ## unf
 
+## unl
+
 ## unq
 
 ## unr
@@ -228,6 +246,8 @@ percentile: 96
 ### telix
 
 percentile: 97
+
+## upr
 
 ## uqd
 
@@ -295,6 +315,8 @@ percentile: 96
 ### telix
 
 percentile: 98
+
+## uvm
 
 ## uvy
 

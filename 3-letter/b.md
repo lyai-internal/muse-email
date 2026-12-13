@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — B (94)
+# 3-letter @muse.ai — B (93)
 
 ## baf
 
@@ -12,12 +12,6 @@ meaning: Tên riêng Baj
 ## baq
 
 ## bcu
-
-### telix
-
-percentile: 95
-
-## bda
 
 ### telix
 
@@ -47,6 +41,8 @@ percentile: 66
 
 ## bdu
 
+## bdv
+
 ## bdy
 
 ### telix
@@ -58,13 +54,6 @@ percentile: 54
 ### telix
 
 percentile: 99
-
-## bem
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Bem; tiếng Bồ Đào Nha: tốt/lành
 
 ## bfk
 
@@ -145,12 +134,6 @@ percentile: 44
 ## blf
 
 ## blh
-
-## blk
-
-### telix
-
-percentile: 50
 
 ## blo
 
@@ -364,3 +347,5 @@ percentile: 44
 ## bza
 
 ## bzf
+
+## bzw

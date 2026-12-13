@@ -58,12 +58,6 @@ percentile: 51
 
 ## ldn
 
-## ldr
-
-### telix
-
-percentile: 73
-
 ## ldt
 
 ### telix
@@ -98,6 +92,8 @@ percentile: 69
 
 ## lgi
 
+## lgm
+
 ## lha
 
 ### telix
@@ -123,6 +119,8 @@ percentile: 95
 ### telix
 
 percentile: 51
+
+## lku
 
 ## lme
 
@@ -232,9 +230,3 @@ percentile: 69
 ### telix
 
 percentile: 95
-
-## lxs
-
-### telix
-
-percentile: 57

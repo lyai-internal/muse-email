@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — H (47)
+# 3-letter @muse.ai — H (48)
 
 ## haf
 
@@ -6,12 +6,6 @@
 
 percentile: 99
 meaning: Đọc như "half" rút gọn
-
-## hbc
-
-### telix
-
-percentile: 55
 
 ## hbi
 
@@ -87,6 +81,8 @@ percentile: 51
 
 percentile: 45
 
+## hne
+
 ## hnq
 
 ## hny
@@ -136,6 +132,8 @@ percentile: 56
 ### telix
 
 percentile: 69
+
+## hsv
 
 ## htb
 

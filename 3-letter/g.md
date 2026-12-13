@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — G (37)
+# 3-letter @muse.ai — G (40)
 
 ## gaf
 
@@ -90,6 +90,8 @@ meaning: Đọc như "geek" biến thể
 
 ## gjt
 
+## gkb
+
 ## gll
 
 ### telix
@@ -120,6 +122,8 @@ percentile: 96
 ### telix
 
 percentile: 67
+
+## gof
 
 ## gpo
 
@@ -177,6 +181,8 @@ percentile: 61
 
 percentile: 99
 meaning: Tên riêng Guk
+
+## gvi
 
 ## gvn
 

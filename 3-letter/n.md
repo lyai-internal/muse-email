@@ -19,12 +19,6 @@ meaning: Tên riêng Naj
 
 percentile: 73
 
-## nbt
-
-### telix
-
-percentile: 73
-
 ## nby
 
 ## nde
@@ -91,6 +85,8 @@ percentile: 57
 
 ## nfk
 
+## nfo
+
 ## nfq
 
 ## nfy
@@ -103,13 +99,6 @@ percentile: 57
 
 percentile: 96
 
-## nha
-
-### telix
-
-percentile: 99
-meaning: Tiếng Việt: nhà (không dấu) — rất dễ nhớ với người Việt
-
 ## nhd
 
 ## nhe
@@ -118,13 +107,6 @@ meaning: Tiếng Việt: nhà (không dấu) — rất dễ nhớ với người
 
 percentile: 99
 meaning: Tiếng Việt: nhé/nhẹ (không dấu)
-
-## nhi
-
-### telix
-
-percentile: 99
-meaning: Tên nữ Việt phổ biến: Nhi
 
 ## nhj
 
@@ -222,6 +204,8 @@ percentile: 96
 
 percentile: 73
 
+## npz
+
 ## nqa
 
 ## nqb
@@ -265,6 +249,8 @@ percentile: 97
 ### telix
 
 percentile: 69
+
+## nrs
 
 ## nry
 

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — V (29)
+# 3-letter @muse.ai — V (37)
 
 ## vad
 
@@ -43,6 +43,8 @@ percentile: 52
 
 percentile: 58
 
+## vfs
+
 ## vfw
 
 ### telix
@@ -66,6 +68,8 @@ meaning: Tên riêng Vij
 
 ## vne
 
+## vno
+
 ## vpd
 
 ### telix
@@ -85,6 +89,8 @@ percentile: 52
 percentile: 95
 
 ## vri
+
+## vro
 
 ## vru
 
@@ -122,8 +128,18 @@ percentile: 70
 
 percentile: 99
 
+## vun
+
 ## vuo
 
 ## vus
 
 ## vut
+
+## vye
+
+## vyl
+
+## vys
+
+## vyt

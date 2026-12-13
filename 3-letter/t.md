@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — T (81)
+# 3-letter @muse.ai — T (80)
 
 ## tbe
 
@@ -41,12 +41,6 @@ percentile: 52
 ### telix
 
 percentile: 62
-
-## tcu
-
-### telix
-
-percentile: 95
 
 ## tcw
 
@@ -104,6 +98,8 @@ percentile: 62
 
 ## tfz
 
+## tgk
+
 ## tgv
 
 ### telix
@@ -115,12 +111,6 @@ percentile: 62
 ### telix
 
 percentile: 48
-
-## thw
-
-### telix
-
-percentile: 57
 
 ## thz
 

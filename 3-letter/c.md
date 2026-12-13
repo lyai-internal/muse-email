@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — C (16)
+# 3-letter @muse.ai — C (17)
 
 ## cag
 
@@ -65,6 +65,8 @@ meaning: Đọc như "sick" biến thể
 
 percentile: 99
 meaning: Đọc như "sip/chip" biến thể
+
+## cke
 
 ## cmv
 

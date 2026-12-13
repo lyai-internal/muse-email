@@ -37,13 +37,6 @@ percentile: 95
 
 percentile: 95
 
-## dej
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Dej
-
 ## dfa
 
 ## dfi
@@ -269,3 +262,5 @@ percentile: 44
 ### telix
 
 percentile: 94
+
+## dzr

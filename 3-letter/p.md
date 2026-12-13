@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — P (41)
+# 3-letter @muse.ai — P (42)
 
 ## pah
 
@@ -115,17 +115,13 @@ percentile: 99
 
 percentile: 51
 
+## pkw
+
 ## plf
 
 ### telix
 
 percentile: 62
-
-## pma
-
-### telix
-
-percentile: 95
 
 ## pmd
 
@@ -141,13 +137,9 @@ percentile: 60
 
 percentile: 68
 
-## pmt
-
-### telix
-
-percentile: 68
-
 ## pns
+
+## pnu
 
 ## poa
 
@@ -199,13 +191,9 @@ meaning: Âm đọc dễ, kiểu tên riêng
 percentile: 99
 meaning: Tên riêng Puk
 
-## puo
-
-### telix
-
-percentile: 98
-
 ## puz
+
+## pvo
 
 ## pye
 
@@ -228,3 +216,5 @@ meaning: Đọc như "pig" biến thể
 ### telix
 
 percentile: 55
+
+## pys

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — O (35)
+# 3-letter @muse.ai — O (39)
 
 ## oad
 
@@ -8,12 +8,7 @@ percentile: 97
 
 ## obn
 
-## ocd
-
-### telix
-
-percentile: 99
-meaning: Rối loạn ám ảnh cưỡng chế (OCD)
+## odu
 
 ## oed
 
@@ -33,17 +28,13 @@ percentile: 97
 
 percentile: 95
 
-## ofe
-
-### telix
-
-percentile: 98
-
 ## ofr
 
 ### telix
 
 percentile: 97
+
+## oge
 
 ## ogh
 
@@ -56,6 +47,8 @@ percentile: 97
 ### telix
 
 percentile: 98
+
+## ogn
 
 ## ohd
 
@@ -95,11 +88,15 @@ percentile: 97
 
 percentile: 98
 
+## oje
+
 ## ojt
 
 ### telix
 
 percentile: 96
+
+## ols
 
 ## olt
 
@@ -131,12 +128,6 @@ percentile: 97
 
 percentile: 97
 
-## opr
-
-### telix
-
-percentile: 98
-
 ## orf
 
 ### telix
@@ -167,11 +158,15 @@ percentile: 98
 
 percentile: 96
 
+## ouk
+
 ## oul
 
 ### telix
 
 percentile: 97
+
+## ouz
 
 ## owh
 

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — I (72)
+# 3-letter @muse.ai — I (69)
 
 ## ial
 
@@ -57,12 +57,6 @@ percentile: 96
 ### telix
 
 percentile: 96
-
-## idj
-
-### telix
-
-percentile: 95
 
 ## idt
 
@@ -160,12 +154,6 @@ percentile: 96
 
 ## ijy
 
-## ikf
-
-### telix
-
-percentile: 95
-
 ## iks
 
 ## ilb
@@ -243,12 +231,6 @@ percentile: 97
 ## ivl
 
 ## iwf
-
-## iwz
-
-### telix
-
-percentile: 95
 
 ## iyb
 

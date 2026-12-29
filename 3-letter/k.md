@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — K (45)
+# 3-letter @muse.ai — K (44)
 
 ## kbf
 
@@ -11,12 +11,6 @@
 ### telix
 
 percentile: 51
-
-## kfa
-
-### telix
-
-percentile: 94
 
 ## kfi
 

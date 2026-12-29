@@ -1,16 +1,10 @@
-# 3-letter @muse.ai — Z (27)
+# 3-letter @muse.ai — Z (26)
 
 ## zba
 
 ## zbk
 
 ## zbr
-
-## zde
-
-### telix
-
-percentile: 94
 
 ## zdt
 

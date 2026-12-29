@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — V (32)
+# 3-letter @muse.ai — V (31)
 
 ## vap
 
@@ -55,12 +55,6 @@ percentile: 55
 ### telix
 
 percentile: 52
-
-## vra
-
-### telix
-
-percentile: 95
 
 ## vri
 

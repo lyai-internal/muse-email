@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — W (61)
+# 3-letter @muse.ai — W (56)
 
 ## wab
 
@@ -44,12 +44,6 @@ percentile: 45
 
 percentile: 99
 meaning: Thán từ (tiếng Anh)
-
-## wfa
-
-### telix
-
-percentile: 95
 
 ## wfd
 
@@ -105,21 +99,9 @@ percentile: 99
 
 ## wjt
 
-## wka
-
-### telix
-
-percentile: 94
-
 ## wkf
 
 ## wkn
-
-## wme
-
-### telix
-
-percentile: 95
 
 ## wmr
 
@@ -155,12 +137,6 @@ percentile: 70
 
 percentile: 99
 meaning: Tên riêng Woj
-
-## wpk
-
-### telix
-
-percentile: 94
 
 ## wqa
 
@@ -227,9 +203,3 @@ percentile: 70
 ### telix
 
 percentile: 99
-
-## wza
-
-### telix
-
-percentile: 94

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — D (44)
+# 3-letter @muse.ai — D (42)
 
 ## dbe
 
@@ -20,12 +20,6 @@ percentile: 95
 
 ## dfa
 
-## dfu
-
-### telix
-
-percentile: 94
-
 ## dgn
 
 ## dgp
@@ -33,12 +27,6 @@ percentile: 94
 ### telix
 
 percentile: 60
-
-## dka
-
-### telix
-
-percentile: 94
 
 ## dkh
 

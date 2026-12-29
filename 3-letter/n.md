@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — N (92)
+# 3-letter @muse.ai — N (91)
 
 ## naf
 
@@ -300,12 +300,6 @@ percentile: 62
 ## nyf
 
 ## nyh
-
-## nyi
-
-### telix
-
-percentile: 95
 
 ## nyj
 

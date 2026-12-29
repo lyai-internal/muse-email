@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — E (35)
+# 3-letter @muse.ai — E (34)
 
 ## ead
 
@@ -9,12 +9,6 @@ percentile: 97
 ## ebs
 
 ## edv
-
-## eeh
-
-### telix
-
-percentile: 94
 
 ## egh
 

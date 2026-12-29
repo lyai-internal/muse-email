@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — Y (60)
+# 3-letter @muse.ai — Y (57)
 
 ## yav
 
@@ -40,12 +40,6 @@ percentile: 62
 
 percentile: 95
 
-## yde
-
-### telix
-
-percentile: 95
-
 ## ydf
 
 ### telix
@@ -77,12 +71,6 @@ percentile: 45
 ### telix
 
 percentile: 63
-
-## yhe
-
-### telix
-
-percentile: 95
 
 ## yja
 
@@ -125,12 +113,6 @@ percentile: 96
 ### telix
 
 percentile: 96
-
-## yme
-
-### telix
-
-percentile: 95
 
 ## ynf
 

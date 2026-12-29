@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — H (42)
+# 3-letter @muse.ai — H (37)
 
 ## hbi
 
@@ -13,12 +13,6 @@
 ### telix
 
 percentile: 99
-
-## hfa
-
-### telix
-
-percentile: 95
 
 ## hfl
 
@@ -74,12 +68,6 @@ percentile: 45
 
 percentile: 51
 
-## hqa
-
-### telix
-
-percentile: 94
-
 ## hqd
 
 ## hqk
@@ -118,12 +106,6 @@ percentile: 69
 
 ## htb
 
-## hte
-
-### telix
-
-percentile: 95
-
 ## htf
 
 ### telix
@@ -150,19 +132,7 @@ percentile: 95
 
 ## hwy
 
-## hza
-
-### telix
-
-percentile: 94
-
 ## hzi
-
-### telix
-
-percentile: 94
-
-## hzu
 
 ### telix
 

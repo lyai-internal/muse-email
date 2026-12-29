@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — J (35)
+# 3-letter @muse.ai — J (33)
 
 ## jbn
 
@@ -46,12 +46,6 @@ percentile: 43
 
 percentile: 56
 
-## jmo
-
-### telix
-
-percentile: 94
-
 ## jna
 
 ## jnh
@@ -87,12 +81,6 @@ percentile: 56
 ## jrt
 
 ## jrw
-
-## jsa
-
-### telix
-
-percentile: 95
 
 ## jtf
 

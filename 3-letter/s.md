@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — S (34)
+# 3-letter @muse.ai — S (31)
 
 ## sbl
 
@@ -22,12 +22,6 @@ percentile: 62
 
 ## sfh
 
-## sfi
-
-### telix
-
-percentile: 95
-
 ## sfk
 
 ### telix
@@ -43,12 +37,6 @@ percentile: 48
 percentile: 48
 
 ## sgj
-
-## sgu
-
-### telix
-
-percentile: 95
 
 ## sjn
 
@@ -111,12 +99,6 @@ percentile: 74
 ### telix
 
 percentile: 69
-
-## svu
-
-### telix
-
-percentile: 95
 
 ## swr
 

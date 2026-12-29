@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — L (51)
+# 3-letter @muse.ai — L (47)
 
 ## lbd
 
@@ -75,25 +75,7 @@ percentile: 69
 
 ## lgm
 
-## lha
-
-### telix
-
-percentile: 95
-
-## lhu
-
-### telix
-
-percentile: 95
-
 ## lja
-
-## lke
-
-### telix
-
-percentile: 95
 
 ## lkg
 
@@ -180,9 +162,3 @@ percentile: 73
 ### telix
 
 percentile: 69
-
-## lwo
-
-### telix
-
-percentile: 95

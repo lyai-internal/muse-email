@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — G (34)
+# 3-letter @muse.ai — G (33)
 
 ## gaf
 
@@ -20,12 +20,6 @@ percentile: 54
 ### telix
 
 percentile: 54
-
-## gce
-
-### telix
-
-percentile: 95
 
 ## gde
 

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — O (20)
+# 3-letter @muse.ai — O (19)
 
 ## oad
 
@@ -21,12 +21,6 @@ percentile: 97
 ### telix
 
 percentile: 97
-
-## oex
-
-### telix
-
-percentile: 95
 
 ## oge
 

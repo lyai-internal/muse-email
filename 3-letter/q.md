@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — Q (79)
+# 3-letter @muse.ai — Q (78)
 
 ## qad
 
@@ -209,12 +209,6 @@ percentile: 48
 ### telix
 
 percentile: 48
-
-## qsa
-
-### telix
-
-percentile: 95
 
 ## qsb
 

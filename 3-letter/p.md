@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — P (28)
+# 3-letter @muse.ai — P (27)
 
 ## pba
 
@@ -55,12 +55,6 @@ percentile: 95
 ### telix
 
 percentile: 62
-
-## pgi
-
-### telix
-
-percentile: 95
 
 ## phu
 

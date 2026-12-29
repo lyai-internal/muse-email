@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — R (90)
+# 3-letter @muse.ai — R (87)
 
 ## rbh
 
@@ -99,12 +99,6 @@ percentile: 69
 ### telix
 
 percentile: 62
-
-## rhi
-
-### telix
-
-percentile: 95
 
 ## rhn
 
@@ -252,13 +246,6 @@ percentile: 57
 
 ## rqu
 
-## rry
-
-### telix
-
-percentile: 94
-meaning: Đọc như "rye" biến thể
-
 ## rsb
 
 ## rsf
@@ -266,12 +253,6 @@ meaning: Đọc như "rye" biến thể
 ### telix
 
 percentile: 69
-
-## rsj
-
-### telix
-
-percentile: 94
 
 ## rsy
 

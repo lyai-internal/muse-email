@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — F (75)
+# 3-letter @muse.ai — F (72)
 
 ## fbd
 
@@ -106,12 +106,6 @@ percentile: 69
 
 ## flw
 
-## fmi
-
-### telix
-
-percentile: 95
-
 ## fmk
 
 ### telix
@@ -205,18 +199,6 @@ percentile: 69
 percentile: 69
 
 ## fso
-
-### telix
-
-percentile: 95
-
-## fsu
-
-### telix
-
-percentile: 95
-
-## fta
 
 ### telix
 

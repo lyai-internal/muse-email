@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — T (73)
+# 3-letter @muse.ai — T (72)
 
 ## tbe
 
@@ -99,12 +99,6 @@ percentile: 48
 ### telix
 
 percentile: 52
-
-## tje
-
-### telix
-
-percentile: 95
 
 ## tjf
 

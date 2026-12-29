@@ -1,10 +1,4 @@
-# 3-letter @muse.ai — L (56)
-
-## lba
-
-### telix
-
-percentile: 96
+# 3-letter @muse.ai — L (51)
 
 ## lbd
 
@@ -24,12 +18,6 @@ percentile: 67
 
 percentile: 99
 meaning: Đọc như "lace" rút gọn
-
-## lci
-
-### telix
-
-percentile: 96
 
 ## lcr
 
@@ -115,12 +103,6 @@ percentile: 51
 
 ## lku
 
-## lme
-
-### telix
-
-percentile: 96
-
 ## lmg
 
 ### telix
@@ -175,12 +157,6 @@ percentile: 56
 
 ## lrd
 
-## lre
-
-### telix
-
-percentile: 97
-
 ## lrf
 
 ## lsb
@@ -194,12 +170,6 @@ percentile: 73
 ## lsr
 
 ## ltb
-
-## lto
-
-### telix
-
-percentile: 97
 
 ## ltq
 

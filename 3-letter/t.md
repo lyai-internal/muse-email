@@ -1,12 +1,6 @@
-# 3-letter @muse.ai — T (77)
+# 3-letter @muse.ai — T (73)
 
 ## tbe
-
-### telix
-
-percentile: 96
-
-## tbi
 
 ### telix
 
@@ -21,12 +15,6 @@ percentile: 96
 percentile: 68
 
 ## tbn
-
-## tbo
-
-### telix
-
-percentile: 96
 
 ## tbq
 
@@ -44,12 +32,6 @@ percentile: 62
 
 ## tcw
 
-## tda
-
-### telix
-
-percentile: 96
-
 ## tdb
 
 ## tdf
@@ -59,12 +41,6 @@ percentile: 96
 percentile: 62
 
 ## tdh
-
-## tdi
-
-### telix
-
-percentile: 96
 
 ## tdq
 

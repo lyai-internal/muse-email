@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — P (30)
+# 3-letter @muse.ai — P (28)
 
 ## pba
 
@@ -109,24 +109,11 @@ percentile: 68
 
 ## prl
 
-## pte
-
-### telix
-
-percentile: 96
-
 ## pth
 
 ## puz
 
 ## pvo
-
-## pyg
-
-### telix
-
-percentile: 96
-meaning: Đọc như "pig" biến thể
 
 ## pyl
 

@@ -1,16 +1,10 @@
-# 3-letter @muse.ai — E (44)
+# 3-letter @muse.ai — E (35)
 
 ## ead
 
 ### telix
 
 percentile: 97
-
-## eah
-
-### telix
-
-percentile: 96
 
 ## ebs
 
@@ -21,12 +15,6 @@ percentile: 96
 ### telix
 
 percentile: 94
-
-## efc
-
-### telix
-
-percentile: 96
 
 ## egh
 
@@ -53,12 +41,6 @@ percentile: 97
 percentile: 96
 
 ## eib
-
-## eig
-
-### telix
-
-percentile: 97
 
 ## eih
 
@@ -102,59 +84,23 @@ percentile: 97
 percentile: 99
 meaning: Cuối tháng (end of month)
 
-## epr
-
-### telix
-
-percentile: 97
-
 ## epu
 
 ## eqi
-
-## erh
-
-### telix
-
-percentile: 97
 
 ## erj
 
 ## erz
 
-## esb
-
-### telix
-
-percentile: 97
-
 ## esf
 
 ## ety
-
-## eua
-
-### telix
-
-percentile: 95
 
 ## euh
 
 ### telix
 
 percentile: 96
-
-## eui
-
-### telix
-
-percentile: 95
-
-## eul
-
-### telix
-
-percentile: 97
 
 ## eut
 

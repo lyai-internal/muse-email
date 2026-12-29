@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — N (94)
+# 3-letter @muse.ai — N (92)
 
 ## naf
 
@@ -181,12 +181,6 @@ percentile: 73
 
 percentile: 69
 
-## nme
-
-### telix
-
-percentile: 96
-
 ## nmh
 
 ## nmw
@@ -228,12 +222,6 @@ percentile: 57
 percentile: 57
 
 ## nqy
-
-## nra
-
-### telix
-
-percentile: 97
 
 ## nrd
 

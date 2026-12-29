@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — U (74)
+# 3-letter @muse.ai — U (62)
 
 ## uac
 
@@ -17,12 +17,6 @@ percentile: 96
 ## ubt
 
 ## uby
-
-## ucd
-
-### telix
-
-percentile: 96
 
 ## uck
 
@@ -119,23 +113,11 @@ percentile: 96
 
 ## uik
 
-## uin
-
-### telix
-
-percentile: 97
-
 ## uiz
 
 ## ukh
 
 ## ulb
-
-## uld
-
-### telix
-
-percentile: 97
 
 ## ulk
 
@@ -145,19 +127,7 @@ percentile: 97
 
 percentile: 95
 
-## ulm
-
-### telix
-
-percentile: 97
-
 ## uln
-
-## uly
-
-### telix
-
-percentile: 97
 
 ## umh
 
@@ -165,19 +135,7 @@ percentile: 97
 
 percentile: 96
 
-## uml
-
-### telix
-
-percentile: 97
-
 ## umq
-
-## ums
-
-### telix
-
-percentile: 97
 
 ## umw
 
@@ -209,25 +167,7 @@ percentile: 98
 
 ## uop
 
-## upd
-
-### telix
-
-percentile: 96
-
 ## upl
-
-### telix
-
-percentile: 97
-
-## upm
-
-### telix
-
-percentile: 96
-
-## upn
 
 ### telix
 
@@ -265,12 +205,6 @@ percentile: 97
 
 ## utl
 
-## utv
-
-### telix
-
-percentile: 97
-
 ## utw
 
 ### telix
@@ -288,12 +222,6 @@ percentile: 95
 ### telix
 
 percentile: 96
-
-## uve
-
-### telix
-
-percentile: 98
 
 ## uvm
 

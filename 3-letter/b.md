@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — B (88)
+# 3-letter @muse.ai — B (85)
 
 ## baf
 
@@ -60,12 +60,6 @@ percentile: 61
 
 percentile: 44
 
-## bga
-
-### telix
-
-percentile: 95
-
 ## bgt
 
 ### telix
@@ -75,12 +69,6 @@ percentile: 66
 ## bhb
 
 ## bhd
-
-## bhi
-
-### telix
-
-percentile: 95
 
 ## bhk
 
@@ -285,12 +273,6 @@ percentile: 61
 percentile: 50
 
 ## bwy
-
-## bya
-
-### telix
-
-percentile: 95
 
 ## byf
 

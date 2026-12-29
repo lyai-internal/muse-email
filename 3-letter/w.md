@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — W (63)
+# 3-letter @muse.ai — W (61)
 
 ## wab
 
@@ -206,12 +206,6 @@ percentile: 96
 
 percentile: 49
 
-## wro
-
-### telix
-
-percentile: 96
-
 ## wrq
 
 ### telix
@@ -227,12 +221,6 @@ percentile: 70
 ## wtd
 
 ## wtq
-
-## wue
-
-### telix
-
-percentile: 98
 
 ## wur
 

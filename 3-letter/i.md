@@ -1,10 +1,4 @@
-# 3-letter @muse.ai — I (87)
-
-## iab
-
-### telix
-
-percentile: 97
+# 3-letter @muse.ai — I (72)
 
 ## ial
 
@@ -15,12 +9,6 @@ percentile: 97
 ## iar
 
 ## iaw
-
-### telix
-
-percentile: 96
-
-## iay
 
 ### telix
 
@@ -64,12 +52,6 @@ percentile: 96
 
 percentile: 96
 
-## icm
-
-### telix
-
-percentile: 97
-
 ## idh
 
 ### telix
@@ -83,12 +65,6 @@ percentile: 96
 percentile: 95
 
 ## idt
-
-## idw
-
-### telix
-
-percentile: 96
 
 ## ied
 
@@ -123,27 +99,9 @@ percentile: 97
 
 percentile: 97
 
-## ift
-
-### telix
-
-percentile: 97
-
-## ify
-
-### telix
-
-percentile: 96
-
 ## igd
 
 ## igf
-
-### telix
-
-percentile: 96
-
-## igh
 
 ### telix
 
@@ -167,19 +125,7 @@ percentile: 98
 
 percentile: 97
 
-## ihm
-
-### telix
-
-percentile: 96
-
 ## ihn
-
-### telix
-
-percentile: 97
-
-## ihr
 
 ### telix
 
@@ -240,27 +186,9 @@ percentile: 97
 
 percentile: 97
 
-## iob
-
-### telix
-
-percentile: 97
-
 ## iod
 
-## iom
-
-### telix
-
-percentile: 97
-
 ## iov
-
-## ioy
-
-### telix
-
-percentile: 96
 
 ## iqd
 
@@ -294,12 +222,6 @@ percentile: 98
 
 percentile: 97
 
-## isf
-
-### telix
-
-percentile: 97
-
 ## itb
 
 ## itd
@@ -307,12 +229,6 @@ percentile: 97
 ### telix
 
 percentile: 98
-
-## iud
-
-### telix
-
-percentile: 96
 
 ## iur
 
@@ -327,12 +243,6 @@ percentile: 97
 ## ivl
 
 ## iwf
-
-## iwh
-
-### telix
-
-percentile: 96
 
 ## iwz
 

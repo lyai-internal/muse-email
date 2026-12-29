@@ -1,10 +1,4 @@
-# 3-letter @muse.ai — C (10)
-
-## cbe
-
-### telix
-
-percentile: 95
+# 3-letter @muse.ai — C (9)
 
 ## cbl
 

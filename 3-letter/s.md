@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — S (35)
+# 3-letter @muse.ai — S (34)
 
 ## sbl
 
@@ -7,12 +7,6 @@
 ### telix
 
 percentile: 52
-
-## sdi
-
-### telix
-
-percentile: 96
 
 ## sdq
 

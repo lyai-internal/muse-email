@@ -1,60 +1,12 @@
-# 3-letter @muse.ai — A (55)
-
-## aek
-
-### telix
-
-percentile: 95
-
-## aey
-
-### telix
-
-percentile: 96
-
-## afb
-
-### telix
-
-percentile: 96
+# 3-letter @muse.ai — A (36)
 
 ## afq
-
-## afr
-
-### telix
-
-percentile: 97
 
 ## afw
 
 ## afz
 
-## agh
-
-### telix
-
-percentile: 96
-
-## ahf
-
-### telix
-
-percentile: 96
-
-## ahq
-
-### telix
-
-percentile: 95
-
 ## aht
-
-## ahw
-
-### telix
-
-percentile: 96
 
 ## ahz
 
@@ -76,25 +28,7 @@ percentile: 95
 
 ## alj
 
-## alq
-
-### telix
-
-percentile: 96
-
-## alw
-
-### telix
-
-percentile: 97
-
 ## amq
-
-## aof
-
-### telix
-
-percentile: 96
 
 ## aqb
 
@@ -124,55 +58,7 @@ percentile: 95
 
 ## aqt
 
-## arj
-
-### telix
-
-percentile: 96
-
-## asg
-
-### telix
-
-percentile: 97
-
-## asw
-
-### telix
-
-percentile: 97
-
-## atd
-
-### telix
-
-percentile: 97
-
 ## atq
-
-## auf
-
-### telix
-
-percentile: 96
-
-## auh
-
-### telix
-
-percentile: 96
-
-## avm
-
-### telix
-
-percentile: 96
-
-## avr
-
-### telix
-
-percentile: 97
 
 ## awf
 

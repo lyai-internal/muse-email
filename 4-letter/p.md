@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — P (513)
+# 4-letter @muse.ai — P (505)
 
 ## paai
 
@@ -86,12 +86,6 @@ percentile: 64
 ## pagi
 
 ## pagl
-
-## pago
-
-### telix
-
-percentile: 90
 
 ## paha
 
@@ -234,12 +228,6 @@ percentile: 75
 ### telix
 
 percentile: 75
-
-## pare
-
-### telix
-
-percentile: 92
 
 ## parl
 
@@ -456,12 +444,6 @@ percentile: 82
 ### telix
 
 percentile: 47
-
-## pedi
-
-### telix
-
-percentile: 90
 
 ## peds
 
@@ -867,12 +849,6 @@ percentile: 90
 
 percentile: 90
 
-## pice
-
-### telix
-
-percentile: 90
-
 ## pict
 
 ## pidi
@@ -945,19 +921,7 @@ percentile: 93
 
 ## pils
 
-## pilu
-
-### telix
-
-percentile: 90
-
 ## pilz
-
-## pima
-
-### telix
-
-percentile: 90
 
 ## pimm
 
@@ -1167,12 +1131,6 @@ percentile: 74
 
 percentile: 86
 
-## poda
-
-### telix
-
-percentile: 90
-
 ## pode
 
 ### telix
@@ -1266,12 +1224,6 @@ percentile: 85
 ## polu
 
 ## polz
-
-## pomo
-
-### telix
-
-percentile: 90
 
 ## poms
 

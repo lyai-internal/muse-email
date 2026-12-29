@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — Y (1401)
+# 4-letter @muse.ai — Y (1398)
 
 ## yaad
 
@@ -870,12 +870,6 @@ percentile: 58
 
 percentile: 66
 
-## yero
-
-### telix
-
-percentile: 91
-
 ## yers
 
 ## yesh
@@ -1531,12 +1525,6 @@ percentile: 88
 percentile: 78
 
 ## yiri
-
-### telix
-
-percentile: 91
-
-## yisa
 
 ### telix
 
@@ -2507,12 +2495,6 @@ percentile: 47
 ### telix
 
 percentile: 28
-
-## yore
-
-### telix
-
-percentile: 91
 
 ## yorn
 

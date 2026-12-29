@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — L (1750)
+# 4-letter @muse.ai — L (1745)
 
 ## laak
 
@@ -560,12 +560,6 @@ percentile: 67
 ## laus
 
 ## laut
-
-## lavo
-
-### telix
-
-percentile: 90
 
 ## lavu
 
@@ -1775,12 +1769,6 @@ percentile: 69
 
 ## liez
 
-## lifa
-
-### telix
-
-percentile: 90
-
 ## lifu
 
 ## lihd
@@ -1898,18 +1886,6 @@ percentile: 93
 ## liur
 
 ## lius
-
-## liva
-
-### telix
-
-percentile: 90
-
-## livi
-
-### telix
-
-percentile: 90
 
 ## livr
 
@@ -3344,12 +3320,6 @@ percentile: 73
 ### telix
 
 percentile: 73
-
-## lova
-
-### telix
-
-percentile: 90
 
 ## lows
 

@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — N (1470)
+# 4-letter @muse.ai — N (1455)
 
 ## naah
 
@@ -129,12 +129,6 @@ percentile: 90
 percentile: 46
 
 ## nafh
-
-## nafi
-
-### telix
-
-percentile: 90
 
 ## nafl
 
@@ -933,12 +927,6 @@ percentile: 85
 
 percentile: 92
 
-## neda
-
-### telix
-
-percentile: 92
-
 ## nedr
 
 ## neee
@@ -1001,12 +989,6 @@ percentile: 79
 
 percentile: 88
 
-## nelu
-
-### telix
-
-percentile: 92
-
 ## nelz
 
 ## nems
@@ -1039,12 +1021,6 @@ percentile: 94
 
 percentile: 94
 
-## netu
-
-### telix
-
-percentile: 92
-
 ## neud
 
 ## neue
@@ -1067,19 +1043,7 @@ percentile: 62
 
 percentile: 80
 
-## nevo
-
-### telix
-
-percentile: 91
-
 ## nevv
-
-## neyo
-
-### telix
-
-percentile: 91
 
 ## neyu
 
@@ -1653,12 +1617,6 @@ percentile: 73
 
 ## niat
 
-## niba
-
-### telix
-
-percentile: 92
-
 ## nibe
 
 ## nich
@@ -1666,18 +1624,6 @@ percentile: 92
 ### telix
 
 percentile: 71
-
-## nici
-
-### telix
-
-percentile: 92
-
-## nido
-
-### telix
-
-percentile: 92
 
 ## nids
 
@@ -1706,18 +1652,6 @@ percentile: 79
 ### telix
 
 percentile: 87
-
-## nige
-
-### telix
-
-percentile: 92
-
-## nigu
-
-### telix
-
-percentile: 90
 
 ## niia
 
@@ -1848,12 +1782,6 @@ percentile: 65
 ### telix
 
 percentile: 73
-
-## niva
-
-### telix
-
-percentile: 91
 
 ## nixe
 
@@ -2589,12 +2517,6 @@ percentile: 84
 
 percentile: 54
 
-## noga
-
-### telix
-
-percentile: 92
-
 ## noge
 
 ### telix
@@ -2620,12 +2542,6 @@ percentile: 79
 ### telix
 
 percentile: 84
-
-## nome
-
-### telix
-
-percentile: 92
 
 ## noms
 
@@ -3812,12 +3728,6 @@ percentile: 82
 ## nuql
 
 ## nurj
-
-## nuru
-
-### telix
-
-percentile: 90
 
 ## nury
 

@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — V (380)
+# 4-letter @muse.ai — V (371)
 
 ## vaah
 
@@ -104,18 +104,6 @@ percentile: 71
 
 percentile: 77
 
-## vase
-
-### telix
-
-percentile: 91
-
-## vasi
-
-### telix
-
-percentile: 91
-
 ## vass
 
 ## vasy
@@ -123,12 +111,6 @@ percentile: 91
 ## vata
 
 ## vati
-
-## vato
-
-### telix
-
-percentile: 91
 
 ## vats
 
@@ -380,12 +362,6 @@ percentile: 88
 
 ## venh
 
-## veno
-
-### telix
-
-percentile: 91
-
 ## vens
 
 ## vent
@@ -443,12 +419,6 @@ percentile: 66
 ## vesu
 
 ## vesy
-
-## veta
-
-### telix
-
-percentile: 91
 
 ## vete
 
@@ -679,12 +649,6 @@ percentile: 91
 
 ## vist
 
-## vite
-
-### telix
-
-percentile: 91
-
 ## vith
 
 ### telix
@@ -849,18 +813,6 @@ percentile: 77
 
 ## vojo
 
-## vola
-
-### telix
-
-percentile: 91
-
-## vole
-
-### telix
-
-percentile: 91
-
 ## voli
 
 ## volk
@@ -984,12 +936,6 @@ percentile: 91
 ## voth
 
 ## voti
-
-## voto
-
-### telix
-
-percentile: 91
 
 ## vott
 

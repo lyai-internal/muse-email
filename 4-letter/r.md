@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — R (938)
+# 4-letter @muse.ai — R (937)
 
 ## raaa
 
@@ -458,12 +458,6 @@ percentile: 87
 ## rawa
 
 ## rawh
-
-## rawi
-
-### telix
-
-percentile: 91
 
 ## rawk
 

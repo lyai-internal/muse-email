@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — T (2182)
+# 4-letter @muse.ai — T (2181)
 
 ## taal
 
@@ -97,12 +97,6 @@ percentile: 79
 ## taem
 
 ## taet
-
-## tafa
-
-### telix
-
-percentile: 91
 
 ## tafe
 

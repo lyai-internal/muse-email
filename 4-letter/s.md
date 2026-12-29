@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — S (1737)
+# 4-letter @muse.ai — S (1732)
 
 ## saaf
 
@@ -118,12 +118,6 @@ percentile: 90
 
 percentile: 79
 
-## safa
-
-### telix
-
-percentile: 91
-
 ## safh
 
 ## safj
@@ -135,12 +129,6 @@ percentile: 91
 ### telix
 
 percentile: 77
-
-## safo
-
-### telix
-
-percentile: 91
 
 ## safr
 
@@ -545,12 +533,6 @@ percentile: 85
 ## saxx
 
 ## sayd
-
-## saye
-
-### telix
-
-percentile: 91
 
 ## sayi
 
@@ -1302,12 +1284,6 @@ percentile: 64
 ## setz
 
 ## seus
-
-## seve
-
-### telix
-
-percentile: 91
 
 ## sevi
 
@@ -2234,12 +2210,6 @@ percentile: 85
 ### telix
 
 percentile: 82
-
-## siyi
-
-### telix
-
-percentile: 91
 
 ## siza
 

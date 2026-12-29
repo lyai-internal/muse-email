@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — H (1171)
+# 4-letter @muse.ai — H (1167)
 
 ## haaa
 
@@ -299,12 +299,6 @@ percentile: 78
 percentile: 53
 
 ## hakw
-
-## hala
-
-### telix
-
-percentile: 90
 
 ## halb
 
@@ -1113,18 +1107,6 @@ percentile: 63
 ### telix
 
 percentile: 78
-
-## hena
-
-### telix
-
-percentile: 90
-
-## hene
-
-### telix
-
-percentile: 90
 
 ## henk
 
@@ -2262,12 +2244,6 @@ percentile: 44
 ### telix
 
 percentile: 78
-
-## hore
-
-### telix
-
-percentile: 90
 
 ## hors
 

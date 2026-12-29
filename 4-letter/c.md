@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — C (401)
+# 4-letter @muse.ai — C (396)
 
 ## caal
 
@@ -164,12 +164,6 @@ percentile: 68
 
 percentile: 89
 
-## cana
-
-### telix
-
-percentile: 91
-
 ## cang
 
 ### telix
@@ -224,12 +218,6 @@ percentile: 79
 ### telix
 
 percentile: 70
-
-## caso
-
-### telix
-
-percentile: 91
 
 ## casu
 
@@ -421,12 +409,6 @@ percentile: 76
 
 ## cele
 
-## celo
-
-### telix
-
-percentile: 91
-
 ## celt
 
 ### telix
@@ -434,12 +416,6 @@ percentile: 91
 percentile: 79
 
 ## cemi
-
-## cena
-
-### telix
-
-percentile: 91
 
 ## ceni
 
@@ -488,12 +464,6 @@ percentile: 75
 percentile: 70
 
 ## ceri
-
-### telix
-
-percentile: 91
-
-## cesa
 
 ### telix
 

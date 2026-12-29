@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — B (1843)
+# 4-letter @muse.ai — B (1828)
 
 ## baaa
 
@@ -516,12 +516,6 @@ percentile: 70
 
 ## basd
 
-## basi
-
-### telix
-
-percentile: 91
-
 ## basl
 
 ## basm
@@ -549,12 +543,6 @@ percentile: 88
 ## basw
 
 ## basy
-
-## bate
-
-### telix
-
-percentile: 91
 
 ## batk
 
@@ -1230,12 +1218,6 @@ percentile: 91
 
 percentile: 88
 
-## bena
-
-### telix
-
-percentile: 91
-
 ## benk
 
 ## benu
@@ -1266,12 +1248,6 @@ percentile: 72
 
 percentile: 75
 
-## besa
-
-### telix
-
-percentile: 91
-
 ## bese
 
 ### telix
@@ -1285,24 +1261,6 @@ percentile: 91
 percentile: 70
 
 ## besi
-
-## beso
-
-### telix
-
-percentile: 91
-
-## bete
-
-### telix
-
-percentile: 91
-
-## beti
-
-### telix
-
-percentile: 91
 
 ## betz
 
@@ -1864,12 +1822,6 @@ percentile: 81
 
 ## biks
 
-## bile
-
-### telix
-
-percentile: 91
-
 ## bilh
 
 ## bilk
@@ -1909,18 +1861,6 @@ percentile: 88
 ### telix
 
 percentile: 86
-
-## bina
-
-### telix
-
-percentile: 91
-
-## bine
-
-### telix
-
-percentile: 91
 
 ## binj
 
@@ -1985,12 +1925,6 @@ percentile: 79
 ## bisu
 
 ## bith
-
-## biti
-
-### telix
-
-percentile: 91
 
 ## bitt
 
@@ -3163,18 +3097,6 @@ percentile: 79
 
 ## boks
 
-## bola
-
-### telix
-
-percentile: 91
-
-## bole
-
-### telix
-
-percentile: 91
-
 ## boll
 
 ### telix
@@ -3247,12 +3169,6 @@ percentile: 76
 
 percentile: 75
 
-## bore
-
-### telix
-
-percentile: 91
-
 ## borr
 
 ## borz
@@ -3270,12 +3186,6 @@ percentile: 91
 ## boso
 
 ## bost
-
-## bote
-
-### telix
-
-percentile: 91
 
 ## bouc
 

@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — F (1023)
+# 4-letter @muse.ai — F (1013)
 
 ## faan
 
@@ -184,12 +184,6 @@ percentile: 90
 
 ## falh
 
-## fali
-
-### telix
-
-percentile: 90
-
 ## falk
 
 ### telix
@@ -227,12 +221,6 @@ percentile: 53
 ## famy
 
 ## fand
-
-## fane
-
-### telix
-
-percentile: 90
 
 ## fanh
 
@@ -356,12 +344,6 @@ percentile: 60
 ### telix
 
 percentile: 64
-
-## fati
-
-### telix
-
-percentile: 90
 
 ## fatk
 
@@ -619,12 +601,6 @@ percentile: 38
 
 ## feiv
 
-## fela
-
-### telix
-
-percentile: 90
-
 ## feld
 
 ### telix
@@ -653,12 +629,6 @@ percentile: 64
 ## femm
 
 ## fena
-
-## fene
-
-### telix
-
-percentile: 90
 
 ## fenr
 
@@ -696,12 +666,6 @@ percentile: 76
 
 percentile: 70
 
-## fere
-
-### telix
-
-percentile: 90
-
 ## ferm
 
 ## fers
@@ -729,12 +693,6 @@ percentile: 90
 percentile: 90
 
 ## feti
-
-## feto
-
-### telix
-
-percentile: 90
 
 ## fets
 
@@ -1040,31 +998,13 @@ percentile: 87
 
 ## fips
 
-## fira
-
-### telix
-
-percentile: 90
-
 ## firq
 
 ## firt
 
-## fisa
-
-### telix
-
-percentile: 90
-
 ## fisc
 
 ## fite
-
-### telix
-
-percentile: 90
-
-## fiti
 
 ### telix
 

@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — W (1638)
+# 4-letter @muse.ai — W (1636)
 
 ## waab
 
@@ -328,12 +328,6 @@ percentile: 72
 
 percentile: 59
 
-## wana
-
-### telix
-
-percentile: 91
-
 ## wanf
 
 ## wanh
@@ -407,12 +401,6 @@ percentile: 54
 ## warb
 
 ## warg
-
-## wari
-
-### telix
-
-percentile: 91
 
 ## warj
 

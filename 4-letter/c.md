@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — C (409)
+# 4-letter @muse.ai — C (404)
 
 ## caal
 
@@ -184,13 +184,6 @@ percentile: 75
 
 percentile: 55
 
-## cant
-
-### telix
-
-percentile: 96
-meaning: Không thể (can't, viết liền); tiếng lóng nghề
-
 ## caos
 
 ### telix
@@ -208,13 +201,6 @@ percentile: 89
 ### telix
 
 percentile: 47
-
-## caps
-
-### telix
-
-percentile: 98
-meaning: Mũ lưỡi trai; nắp; chữ hoa (caps)
 
 ## carb
 
@@ -468,13 +454,6 @@ percentile: 58
 ### telix
 
 percentile: 91
-
-## cent
-
-### telix
-
-percentile: 99
-meaning: Xu (cent); phần trăm (percent)
 
 ## ceos
 
@@ -912,13 +891,6 @@ percentile: 92
 
 percentile: 64
 
-## cite
-
-### telix
-
-percentile: 98
-meaning: Trích dẫn
-
 ## ciuf
 
 ## cium
@@ -1258,13 +1230,6 @@ percentile: 58
 ### telix
 
 percentile: 75
-
-## cons
-
-### telix
-
-percentile: 97
-meaning: Nhược điểm (pros and cons); lừa đảo (slang)
 
 ## conv
 

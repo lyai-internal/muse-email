@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — D (1084)
+# 4-letter @muse.ai — D (1080)
 
 ## daag
 
@@ -640,13 +640,6 @@ percentile: 50
 
 percentile: 81
 
-## debt
-
-### telix
-
-percentile: 99
-meaning: Nợ
-
 ## dech
 
 ### telix
@@ -856,13 +849,6 @@ percentile: 89
 ### telix
 
 percentile: 89
-
-## dept
-
-### telix
-
-percentile: 96
-meaning: Phòng ban (department, viết tắt)
 
 ## deqi
 
@@ -1278,13 +1264,6 @@ percentile: 81
 
 ## diec
 
-## died
-
-### telix
-
-percentile: 98
-meaning: Đã chết
-
 ## dief
 
 ### telix
@@ -1488,13 +1467,6 @@ percentile: 92
 ### telix
 
 percentile: 92
-
-## disc
-
-### telix
-
-percentile: 98
-meaning: Đĩa (disc); đĩa đệm
 
 ## disi
 

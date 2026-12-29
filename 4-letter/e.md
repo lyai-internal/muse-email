@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — E (516)
+# 4-letter @muse.ai — E (515)
 
 ## eads
 
@@ -1731,13 +1731,6 @@ percentile: 68
 percentile: 68
 
 ## exac
-
-## exam
-
-### telix
-
-percentile: 97
-meaning: Kỳ thi, bài kiểm tra
 
 ## excu
 

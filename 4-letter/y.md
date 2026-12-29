@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — Y (1402)
+# 4-letter @muse.ai — Y (1401)
 
 ## yaad
 
@@ -235,13 +235,6 @@ percentile: 78
 ## yaqr
 
 ## yarb
-
-## yard
-
-### telix
-
-percentile: 98
-meaning: Sân; đơn vị yard
 
 ## yare
 

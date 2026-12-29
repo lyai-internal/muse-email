@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — O (527)
+# 4-letter @muse.ai — O (526)
 
 ## oafs
 
@@ -489,13 +489,6 @@ percentile: 50
 ### telix
 
 percentile: 41
-
-## ohio
-
-### telix
-
-percentile: 94
-meaning: Bang Ohio (Mỹ)
 
 ## ohis
 

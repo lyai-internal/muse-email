@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — F (1030)
+# 4-letter @muse.ai — F (1023)
 
 ## faan
 
@@ -113,13 +113,6 @@ percentile: 30
 ### telix
 
 percentile: 48
-
-## fail
-
-### telix
-
-percentile: 98
-meaning: Thất bại; trượt
 
 ## faim
 
@@ -604,13 +597,6 @@ percentile: 44
 
 ## feei
 
-## fees
-
-### telix
-
-percentile: 98
-meaning: Phí, lệ phí (số nhiều)
-
 ## fege
 
 ## fegt
@@ -644,13 +630,6 @@ percentile: 90
 ### telix
 
 percentile: 70
-
-## fell
-
-### telix
-
-percentile: 95
-meaning: Đã ngã; đốn hạ
 
 ## felo
 
@@ -1031,13 +1010,6 @@ percentile: 78
 
 ## filh
 
-## fill
-
-### telix
-
-percentile: 98
-meaning: Lấp đầy, điền vào
-
 ## fils
 
 ### telix
@@ -1073,13 +1045,6 @@ percentile: 87
 ### telix
 
 percentile: 90
-
-## firm
-
-### telix
-
-percentile: 99
-meaning: Công ty, hãng; vững chắc
 
 ## firq
 
@@ -1856,13 +1821,6 @@ percentile: 78
 
 ## foli
 
-## folk
-
-### telix
-
-percentile: 97
-meaning: Dân gian; mọi người
-
 ## fols
 
 ## foma
@@ -1944,13 +1902,6 @@ percentile: 90
 ### telix
 
 percentile: 90
-
-## foto
-
-### telix
-
-percentile: 98
-meaning: Ảnh (photo, cách viết quốc tế)
 
 ## foul
 

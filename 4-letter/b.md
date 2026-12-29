@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — B (1853)
+# 4-letter @muse.ai — B (1843)
 
 ## baaa
 
@@ -310,13 +310,6 @@ percentile: 58
 
 ## balb
 
-## bald
-
-### telix
-
-percentile: 96
-meaning: Hói
-
 ## balf
 
 ### telix
@@ -493,13 +486,6 @@ percentile: 81
 
 percentile: 49
 
-## bare
-
-### telix
-
-percentile: 98
-meaning: Trần, trơ trụi; tối thiểu
-
 ## barg
 
 ## barh
@@ -510,25 +496,11 @@ percentile: 70
 
 ## barm
 
-## barn
-
-### telix
-
-percentile: 97
-meaning: Nhà kho, chuồng trại
-
 ## barr
 
 ### telix
 
 percentile: 55
-
-## bars
-
-### telix
-
-percentile: 98
-meaning: Quán bar; thanh, vạch
 
 ## barw
 
@@ -583,13 +555,6 @@ percentile: 88
 ### telix
 
 percentile: 91
-
-## bath
-
-### telix
-
-percentile: 98
-meaning: Tắm; bồn tắm
 
 ## batk
 
@@ -1151,13 +1116,6 @@ percentile: 88
 
 ## bedn
 
-## beds
-
-### telix
-
-percentile: 98
-meaning: Giường (số nhiều)
-
 ## bedu
 
 ## bedy
@@ -1265,13 +1223,6 @@ percentile: 81
 ### telix
 
 percentile: 91
-
-## belt
-
-### telix
-
-percentile: 98
-meaning: Thắt lưng; vành đai
 
 ## belu
 
@@ -1778,13 +1729,6 @@ percentile: 13
 percentile: 50
 
 ## biar
-
-## bias
-
-### telix
-
-percentile: 98
-meaning: Thiên kiến, độ chệch
 
 ## biau
 
@@ -2523,13 +2467,6 @@ percentile: 66
 ## blor
 
 ## blos
-
-## blow
-
-### telix
-
-percentile: 98
-meaning: Thổi; cú đánh
 
 ## blox
 
@@ -3339,13 +3276,6 @@ percentile: 91
 ### telix
 
 percentile: 91
-
-## both
-
-### telix
-
-percentile: 99
-meaning: Cả hai
 
 ## bouc
 

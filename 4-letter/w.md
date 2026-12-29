@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — W (1640)
+# 4-letter @muse.ai — W (1638)
 
 ## waab
 
@@ -157,13 +157,6 @@ percentile: 66
 ### telix
 
 percentile: 88
-
-## wage
-
-### telix
-
-percentile: 98
-meaning: Tiền lương, tiền công
 
 ## wagt
 
@@ -1738,13 +1731,6 @@ percentile: 16
 ### telix
 
 percentile: 59
-
-## wide
-
-### telix
-
-percentile: 99
-meaning: Rộng
 
 ## widi
 

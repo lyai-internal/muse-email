@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — V (381)
+# 4-letter @muse.ai — V (380)
 
 ## vaah
 
@@ -103,13 +103,6 @@ percentile: 71
 ### telix
 
 percentile: 77
-
-## vary
-
-### telix
-
-percentile: 98
-meaning: Thay đổi, biến thiên
 
 ## vase
 

@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — A (2286)
+# 4-letter @muse.ai — A (2275)
 
 ## aaah
 
@@ -571,13 +571,6 @@ percentile: 58
 
 ## abun
 
-## abut
-
-### telix
-
-percentile: 94
-meaning: Tiếp giáp, kề sát
-
 ## abwa
 
 ### telix
@@ -698,20 +691,6 @@ percentile: 43
 
 percentile: 40
 
-## acne
-
-### telix
-
-percentile: 95
-meaning: Mụn trứng cá
-
-## acre
-
-### telix
-
-percentile: 95
-meaning: Mẫu Anh (acre) — đơn vị diện tích
-
 ## acri
 
 ## acte
@@ -731,13 +710,6 @@ percentile: 36
 ### telix
 
 percentile: 55
-
-## acts
-
-### telix
-
-percentile: 94
-meaning: Hành động; đạo luật
 
 ## actu
 
@@ -1496,13 +1468,6 @@ meaning: Cuộc thi đấu (Hy Lạp cổ)
 
 percentile: 72
 
-## agro
-
-### telix
-
-percentile: 95
-meaning: Nông nghiệp (agro-); hung hăng (slang)
-
 ## agry
 
 ### telix
@@ -1519,13 +1484,6 @@ meaning: Cơn sốt rét run
 ## agur
 
 ## agye
-
-## ahab
-
-### telix
-
-percentile: 94
-meaning: Thuyền trưởng Ahab (Moby Dick)
 
 ## aham
 
@@ -1590,13 +1548,6 @@ percentile: 36
 percentile: 44
 
 ## ahdy
-
-## ahem
-
-### telix
-
-percentile: 94
-meaning: Tiếng hắng giọng (ahem)
 
 ## ahey
 
@@ -2092,13 +2043,6 @@ percentile: 27
 
 ## ajal
 
-## ajar
-
-### telix
-
-percentile: 94
-meaning: Hé mở (cửa)
-
 ## ajas
 
 ## ajaz
@@ -2364,13 +2308,6 @@ percentile: 41
 ## ajzu
 
 ## akad
-
-## akal
-
-### telix
-
-percentile: 94
-meaning: Tên riêng Akal
 
 ## akau
 
@@ -2656,13 +2593,6 @@ percentile: 39
 ## albu
 
 ## albw
-
-## alce
-
-### telix
-
-percentile: 94
-meaning: Tên riêng Alce
 
 ## alci
 
@@ -3121,13 +3051,6 @@ percentile: 38
 ## aloi
 
 ## alom
-
-## alot
-
-### telix
-
-percentile: 95
-meaning: Rất nhiều (a lot, viết liền)
 
 ## alou
 

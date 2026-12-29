@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — G (594)
+# 4-letter @muse.ai — G (591)
 
 ## gaad
 
@@ -1576,13 +1576,6 @@ percentile: 75
 
 percentile: 73
 
-## goes
-
-### telix
-
-percentile: 98
-meaning: Đi
-
 ## goff
 
 ### telix
@@ -1778,13 +1771,6 @@ percentile: 81
 ### telix
 
 percentile: 67
-
-## grad
-
-### telix
-
-percentile: 95
-meaning: Sinh viên tốt nghiệp (graduate, viết tắt)
 
 ## grae
 
@@ -2239,13 +2225,6 @@ percentile: 80
 ### telix
 
 percentile: 71
-
-## guys
-
-### telix
-
-percentile: 98
-meaning: Các bạn / mọi người (thân mật)
 
 ## guzo
 

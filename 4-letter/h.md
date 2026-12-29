@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — H (1175)
+# 4-letter @muse.ai — H (1171)
 
 ## haaa
 
@@ -979,13 +979,6 @@ percentile: 83
 
 ## heeh
 
-## heel
-
-### telix
-
-percentile: 94
-meaning: Gót chân, gót giày
-
 ## heen
 
 ### telix
@@ -1546,13 +1539,6 @@ percentile: 76
 ### telix
 
 percentile: 60
-
-## hist
-
-### telix
-
-percentile: 98
-meaning: Lịch sử (history, viết tắt)
 
 ## hits
 
@@ -2265,13 +2251,6 @@ percentile: 71
 
 ## hoob
 
-## hood
-
-### telix
-
-percentile: 94
-meaning: Mũ trùm; khu phố (slang)
-
 ## hoog
 
 ### telix
@@ -2297,13 +2276,6 @@ percentile: 90
 percentile: 83
 
 ## hort
-
-## hose
-
-### telix
-
-percentile: 98
-meaning: Ống mềm, vòi nước
 
 ## hosp
 

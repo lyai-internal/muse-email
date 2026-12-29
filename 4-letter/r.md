@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — R (956)
+# 4-letter @muse.ai — R (948)
 
 ## raaa
 
@@ -128,13 +128,6 @@ percentile: 46
 ## rafs
 
 ## rafy
-
-## rage
-
-### telix
-
-percentile: 98
-meaning: Cơn giận dữ; trào lưu
 
 ## ragt
 
@@ -300,12 +293,6 @@ percentile: 93
 
 ## ramz
 
-## rane
-
-### telix
-
-percentile: 94
-
 ## ranh
 
 ## ranj
@@ -427,12 +414,6 @@ percentile: 72
 ### telix
 
 percentile: 77
-
-## rata
-
-### telix
-
-percentile: 94
 
 ## ratb
 
@@ -883,12 +864,6 @@ percentile: 85
 ## reks
 
 ## reku
-
-## rela
-
-### telix
-
-percentile: 94
 
 ## rele
 
@@ -1456,13 +1431,6 @@ percentile: 80
 
 percentile: 93
 
-## ripe
-
-### telix
-
-percentile: 98
-meaning: Chín (trái cây); chín muồi
-
 ## ripp
 
 ### telix
@@ -1478,12 +1446,6 @@ percentile: 52
 ## riso
 
 ## riss
-
-## rite
-
-### telix
-
-percentile: 94
 
 ## ritm
 
@@ -1888,12 +1850,6 @@ percentile: 85
 ### telix
 
 percentile: 65
-
-## rono
-
-### telix
-
-percentile: 94
 
 ## ront
 
@@ -2410,13 +2366,6 @@ percentile: 69
 percentile: 82
 
 ## rund
-
-## runs
-
-### telix
-
-percentile: 98
-meaning: Chạy; lượt chạy
 
 ## runt
 

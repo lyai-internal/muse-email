@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — L (1770)
+# 4-letter @muse.ai — L (1768)
 
 ## laak
 
@@ -69,13 +69,6 @@ percentile: 92
 ### telix
 
 percentile: 71
-
-## lack
-
-### telix
-
-percentile: 98
-meaning: Thiếu, sự thiếu hụt
 
 ## lacs
 
@@ -1943,13 +1936,6 @@ percentile: 92
 ### telix
 
 percentile: 51
-
-## lips
-
-### telix
-
-percentile: 98
-meaning: Môi (số nhiều)
 
 ## liqt
 

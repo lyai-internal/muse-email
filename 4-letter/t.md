@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — T (2206)
+# 4-letter @muse.ai — T (2200)
 
 ## taal
 
@@ -149,13 +149,6 @@ percentile: 71
 ### telix
 
 percentile: 93
-
-## tags
-
-### telix
-
-percentile: 99
-meaning: Thẻ, nhãn, tag (số nhiều)
 
 ## tagt
 
@@ -450,12 +443,6 @@ percentile: 94
 ### telix
 
 percentile: 77
-
-## tasi
-
-### telix
-
-percentile: 94
 
 ## tasm
 
@@ -1291,13 +1278,6 @@ percentile: 55
 
 percentile: 50
 
-## teen
-
-### telix
-
-percentile: 99
-meaning: Thanh thiếu niên (teen)
-
 ## teer
 
 ## tees
@@ -1382,12 +1362,6 @@ percentile: 94
 
 ## teli
 
-## telo
-
-### telix
-
-percentile: 94
-
 ## telp
 
 ## tels
@@ -1407,13 +1381,6 @@ percentile: 93
 ## temm
 
 ## temy
-
-## tend
-
-### telix
-
-percentile: 98
-meaning: Có xu hướng; chăm sóc
 
 ## tene
 
@@ -1458,13 +1425,6 @@ percentile: 90
 ### telix
 
 percentile: 82
-
-## term
-
-### telix
-
-percentile: 99
-meaning: Thuật ngữ; kỳ hạn; điều khoản
 
 ## tero
 

@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — U (446)
+# 4-letter @muse.ai — U (445)
 
 ## uais
 
@@ -878,13 +878,6 @@ percentile: 59
 percentile: 47
 
 ## upom
-
-## upon
-
-### telix
-
-percentile: 98
-meaning: Trên, khi (upon)
 
 ## upor
 

@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — P (530)
+# 4-letter @muse.ai — P (525)
 
 ## paai
 
@@ -909,13 +909,6 @@ percentile: 90
 
 percentile: 90
 
-## pics
-
-### telix
-
-percentile: 99
-meaning: Ảnh (pictures, viết tắt)
-
 ## pict
 
 ## pidi
@@ -1025,13 +1018,6 @@ percentile: 47
 ### telix
 
 percentile: 82
-
-## pins
-
-### telix
-
-percentile: 98
-meaning: Ghim, đinh ghim; mã PIN
 
 ## pinu
 
@@ -1331,13 +1317,6 @@ percentile: 76
 
 ## pokl
 
-## pole
-
-### telix
-
-percentile: 98
-meaning: Cột, cực
-
 ## polk
 
 ### telix
@@ -1577,13 +1556,6 @@ percentile: 68
 percentile: 51
 
 ## pren
-
-## prep
-
-### telix
-
-percentile: 97
-meaning: Chuẩn bị (preparation, viết tắt)
 
 ## pres
 
@@ -2062,13 +2034,6 @@ percentile: 90
 ### telix
 
 percentile: 90
-
-## puts
-
-### telix
-
-percentile: 97
-meaning: Đặt, để
 
 ## putt
 

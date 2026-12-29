@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — N (1484)
+# 4-letter @muse.ai — N (1475)
 
 ## naah
 
@@ -195,13 +195,6 @@ percentile: 40
 ### telix
 
 percentile: 34
-
-## nail
-
-### telix
-
-percentile: 98
-meaning: Móng tay; đinh
 
 ## nais
 
@@ -424,12 +417,6 @@ percentile: 93
 ### telix
 
 percentile: 76
-
-## nasi
-
-### telix
-
-percentile: 94
 
 ## nask
 
@@ -1038,24 +1025,6 @@ percentile: 79
 
 ## neky
 
-## nela
-
-### telix
-
-percentile: 94
-
-## nele
-
-### telix
-
-percentile: 94
-
-## neli
-
-### telix
-
-percentile: 94
-
 ## nels
 
 ### telix
@@ -1087,12 +1056,6 @@ percentile: 80
 ## nepo
 
 ## nerz
-
-## neta
-
-### telix
-
-percentile: 94
 
 ## nete
 
@@ -1819,12 +1782,6 @@ percentile: 85
 ## nikh
 
 ## niks
-
-## nili
-
-### telix
-
-percentile: 94
 
 ## nill
 
@@ -2688,12 +2645,6 @@ percentile: 79
 
 ## nole
 
-## nolo
-
-### telix
-
-percentile: 94
-
 ## nolr
 
 ### telix
@@ -2749,12 +2700,6 @@ percentile: 94
 ### telix
 
 percentile: 76
-
-## noti
-
-### telix
-
-percentile: 94
 
 ## notr
 

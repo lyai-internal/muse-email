@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — M (1576)
+# 4-letter @muse.ai — M (1575)
 
 ## maad
 
@@ -2799,13 +2799,6 @@ percentile: 82
 percentile: 35
 
 ## mpec
-
-## mpeg
-
-### telix
-
-percentile: 97
-meaning: Chuẩn nén video MPEG
 
 ## mpen
 

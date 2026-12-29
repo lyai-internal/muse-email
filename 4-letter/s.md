@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — S (1757)
+# 4-letter @muse.ai — S (1748)
 
 ## saaf
 
@@ -386,12 +386,6 @@ percentile: 54
 
 ## sard
 
-## sare
-
-### telix
-
-percentile: 94
-
 ## sarf
 
 ## sarh
@@ -442,12 +436,6 @@ percentile: 80
 
 percentile: 77
 
-## sasi
-
-### telix
-
-percentile: 94
-
 ## sasl
 
 ## sasm
@@ -471,12 +459,6 @@ percentile: 80
 percentile: 77
 
 ## satb
-
-## sate
-
-### telix
-
-percentile: 94
 
 ## satk
 
@@ -1237,12 +1219,6 @@ percentile: 93
 ## semy
 
 ## senf
-
-## seni
-
-### telix
-
-percentile: 94
 
 ## senu
 
@@ -2221,12 +2197,6 @@ percentile: 94
 
 ## silf
 
-## sili
-
-### telix
-
-percentile: 94
-
 ## sill
 
 ### telix
@@ -2330,13 +2300,6 @@ percentile: 91
 ### telix
 
 percentile: 85
-
-## size
-
-### telix
-
-percentile: 99
-meaning: Kích thước, cỡ (size)
 
 ## sizi
 
@@ -2697,13 +2660,6 @@ percentile: 74
 ## slik
 
 ## slil
-
-## slip
-
-### telix
-
-percentile: 98
-meaning: Trượt; phiếu, mảnh giấy
 
 ## slit
 
@@ -3701,20 +3657,6 @@ percentile: 68
 percentile: 68
 
 ## spal
-
-## span
-
-### telix
-
-percentile: 97
-meaning: Khoảng, nhịp; bao phủ
-
-## spas
-
-### telix
-
-percentile: 97
-meaning: Spa (số nhiều)
 
 ## spat
 

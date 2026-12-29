@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — J (854)
+# 4-letter @muse.ai — J (851)
 
 ## jaaa
 
@@ -677,13 +677,6 @@ percentile: 84
 ### telix
 
 percentile: 42
-
-## jews
-
-### telix
-
-percentile: 94
-meaning: Người Do Thái (số nhiều)
 
 ## jewy
 
@@ -2127,13 +2120,6 @@ percentile: 76
 
 percentile: 71
 
-## junk
-
-### telix
-
-percentile: 94
-meaning: Đồ bỏ đi, rác; thư rác
-
 ## junt
 
 ## juon
@@ -2175,13 +2161,6 @@ percentile: 82
 ### telix
 
 percentile: 82
-
-## jury
-
-### telix
-
-percentile: 95
-meaning: Bồi thẩm đoàn
 
 ## jusa
 

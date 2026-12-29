@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — R (948)
+# 4-letter @muse.ai — R (938)
 
 ## raaa
 
@@ -76,12 +76,6 @@ meaning: Giá, kệ; tủ rack máy chủ
 percentile: 71
 
 ## racz
-
-## rada
-
-### telix
-
-percentile: 93
 
 ## radd
 
@@ -308,12 +302,6 @@ percentile: 93
 percentile: 84
 
 ## ranu
-
-## rapa
-
-### telix
-
-percentile: 93
 
 ## rapo
 
@@ -759,12 +747,6 @@ percentile: 85
 
 percentile: 80
 
-## redo
-
-### telix
-
-percentile: 93
-
 ## redu
 
 ### telix
@@ -879,12 +861,6 @@ percentile: 94
 
 ## rels
 
-## relu
-
-### telix
-
-percentile: 93
-
 ## reng
 
 ## renr
@@ -893,12 +869,6 @@ percentile: 93
 
 percentile: 84
 
-## renu
-
-### telix
-
-percentile: 93
-
 ## reos
 
 ### telix
@@ -906,12 +876,6 @@ percentile: 93
 percentile: 84
 
 ## repa
-
-## repo
-
-### telix
-
-percentile: 93
 
 ## repp
 
@@ -1405,12 +1369,6 @@ percentile: 80
 
 percentile: 94
 
-## rima
-
-### telix
-
-percentile: 93
-
 ## rims
 
 ### telix
@@ -1759,23 +1717,11 @@ percentile: 71
 
 ## rocm
 
-## roda
-
-### telix
-
-percentile: 93
-
 ## rodg
 
 ### telix
 
 percentile: 75
-
-## rodi
-
-### telix
-
-percentile: 93
 
 ## rods
 
@@ -2404,12 +2350,6 @@ percentile: 77
 ## rurk
 
 ## rusa
-
-## rusi
-
-### telix
-
-percentile: 93
 
 ## rusl
 

@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — C (404)
+# 4-letter @muse.ai — C (401)
 
 ## caal
 
@@ -527,12 +527,6 @@ percentile: 64
 
 percentile: 92
 
-## ceto
-
-### telix
-
-percentile: 92
-
 ## ceus
 
 ## ceux
@@ -803,12 +797,6 @@ percentile: 76
 
 ## cile
 
-## cili
-
-### telix
-
-percentile: 92
-
 ## cill
 
 ### telix
@@ -878,12 +866,6 @@ percentile: 75
 percentile: 89
 
 ## cise
-
-## cisi
-
-### telix
-
-percentile: 92
 
 ## ciss
 

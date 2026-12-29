@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — N (1475)
+# 4-letter @muse.ai — N (1470)
 
 ## naah
 
@@ -272,12 +272,6 @@ percentile: 82
 
 percentile: 80
 
-## nane
-
-### telix
-
-percentile: 93
-
 ## nanh
 
 ## nanq
@@ -288,19 +282,7 @@ percentile: 93
 
 percentile: 84
 
-## nanu
-
-### telix
-
-percentile: 92
-
 ## nanw
-
-## napa
-
-### telix
-
-percentile: 92
 
 ## nape
 
@@ -388,12 +370,6 @@ percentile: 65
 
 percentile: 84
 
-## naro
-
-### telix
-
-percentile: 93
-
 ## narr
 
 ## narw
@@ -405,12 +381,6 @@ percentile: 93
 percentile: 76
 
 ## nasb
-
-## nase
-
-### telix
-
-percentile: 93
 
 ## nasf
 

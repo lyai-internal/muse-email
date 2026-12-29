@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — D (1080)
+# 4-letter @muse.ai — D (1068)
 
 ## daag
 
@@ -192,12 +192,6 @@ percentile: 76
 
 ## dalk
 
-## dalo
-
-### telix
-
-percentile: 92
-
 ## dals
 
 ### telix
@@ -280,12 +274,6 @@ percentile: 79
 
 percentile: 79
 
-## daro
-
-### telix
-
-percentile: 92
-
 ## dary
 
 ### telix
@@ -299,12 +287,6 @@ percentile: 70
 ## dasn
 
 ## dast
-
-## dato
-
-### telix
-
-percentile: 92
 
 ## dats
 
@@ -792,12 +774,6 @@ percentile: 49
 
 percentile: 58
 
-## delo
-
-### telix
-
-percentile: 92
-
 ## dels
 
 ## delt
@@ -815,18 +791,6 @@ percentile: 79
 ### telix
 
 percentile: 81
-
-## dene
-
-### telix
-
-percentile: 92
-
-## deni
-
-### telix
-
-percentile: 92
 
 ## denk
 
@@ -859,18 +823,6 @@ percentile: 81
 ## dequ
 
 ## derb
-
-## dere
-
-### telix
-
-percentile: 92
-
-## deri
-
-### telix
-
-percentile: 92
 
 ## derk
 
@@ -931,12 +883,6 @@ percentile: 92
 ### telix
 
 percentile: 70
-
-## deti
-
-### telix
-
-percentile: 92
 
 ## deto
 
@@ -1420,12 +1366,6 @@ percentile: 81
 
 percentile: 75
 
-## dine
-
-### telix
-
-percentile: 92
-
 ## dint
 
 ### telix
@@ -1490,12 +1430,6 @@ meaning: Khoảng cách/phân phối (viết tắt)
 ### telix
 
 percentile: 89
-
-## dita
-
-### telix
-
-percentile: 92
 
 ## dite
 
@@ -2107,12 +2041,6 @@ percentile: 56
 ### telix
 
 percentile: 70
-
-## dosi
-
-### telix
-
-percentile: 92
 
 ## dosn
 

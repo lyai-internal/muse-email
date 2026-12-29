@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — G (591)
+# 4-letter @muse.ai — G (580)
 
 ## gaad
 
@@ -144,12 +144,6 @@ percentile: 75
 
 percentile: 56
 
-## galo
-
-### telix
-
-percentile: 92
-
 ## gals
 
 ### telix
@@ -247,12 +241,6 @@ meaning: Khoảng trống, kẽ hở
 
 percentile: 75
 
-## gari
-
-### telix
-
-percentile: 92
-
 ## garn
 
 ### telix
@@ -274,12 +262,6 @@ percentile: 84
 ## garv
 
 ## garw
-
-## gasa
-
-### telix
-
-percentile: 92
 
 ## gase
 
@@ -550,12 +532,6 @@ percentile: 81
 
 percentile: 81
 
-## gela
-
-### telix
-
-percentile: 92
-
 ## geld
 
 ### telix
@@ -679,12 +655,6 @@ percentile: 92
 ### telix
 
 percentile: 89
-
-## gete
-
-### telix
-
-percentile: 92
 
 ## geti
 
@@ -1259,12 +1229,6 @@ percentile: 67
 
 percentile: 75
 
-## gili
-
-### telix
-
-percentile: 92
-
 ## gilo
 
 ## gils
@@ -1310,12 +1274,6 @@ percentile: 84
 ### telix
 
 percentile: 71
-
-## gisa
-
-### telix
-
-percentile: 92
 
 ## gish
 
@@ -1612,19 +1570,7 @@ percentile: 80
 
 percentile: 81
 
-## gola
-
-### telix
-
-percentile: 92
-
 ## gole
-
-## goli
-
-### telix
-
-percentile: 92
 
 ## goll
 
@@ -1637,12 +1583,6 @@ percentile: 92
 ## gomo
 
 ## gond
-
-## goni
-
-### telix
-
-percentile: 92
 
 ## gonk
 
@@ -1695,12 +1635,6 @@ percentile: 71
 ## gosn
 
 ## gote
-
-## goti
-
-### telix
-
-percentile: 92
 
 ## gots
 

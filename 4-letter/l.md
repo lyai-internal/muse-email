@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — L (1768)
+# 4-letter @muse.ai — L (1750)
 
 ## laak
 
@@ -57,12 +57,6 @@ percentile: 80
 ### telix
 
 percentile: 71
-
-## laca
-
-### telix
-
-percentile: 92
 
 ## lach
 
@@ -347,12 +341,6 @@ percentile: 65
 
 percentile: 83
 
-## lalu
-
-### telix
-
-percentile: 92
-
 ## lalw
 
 ## laly
@@ -463,23 +451,11 @@ percentile: 65
 
 percentile: 80
 
-## lare
-
-### telix
-
-percentile: 93
-
 ## larf
 
 ### telix
 
 percentile: 76
-
-## lari
-
-### telix
-
-percentile: 93
 
 ## larj
 
@@ -1018,12 +994,6 @@ percentile: 92
 
 ## leck
 
-## leda
-
-### telix
-
-percentile: 92
-
 ## lede
 
 ### telix
@@ -1179,12 +1149,6 @@ percentile: 83
 
 percentile: 65
 
-## lepa
-
-### telix
-
-percentile: 92
-
 ## lepi
 
 ### telix
@@ -1198,12 +1162,6 @@ percentile: 92
 percentile: 89
 
 ## lequ
-
-## lera
-
-### telix
-
-percentile: 93
 
 ## lerd
 
@@ -1234,12 +1192,6 @@ percentile: 93
 ### telix
 
 percentile: 83
-
-## lete
-
-### telix
-
-percentile: 93
 
 ## leth
 
@@ -1737,12 +1689,6 @@ percentile: 56
 
 percentile: 79
 
-## liba
-
-### telix
-
-percentile: 92
-
 ## libd
 
 ## libi
@@ -1759,19 +1705,7 @@ percentile: 89
 
 percentile: 92
 
-## lici
-
-### telix
-
-percentile: 92
-
 ## lide
-
-### telix
-
-percentile: 92
-
-## lidi
 
 ### telix
 
@@ -1958,12 +1892,6 @@ percentile: 93
 ## litl
 
 ## litr
-
-## litu
-
-### telix
-
-percentile: 92
 
 ## lity
 
@@ -3299,19 +3227,7 @@ percentile: 92
 
 percentile: 71
 
-## loci
-
-### telix
-
-percentile: 92
-
 ## loda
-
-## lode
-
-### telix
-
-percentile: 92
 
 ## lodo
 
@@ -3369,12 +3285,6 @@ percentile: 88
 
 ## lolu
 
-## loni
-
-### telix
-
-percentile: 93
-
 ## lood
 
 ### telix
@@ -3395,27 +3305,9 @@ percentile: 47
 
 percentile: 63
 
-## lope
-
-### telix
-
-percentile: 92
-
-## loro
-
-### telix
-
-percentile: 93
-
 ## lors
 
 ## loru
-
-## losa
-
-### telix
-
-percentile: 93
 
 ## losk
 

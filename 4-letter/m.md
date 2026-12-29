@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — M (1575)
+# 4-letter @muse.ai — M (1573)
 
 ## maad
 
@@ -365,12 +365,6 @@ percentile: 75
 percentile: 80
 
 ## marw
-
-## maso
-
-### telix
-
-percentile: 92
 
 ## masr
 
@@ -977,12 +971,6 @@ percentile: 85
 ### telix
 
 percentile: 75
-
-## mene
-
-### telix
-
-percentile: 92
 
 ## menh
 

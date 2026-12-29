@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — T (2200)
+# 4-letter @muse.ai — T (2182)
 
 ## taal
 
@@ -1214,27 +1214,9 @@ percentile: 79
 
 ## tebe
 
-## tebo
-
-### telix
-
-percentile: 93
-
-## teca
-
-### telix
-
-percentile: 93
-
 ## tece
 
 ## teci
-
-### telix
-
-percentile: 93
-
-## teco
 
 ### telix
 
@@ -1398,12 +1380,6 @@ percentile: 88
 
 ## teor
 
-## tepe
-
-### telix
-
-percentile: 93
-
 ## tepi
 
 ## tepo
@@ -1426,12 +1402,6 @@ percentile: 90
 
 percentile: 82
 
-## tero
-
-### telix
-
-percentile: 94
-
 ## ters
 
 ## tert
@@ -1451,12 +1421,6 @@ percentile: 77
 percentile: 94
 
 ## tesi
-
-### telix
-
-percentile: 94
-
-## teta
 
 ### telix
 
@@ -2571,12 +2535,6 @@ percentile: 39
 
 percentile: 88
 
-## tige
-
-### telix
-
-percentile: 93
-
 ## tigh
 
 ### telix
@@ -2604,18 +2562,6 @@ percentile: 55
 ## tikl
 
 ## tiks
-
-## tila
-
-### telix
-
-percentile: 94
-
-## tili
-
-### telix
-
-percentile: 94
 
 ## tilk
 
@@ -2699,12 +2645,6 @@ percentile: 94
 ### telix
 
 percentile: 72
-
-## tisu
-
-### telix
-
-percentile: 93
 
 ## tite
 
@@ -4056,12 +3996,6 @@ percentile: 86
 
 percentile: 86
 
-## tola
-
-### telix
-
-percentile: 94
-
 ## told
 
 ### telix
@@ -4110,19 +4044,7 @@ percentile: 47
 
 ## tooi
 
-## tope
-
-### telix
-
-percentile: 93
-
 ## topf
-
-## topi
-
-### telix
-
-percentile: 93
 
 ## topp
 
@@ -4133,12 +4055,6 @@ percentile: 93
 ### telix
 
 percentile: 80
-
-## tore
-
-### telix
-
-percentile: 94
 
 ## torf
 
@@ -4181,12 +4097,6 @@ percentile: 94
 percentile: 66
 
 ## tost
-
-## toti
-
-### telix
-
-percentile: 94
 
 ## tott
 
@@ -6262,12 +6172,6 @@ percentile: 82
 
 ## tuqt
 
-## tura
-
-### telix
-
-percentile: 93
-
 ## turc
 
 ## turd
@@ -6278,12 +6182,6 @@ percentile: 75
 
 ## turh
 
-## turi
-
-### telix
-
-percentile: 93
-
 ## turj
 
 ## turm
@@ -6291,12 +6189,6 @@ percentile: 93
 ## turq
 
 ## tury
-
-## tusa
-
-### telix
-
-percentile: 93
 
 ## tusb
 

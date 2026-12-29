@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — S (1748)
+# 4-letter @muse.ai — S (1737)
 
 ## saaf
 
@@ -53,12 +53,6 @@ percentile: 93
 percentile: 71
 
 ## saca
-
-### telix
-
-percentile: 93
-
-## saci
 
 ### telix
 
@@ -337,12 +331,6 @@ percentile: 65
 ## sapa
 
 ## sape
-
-## sapi
-
-### telix
-
-percentile: 93
 
 ## sapu
 
@@ -1054,27 +1042,9 @@ percentile: 79
 
 ## sebe
 
-## sebo
-
-### telix
-
-percentile: 93
-
 ## sebu
 
-## seca
-
-### telix
-
-percentile: 93
-
 ## seck
-
-## seco
-
-### telix
-
-percentile: 93
 
 ## secr
 
@@ -1210,12 +1180,6 @@ percentile: 85
 
 ## seme
 
-## semo
-
-### telix
-
-percentile: 93
-
 ## semy
 
 ## senf
@@ -1334,12 +1298,6 @@ meaning: Bộ, tập hợp; cài đặt
 ### telix
 
 percentile: 64
-
-## setu
-
-### telix
-
-percentile: 93
 
 ## setz
 
@@ -2209,12 +2167,6 @@ percentile: 64
 
 percentile: 84
 
-## silu
-
-### telix
-
-percentile: 93
-
 ## sinc
 
 ## sint
@@ -2222,12 +2174,6 @@ percentile: 93
 ### telix
 
 percentile: 84
-
-## sipe
-
-### telix
-
-percentile: 93
 
 ## sipi
 
@@ -3556,12 +3502,6 @@ percentile: 55
 
 ## soou
 
-## sopa
-
-### telix
-
-percentile: 93
-
 ## sope
 
 ## sorc
@@ -4805,12 +4745,6 @@ percentile: 75
 ### telix
 
 percentile: 75
-
-## suri
-
-### telix
-
-percentile: 93
 
 ## surq
 

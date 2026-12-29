@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — P (525)
+# 4-letter @muse.ai — P (513)
 
 ## paai
 
@@ -300,12 +300,6 @@ meaning: Bước (tiếng Tây Ban Nha); điệu Paso Doble
 
 percentile: 92
 
-## pati
-
-### telix
-
-percentile: 93
-
 ## pauk
 
 ## paup
@@ -537,12 +531,6 @@ percentile: 39
 
 percentile: 93
 
-## pelo
-
-### telix
-
-percentile: 93
-
 ## pels
 
 ### telix
@@ -557,19 +545,7 @@ percentile: 80
 
 ## pelz
 
-## pena
-
-### telix
-
-percentile: 93
-
 ## pend
-
-## pene
-
-### telix
-
-percentile: 93
 
 ## penh
 
@@ -626,12 +602,6 @@ percentile: 75
 
 percentile: 75
 
-## pere
-
-### telix
-
-percentile: 93
-
 ## perf
 
 ### telix
@@ -657,12 +627,6 @@ percentile: 80
 ### telix
 
 percentile: 71
-
-## pese
-
-### telix
-
-percentile: 93
 
 ## pesi
 
@@ -973,19 +937,7 @@ percentile: 82
 
 ## piks
 
-## pila
-
-### telix
-
-percentile: 93
-
 ## pile
-
-### telix
-
-percentile: 93
-
-## pilo
 
 ### telix
 
@@ -1029,12 +981,6 @@ percentile: 82
 
 ## pire
 
-## piri
-
-### telix
-
-percentile: 93
-
 ## pirk
 
 ## pirs
@@ -1055,19 +1001,7 @@ percentile: 71
 
 ## pisk
 
-## piso
-
-### telix
-
-percentile: 93
-
 ## pisy
-
-## piti
-
-### telix
-
-percentile: 93
 
 ## pits
 
@@ -1350,12 +1284,6 @@ percentile: 82
 ### telix
 
 percentile: 57
-
-## pore
-
-### telix
-
-percentile: 93
 
 ## porp
 

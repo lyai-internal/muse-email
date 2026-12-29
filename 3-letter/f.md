@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — F (79)
+# 3-letter @muse.ai — F (75)
 
 ## fbd
 
@@ -25,13 +25,6 @@ percentile: 44
 ## fdp
 
 ## fdy
-
-## feh
-
-### telix
-
-percentile: 99
-meaning: Thán từ chán ghét (tiếng Anh)
 
 ## ffv
 
@@ -131,13 +124,6 @@ percentile: 44
 
 percentile: 51
 
-## fnd
-
-### telix
-
-percentile: 98
-meaning: Quỹ / tìm kiếm (viết tắt fund/find)
-
 ## fne
 
 ### telix
@@ -161,13 +147,6 @@ percentile: 95
 ### telix
 
 percentile: 48
-
-## foz
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Foz
 
 ## fpo
 
@@ -246,12 +225,6 @@ percentile: 95
 ## ftq
 
 ## ftr
-
-## fuh
-
-### telix
-
-percentile: 98
 
 ## fva
 

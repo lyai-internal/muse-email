@@ -1,11 +1,4 @@
-# 3-letter @muse.ai — H (48)
-
-## haf
-
-### telix
-
-percentile: 99
-meaning: Đọc như "half" rút gọn
+# 3-letter @muse.ai — H (42)
 
 ## hbi
 
@@ -20,18 +13,6 @@ meaning: Đọc như "half" rút gọn
 ### telix
 
 percentile: 99
-
-## heg
-
-### telix
-
-percentile: 99
-
-## heu
-
-### telix
-
-percentile: 98
 
 ## hfa
 
@@ -149,19 +130,6 @@ percentile: 95
 
 percentile: 56
 
-## hul
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Hul
-
-## huw
-
-### telix
-
-percentile: 98
-
 ## hvt
 
 ### telix
@@ -181,13 +149,6 @@ percentile: 95
 ## hws
 
 ## hwy
-
-## hya
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Hya
 
 ## hza
 

@@ -1,11 +1,4 @@
-# 3-letter @muse.ai — Y (63)
-
-## yad
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Yad
+# 3-letter @muse.ai — Y (61)
 
 ## yav
 
@@ -90,12 +83,6 @@ percentile: 63
 ### telix
 
 percentile: 95
-
-## yid
-
-### telix
-
-percentile: 99
 
 ## yja
 

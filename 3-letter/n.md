@@ -1,13 +1,6 @@
-# 3-letter @muse.ai — N (97)
+# 3-letter @muse.ai — N (94)
 
 ## naf
-
-## naj
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Naj
 
 ## nbh
 
@@ -273,19 +266,6 @@ percentile: 79
 ## ntw
 
 ## nty
-
-## nup
-
-### telix
-
-percentile: 99
-meaning: Đọc như "nope" biến thể
-
-## nuw
-
-### telix
-
-percentile: 99
 
 ## nvl
 

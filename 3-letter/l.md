@@ -1,11 +1,4 @@
-# 3-letter @muse.ai — L (58)
-
-## laj
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Laj
+# 3-letter @muse.ai — L (56)
 
 ## lba
 
@@ -157,13 +150,6 @@ percentile: 56
 ## lnr
 
 ## lnz
-
-## loh
-
-### telix
-
-percentile: 99
-meaning: Họ Loh/Lô; âm đọc dễ
 
 ## lqb
 

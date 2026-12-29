@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — M (48)
+# 3-letter @muse.ai — M (46)
 
 ## maq
 
@@ -27,13 +27,6 @@ percentile: 60
 percentile: 47
 
 ## mdv
-
-## mej
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Mej
 
 ## mfj
 
@@ -68,12 +61,6 @@ percentile: 67
 percentile: 45
 
 ## mif
-
-## mij
-
-### telix
-
-percentile: 99
 
 ## mjb
 

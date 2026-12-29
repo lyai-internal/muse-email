@@ -1,17 +1,4 @@
-# 3-letter @muse.ai — D (59)
-
-## dah
-
-### telix
-
-percentile: 99
-meaning: Âm đọc dễ, kiểu tên riêng
-
-## daj
-
-### telix
-
-percentile: 98
+# 3-letter @muse.ai — D (50)
 
 ## dbe
 
@@ -71,19 +58,6 @@ percentile: 60
 
 percentile: 95
 
-## dij
-
-### telix
-
-percentile: 98
-
-## dil
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Dil; trái tim (Urdu/Hindi)
-
 ## dka
 
 ### telix
@@ -128,20 +102,6 @@ percentile: 96
 
 ## dnu
 
-## dof
-
-### telix
-
-percentile: 99
-meaning: Đọc như "dove" biến thể
-
-## doy
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Doy
-
 ## dpc
 
 ## dpl
@@ -149,13 +109,6 @@ meaning: Tên riêng Doy
 ### telix
 
 percentile: 67
-
-## dpt
-
-### telix
-
-percentile: 99
-meaning: Bộ phận/phòng ban (dept, viết tắt)
 
 ## dqa
 
@@ -200,20 +153,6 @@ percentile: 73
 ### telix
 
 percentile: 61
-
-## dul
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Dul
-
-## dvr
-
-### telix
-
-percentile: 99
-meaning: Đầu ghi hình camera (DVR)
 
 ## dwa
 

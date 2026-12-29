@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — W (65)
+# 3-letter @muse.ai — W (63)
 
 ## wab
 
@@ -114,13 +114,6 @@ percentile: 94
 ## wkf
 
 ## wkn
-
-## wmd
-
-### telix
-
-percentile: 99
-meaning: Vũ khí huỷ diệt hàng loạt (WMD)
 
 ## wme
 
@@ -242,12 +235,6 @@ percentile: 70
 percentile: 98
 
 ## wur
-
-### telix
-
-percentile: 99
-
-## wus
 
 ### telix
 

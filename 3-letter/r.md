@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — R (95)
+# 3-letter @muse.ai — R (90)
 
 ## rbh
 
@@ -53,13 +53,6 @@ percentile: 74
 percentile: 62
 
 ## rdz
-
-## reh
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Reh
 
 ## rfa
 
@@ -182,13 +175,6 @@ percentile: 69
 
 percentile: 68
 
-## rme
-
-### telix
-
-percentile: 99
-meaning: Đọc như "army" rút gọn
-
 ## rmh
 
 ## rmq
@@ -306,26 +292,6 @@ percentile: 97
 percentile: 57
 
 ## rtu
-
-## rud
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Rud; màu đỏ (tiếng Nga, chuyển tự)
-
-## rup
-
-### telix
-
-percentile: 99
-meaning: Đồng rupee (viết tắt)
-
-## ruy
-
-### telix
-
-percentile: 99
 
 ## rvi
 

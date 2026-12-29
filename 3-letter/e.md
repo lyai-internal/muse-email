@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — E (54)
+# 3-letter @muse.ai — E (44)
 
 ## ead
 
@@ -12,35 +12,7 @@ percentile: 97
 
 percentile: 96
 
-## eal
-
-### telix
-
-percentile: 99
-meaning: Đọc như "eel" biến thể
-
-## eam
-
-### telix
-
-percentile: 99
-meaning: Đọc như "aim" biến thể
-
 ## ebs
-
-## ecm
-
-### telix
-
-percentile: 99
-meaning: Quản trị nội dung doanh nghiệp (ECM)
-
-## ecu
-
-### telix
-
-percentile: 99
-meaning: Đồng tiền ECU (tiền thân euro); bộ điều khiển động cơ
 
 ## edv
 
@@ -56,12 +28,6 @@ percentile: 94
 
 percentile: 96
 
-## efi
-
-### telix
-
-percentile: 98
-
 ## egh
 
 ### telix
@@ -73,12 +39,6 @@ percentile: 96
 ## egy
 
 ## eha
-
-## ehi
-
-### telix
-
-percentile: 98
 
 ## eht
 
@@ -106,13 +66,6 @@ percentile: 97
 
 ## eja
 
-## eje
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Eje
-
 ## ekg
 
 ### telix
@@ -125,13 +78,6 @@ meaning: Điện tâm đồ (EKG/ECG)
 ## eky
 
 ## elb
-
-## emf
-
-### telix
-
-percentile: 99
-meaning: Suất điện động / trường điện từ (EMF)
 
 ## emh
 
@@ -174,13 +120,6 @@ percentile: 97
 
 ## erj
 
-## ers
-
-### telix
-
-percentile: 99
-meaning: Đọc như "hers" rút gọn
-
 ## erz
 
 ## esb
@@ -190,12 +129,6 @@ meaning: Đọc như "hers" rút gọn
 percentile: 97
 
 ## esf
-
-## esr
-
-### telix
-
-percentile: 98
 
 ## ety
 

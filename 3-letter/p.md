@@ -1,11 +1,4 @@
-# 3-letter @muse.ai — P (42)
-
-## pah
-
-### telix
-
-percentile: 99
-meaning: Thán từ; tên riêng Pah
+# 3-letter @muse.ai — P (30)
 
 ## pba
 
@@ -25,21 +18,7 @@ percentile: 47
 
 percentile: 55
 
-## pco
-
-### telix
-
-percentile: 99
-meaning: Tổ chức hội nghị chuyên nghiệp (PCO)
-
 ## pcv
-
-## pdb
-
-### telix
-
-percentile: 99
-meaning: Protein Data Bank; định dạng sách PDB
 
 ## pdq
 
@@ -52,12 +31,6 @@ percentile: 47
 ### telix
 
 percentile: 68
-
-## peu
-
-### telix
-
-percentile: 98
 
 ## pfc
 
@@ -96,19 +69,6 @@ percentile: 95
 percentile: 99
 meaning: Tiếng Việt: phú/phụ/phù (không dấu); họ Phú
 
-## pib
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Pib
-
-## pif
-
-### telix
-
-percentile: 99
-
 ## pjs
 
 ### telix
@@ -141,13 +101,6 @@ percentile: 68
 
 ## pnu
 
-## poa
-
-### telix
-
-percentile: 99
-meaning: Cỏ Poa (chi cỏ); tên riêng
-
 ## prg
 
 ### telix
@@ -155,13 +108,6 @@ meaning: Cỏ Poa (chi cỏ); tên riêng
 percentile: 68
 
 ## prl
-
-## psu
-
-### telix
-
-percentile: 99
-meaning: Bộ nguồn máy tính (PSU)
 
 ## pte
 
@@ -171,36 +117,9 @@ percentile: 96
 
 ## pth
 
-## puc
-
-### telix
-
-percentile: 99
-
-## pue
-
-### telix
-
-percentile: 99
-meaning: Âm đọc dễ, kiểu tên riêng
-
-## puk
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Puk
-
 ## puz
 
 ## pvo
-
-## pye
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Pye
 
 ## pyg
 

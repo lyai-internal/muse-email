@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — S (38)
+# 3-letter @muse.ai — S (35)
 
 ## sbl
 
@@ -7,13 +7,6 @@
 ### telix
 
 percentile: 52
-
-## scr
-
-### telix
-
-percentile: 99
-meaning: Chỉnh lưu điều khiển silic (SCR); màn hình (viết tắt)
 
 ## sdi
 
@@ -99,13 +92,6 @@ percentile: 69
 
 ## sqh
 
-## squ
-
-### telix
-
-percentile: 99
-meaning: Squaw / đội hình (squad, viết tắt)
-
 ## srd
 
 ## srf
@@ -131,12 +117,6 @@ percentile: 74
 ### telix
 
 percentile: 69
-
-## suq
-
-### telix
-
-percentile: 99
 
 ## svu
 

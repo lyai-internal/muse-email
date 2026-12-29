@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — T (80)
+# 3-letter @muse.ai — T (77)
 
 ## tbe
 
@@ -188,12 +188,6 @@ percentile: 97
 
 ## tnw
 
-## toq
-
-### telix
-
-percentile: 99
-
 ## tpi
 
 ## tqa
@@ -263,19 +257,6 @@ percentile: 57
 ### telix
 
 percentile: 70
-
-## tua
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Tua; tiếng Bồ Đào Nha: của bạn
-
-## tup
-
-### telix
-
-percentile: 99
 
 ## tuy
 

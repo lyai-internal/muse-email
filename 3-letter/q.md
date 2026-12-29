@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — Q (82)
+# 3-letter @muse.ai — Q (79)
 
 ## qad
 
@@ -82,12 +82,6 @@ percentile: 45
 
 percentile: 99
 meaning: Đọc như "ket" biến thể
-
-## qeu
-
-### telix
-
-percentile: 98
 
 ## qfa
 
@@ -270,20 +264,7 @@ percentile: 48
 
 ## qul
 
-## qur
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Qur
-
 ## qut
-
-## quz
-
-### telix
-
-percentile: 98
 
 ## qvc
 

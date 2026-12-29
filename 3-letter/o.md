@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — O (39)
+# 3-letter @muse.ai — O (33)
 
 ## oad
 
@@ -56,12 +56,6 @@ percentile: 98
 
 percentile: 97
 
-## ohe
-
-### telix
-
-percentile: 98
-
 ## ohl
 
 ### telix
@@ -81,12 +75,6 @@ percentile: 97
 percentile: 97
 
 ## oit
-
-## oja
-
-### telix
-
-percentile: 98
 
 ## oje
 
@@ -110,12 +98,6 @@ percentile: 98
 
 percentile: 97
 
-## onr
-
-### telix
-
-percentile: 98
-
 ## opb
 
 ### telix
@@ -135,18 +117,6 @@ percentile: 97
 percentile: 97
 
 ## orp
-
-### telix
-
-percentile: 98
-
-## oti
-
-### telix
-
-percentile: 98
-
-## otu
 
 ### telix
 
@@ -185,12 +155,6 @@ percentile: 97
 ### telix
 
 percentile: 97
-
-## oxe
-
-### telix
-
-percentile: 98
 
 ## ozn
 

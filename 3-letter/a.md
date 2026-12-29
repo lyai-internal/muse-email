@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — A (57)
+# 3-letter @muse.ai — A (55)
 
 ## aek
 
@@ -17,13 +17,6 @@ percentile: 96
 ### telix
 
 percentile: 96
-
-## afe
-
-### telix
-
-percentile: 99
-meaning: Âm đọc dễ, kiểu tên riêng
 
 ## afq
 
@@ -212,13 +205,6 @@ percentile: 96
 ## ayq
 
 ## ayr
-
-## ays
-
-### telix
-
-percentile: 99
-meaning: Đọc như "ace" biến thể
 
 ## ayw
 

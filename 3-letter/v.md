@@ -1,11 +1,4 @@
-# 3-letter @muse.ai — V (37)
-
-## vad
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Vad
+# 3-letter @muse.ai — V (33)
 
 ## vap
 
@@ -17,19 +10,7 @@ percentile: 94
 
 ## vek
 
-## vem
-
-### telix
-
-percentile: 99
-
 ## veu
-
-## vew
-
-### telix
-
-percentile: 99
 
 ## vfb
 
@@ -56,13 +37,6 @@ percentile: 49
 ### telix
 
 percentile: 49
-
-## vij
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Vij
 
 ## vmf
 

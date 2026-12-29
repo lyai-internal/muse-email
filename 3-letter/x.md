@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — X (8)
+# 3-letter @muse.ai — X (7)
 
 ## xep
 
@@ -27,12 +27,5 @@ percentile: 58
 ### telix
 
 percentile: 42
-
-## xur
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Xur
 
 ## xve

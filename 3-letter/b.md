@@ -1,13 +1,6 @@
-# 3-letter @muse.ai — B (93)
+# 3-letter @muse.ai — B (88)
 
 ## baf
-
-## baj
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Baj
 
 ## baq
 
@@ -48,12 +41,6 @@ percentile: 66
 ### telix
 
 percentile: 54
-
-## beh
-
-### telix
-
-percentile: 99
 
 ## bfk
 
@@ -135,13 +122,6 @@ percentile: 44
 
 ## blh
 
-## blo
-
-### telix
-
-percentile: 99
-meaning: Đọc như "blow/flow" — dễ làm thương hiệu
-
 ## blq
 
 ## bml
@@ -203,13 +183,6 @@ percentile: 61
 ### telix
 
 percentile: 95
-
-## bps
-
-### telix
-
-percentile: 99
-meaning: Bit mỗi giây (bps)
 
 ## bqa
 
@@ -292,13 +265,6 @@ percentile: 50
 ### telix
 
 percentile: 61
-
-## bul
-
-### telix
-
-percentile: 99
-meaning: Tên riêng; đọc như "bull"
 
 ## buv
 

@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — U (77)
+# 3-letter @muse.ai — U (74)
 
 ## uac
 
@@ -137,13 +137,6 @@ percentile: 97
 
 percentile: 97
 
-## ule
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Ule
-
 ## ulk
 
 ## ull
@@ -193,13 +186,6 @@ percentile: 97
 percentile: 96
 
 ## umy
-
-## und
-
-### telix
-
-percentile: 99
-meaning: Liên từ "và" trong tiếng Đức
 
 ## unf
 
@@ -256,13 +242,6 @@ percentile: 97
 ### telix
 
 percentile: 98
-
-## ure
-
-### telix
-
-percentile: 99
-meaning: Đọc như "your/ure" — hậu tố hoá học
 
 ## urk
 

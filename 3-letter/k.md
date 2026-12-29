@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — K (49)
+# 3-letter @muse.ai — K (45)
 
 ## kbf
 
@@ -33,13 +33,6 @@ percentile: 94
 percentile: 45
 
 ## khd
-
-## khe
-
-### telix
-
-percentile: 99
-meaning: Tiếng Việt: khẽ (không dấu); tên riêng
 
 ## khf
 
@@ -101,13 +94,6 @@ percentile: 43
 
 ## kqt
 
-## kri
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Kri
-
 ## krz
 
 ## ksq
@@ -126,13 +112,6 @@ percentile: 51
 
 ## kuf
 
-## kup
-
-### telix
-
-percentile: 99
-meaning: Đọc như "cup" biến thể
-
 ## kvo
 
 ## kwb
@@ -142,13 +121,6 @@ meaning: Đọc như "cup" biến thể
 percentile: 45
 
 ## kwf
-
-## kyi
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Kyi
 
 ## kyj
 

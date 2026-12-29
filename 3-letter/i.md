@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — I (96)
+# 3-letter @muse.ai — I (87)
 
 ## iab
 
@@ -45,12 +45,6 @@ percentile: 97
 percentile: 95
 
 ## ibr
-
-## ibs
-
-### telix
-
-percentile: 98
 
 ## ibt
 
@@ -111,13 +105,6 @@ percentile: 96
 
 ## iem
 
-## ier
-
-### telix
-
-percentile: 99
-meaning: Hậu tố so sánh; âm đọc dễ
-
 ## ies
 
 ### telix
@@ -129,13 +116,6 @@ percentile: 97
 ### telix
 
 percentile: 97
-
-## ife
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Ife (Nigeria)
 
 ## ifl
 
@@ -157,13 +137,6 @@ percentile: 96
 
 ## igd
 
-## ige
-
-### telix
-
-percentile: 99
-meaning: Kháng thể IgE
-
 ## igf
 
 ### telix
@@ -179,12 +152,6 @@ percentile: 96
 ## igl
 
 ## igr
-
-## iha
-
-### telix
-
-percentile: 98
 
 ## ihd
 
@@ -225,12 +192,6 @@ percentile: 97
 percentile: 95
 
 ## iih
-
-## ija
-
-### telix
-
-percentile: 98
 
 ## ije
 
@@ -301,13 +262,6 @@ percentile: 97
 
 percentile: 96
 
-## ipu
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Ipu
-
 ## iqd
 
 ## iqr
@@ -334,12 +288,6 @@ percentile: 98
 
 percentile: 98
 
-## irt
-
-### telix
-
-percentile: 98
-
 ## irw
 
 ### telix
@@ -351,12 +299,6 @@ percentile: 97
 ### telix
 
 percentile: 97
-
-## isr
-
-### telix
-
-percentile: 98
 
 ## itb
 

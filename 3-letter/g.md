@@ -1,4 +1,4 @@
-# 3-letter @muse.ai — G (40)
+# 3-letter @muse.ai — G (34)
 
 ## gaf
 
@@ -50,19 +50,6 @@ meaning: Thán từ (tiếng Đức/Anh)
 
 ## gek
 
-## geu
-
-### telix
-
-percentile: 98
-
-## gey
-
-### telix
-
-percentile: 99
-meaning: Đọc như "gay" biến thể
-
 ## gha
 
 ## ghb
@@ -81,13 +68,6 @@ percentile: 54
 
 ## gih
 
-## gik
-
-### telix
-
-percentile: 99
-meaning: Đọc như "geek" biến thể
-
 ## gjt
 
 ## gkb
@@ -97,13 +77,6 @@ meaning: Đọc như "geek" biến thể
 ### telix
 
 percentile: 50
-
-## glu
-
-### telix
-
-percentile: 99
-meaning: Keo dán (glue, viết tắt); axit glutamic
 
 ## gnb
 
@@ -144,13 +117,6 @@ percentile: 67
 
 percentile: 73
 
-## gry
-
-### telix
-
-percentile: 98
-meaning: Đọc như "gray" — dễ nhớ
-
 ## gsc
 
 ### telix
@@ -174,13 +140,6 @@ percentile: 61
 ### telix
 
 percentile: 61
-
-## guk
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Guk
 
 ## gvi
 

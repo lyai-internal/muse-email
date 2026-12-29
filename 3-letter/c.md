@@ -1,18 +1,4 @@
-# 3-letter @muse.ai — C (17)
-
-## cag
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Cag
-
-## caj
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Caj
+# 3-letter @muse.ai — C (10)
 
 ## cbe
 
@@ -25,13 +11,6 @@ percentile: 95
 ### telix
 
 percentile: 66
-
-## cet
-
-### telix
-
-percentile: 99
-meaning: Giờ Trung Âu (CET)
 
 ## cfr
 
@@ -51,20 +30,6 @@ percentile: 61
 ### telix
 
 percentile: 66
-
-## cik
-
-### telix
-
-percentile: 99
-meaning: Đọc như "sick" biến thể
-
-## cip
-
-### telix
-
-percentile: 99
-meaning: Đọc như "sip/chip" biến thể
 
 ## cke
 
@@ -88,17 +53,3 @@ meaning: Âm đọc dễ, kiểu tên riêng
 ### telix
 
 percentile: 61
-
-## cul
-
-### telix
-
-percentile: 99
-meaning: Đọc như "cool" rút gọn
-
-## cuy
-
-### telix
-
-percentile: 99
-meaning: Chuột lang (tiếng Tây Ban Nha); tên riêng

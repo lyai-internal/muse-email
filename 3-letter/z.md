@@ -1,24 +1,10 @@
-# 3-letter @muse.ai — Z (30)
+# 3-letter @muse.ai — Z (28)
 
 ## zaf
 
 ### telix
 
 percentile: 98
-
-## zah
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Zah
-
-## zaj
-
-### telix
-
-percentile: 99
-meaning: Tên riêng Zaj
 
 ## zba
 

@@ -667,7 +667,7 @@ percentile: 92
 ### telix
 
 percentile: 99
-meaning: Nhận được, lấy được
+meaning: Động từ ngôi 3 số ít của "get": nhận/lấy/đạt được (gets a prize); hiểu ra (he gets it); trở nên (gets better); tới nơi (gets home); mua/sắm được. Góc thương hiệu: "nhận được ngay" — hợp dịch vụ giao nhận, tải xuống, săn deal, tra cứu nhanh.
 
 ## getz
 

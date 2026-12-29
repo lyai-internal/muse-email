@@ -1527,7 +1527,7 @@ percentile: 60
 ### telix
 
 percentile: 99
-meaning: Lượt truy cập; bản hit
+meaning: Danh từ số nhiều của "hit": lượt truy cập web (page hits); bản hit âm nhạc/phim ăn khách; cú đánh, đòn; lần trúng đích; cú đánh bóng trúng trong bóng chày; (tiếng lóng) vụ ám sát thuê, liều chất kích thích — nghĩa tiêu cực cần tránh khi làm thương hiệu. Động từ ngôi 3: đánh trúng, va vào, đạt mốc (hits 1M views). Góc thương hiệu: truyền thông, giải trí, bảng xếp hạng, analytics.
 
 ## hitt
 

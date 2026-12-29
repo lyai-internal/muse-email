@@ -1267,7 +1267,7 @@ percentile: 94
 ### telix
 
 percentile: 99
-meaning: Bộ, tập hợp; cài đặt
+meaning: Danh từ số nhiều của "set": bộ, tập hợp (tool sets; toán học: tập hợp); ván đấu tennis; bối cảnh sân khấu/phim trường (film set); phần biểu diễn của ban nhạc/DJ. Động từ ngôi 3 của "set": cài đặt/thiết lập (sets the price); đặt, bố trí; đông/cứng lại; lặn (the sun sets). Góc thương hiệu: công cụ theo bộ, cài đặt/cấu hình, sưu tầm, thể thao, sân khấu.
 
 ## sett
 

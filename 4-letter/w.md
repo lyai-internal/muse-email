@@ -1110,7 +1110,7 @@ percentile: 72
 ### telix
 
 percentile: 99
-meaning: Đã là / đã ở (quá khứ của be)
+meaning: Quá khứ của "be" dùng với you/we/they: đã là, đã ở (we were here); giả định cách (if I were you — nếu tôi là bạn). Tiền tố "were-" trong werewolf (người sói). Từ chức năng tần suất rất cao nên percentile 99, nhưng giá trị thương hiệu/thương mại thấp hơn hẳn gets/hits/sets vì khó khai thác thành tên riêng.
 
 ## werf
 

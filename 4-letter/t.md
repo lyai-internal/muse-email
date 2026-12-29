@@ -61,6 +61,7 @@ percentile: 52
 ### telix
 
 percentile: 93
+meaning: Tên riêng nam, rút gọn của Thaddeus hoặc Tadeusz (Ba Lan). Đọc "ta-đê", tiếng Việt nghe như "ta đê"; âm chắc, nam tính, giống tên người/tên công ty nhỏ.
 
 ## tadk
 
@@ -71,12 +72,14 @@ percentile: 93
 ### telix
 
 percentile: 93
+meaning: Tado° là công ty điều nhiệt thông minh của Đức (smart thermostat); ngoài ra giống tên riêng. Đọc ta-đô; đọc theo tiếng Việt thành "ta đô" không có nghĩa, âm tiết dễ đọc, hợp thương hiệu nhà thông minh, công nghệ.
 
 ## tadu
 
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; đọc "ta-đu", tiếng Việt nghe như "ta đu". Âm vui, dễ nhớ, giống tên riêng; hợp thương hiệu trẻ em/giải trí.
 
 ## tadw
 
@@ -103,6 +106,7 @@ percentile: 79
 ### telix
 
 percentile: 91
+meaning: Viết tắt TAFE: Technical and Further Education, hệ đào tạo nghề và giáo dục thường xuyên ở Úc. Đọc "tây-phờ"; góc giáo dục nghề rõ, nhất là thị trường Úc/du học.
 
 ## taff
 
@@ -143,6 +147,7 @@ percentile: 71
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa từ điển sẵn; đọc "ta-gi", gợi "tag" (thẻ, gắn thẻ) cộng i, hợp gắn thẻ, mạng xã hội, quản lý nhãn. Theo tiếng Việt gợi "tà-gi" không rõ nghĩa; dễ đọc, trẻ trung.
 
 ## tagt
 
@@ -299,6 +304,7 @@ percentile: 80
 ### telix
 
 percentile: 93
+meaning: Tiếng Estonia "talu" là trang trại, nhà nông; cũng là tên riêng. Đọc "ta-lu", ngắn và mộc; hợp nông nghiệp, thực phẩm sạch, homestay, nhưng nghĩa không rõ với người Việt.
 
 ## talw
 
@@ -385,6 +391,7 @@ percentile: 85
 ### telix
 
 percentile: 90
+meaning: Trong văn hóa Polynesia/Maori, "tapu" nghĩa là thiêng liêng, cấm kỵ, không được xâm phạm — gốc của từ "taboo" trong tiếng Anh. Đọc ta-pu; đọc theo tiếng Việt thành "ta pu" không có nghĩa, hợp thương hiệu văn hóa, du lịch, sản phẩm mang tính độc quyền/cấm kỵ gây tò mò.
 
 ## taqa
 
@@ -431,6 +438,7 @@ percentile: 80
 ### telix
 
 percentile: 94
+meaning: Động từ: bắn súng điện, dùng thiết bị Taser để khống chế (tase a suspect). Đọc "tây-xờ"; nghĩa an ninh/vũ khí điện, mạnh nhưng nhạy cảm, khó dùng thương hiệu đại chúng.
 
 ## tasf
 
@@ -511,6 +519,7 @@ percentile: 74
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa sẵn; Tave là tên riêng. Đọc "ta-vê", tiếng Việt gợi "ta về" (trở về nhà), cảm giác ấm áp; hợp thương hiệu nhà ở, du lịch, ẩm thực gia đình.
 
 ## tawb
 
@@ -551,6 +560,7 @@ percentile: 66
 ### telix
 
 percentile: 91
+meaning: Taye là tên riêng phổ biến ở Ethiopia (diễn viên Taye Diggs); ngoài ra không có nghĩa từ điển. Đọc ta-ye; đọc theo tiếng Việt thành "ta yê" hoặc gần "tay e", âm tiết lạ nhưng giống tên người, hợp thương hiệu cá nhân.
 
 ## tayl
 
@@ -1215,6 +1225,7 @@ percentile: 79
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa sẵn; đọc "tê-ci", gợi "tech" (công nghệ) biến âm mềm hơn. Cảm giác startup công nghệ thân thiện, dễ đọc với người Việt, nhưng dễ bị viết nhầm thành techy/techi.
 
 ## tedd
 
@@ -1223,6 +1234,7 @@ percentile: 93
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa từ điển phổ biến, có thể là tên riêng; đọc "tê-đê", gần âm "tê" tiếng Việt. Âm tiết dễ đọc, kiểu tên người/thương hiệu cá nhân nhưng không neo nghĩa.
 
 ## tedu
 
@@ -1269,6 +1281,7 @@ percentile: 64
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển sẵn; đọc "tê-pha", hai âm tiết mở, giống tên riêng nữ. Theo tiếng Việt gợi "tê pha" (pha trà) nếu thêm dấu, có thể gợi trà/đồ uống; quốc tế thì trung tính, dễ đọc.
 
 ## tega
 
@@ -1335,6 +1348,7 @@ percentile: 86
 ### telix
 
 percentile: 94
+meaning: Trong tiếng Tây Ban Nha và Bồ Đào Nha: vải, vải vóc; trong tiếng Latin: mạng nhện, màng mỏng. Đọc "tê-la", tiếng Việt nghe như "tê la"; góc thương hiệu thời trang, dệt may, vải sợi.
 
 ## teli
 
@@ -1353,6 +1367,7 @@ percentile: 84
 ### telix
 
 percentile: 93
+meaning: Sông Teme ở Anh và xứ Wales; trong tiếng Nhật "teme" là đại từ "mày" thô lỗ, xúc phạm. Đọc "tê-mê", tiếng Việt gợi "tê mê" (say mê); cảnh báo nghĩa thô trong tiếng Nhật.
 
 ## temm
 
@@ -1363,6 +1378,7 @@ percentile: 93
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa từ điển phổ biến; giống tên riêng. Đọc te-ne; đọc theo tiếng Việt thành "tê nê" hoặc gợi "tê" — tê bì, tê liệt, cần tránh liên tưởng y tế tiêu cực; âm tiết nhẹ, dễ đọc như tên thương hiệu.
 
 ## tenk
 
@@ -1389,6 +1405,7 @@ percentile: 52
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển sẵn; đọc "tê-pu", gợi rút gọn "tepui" (núi bàn ở Nam Mỹ) hoặc tên riêng. Âm tiết mở, dễ đọc, giống tên nhân vật/thương hiệu trẻ; không gợi ngành cụ thể.
 
 ## tequ
 
@@ -1413,12 +1430,14 @@ percentile: 77
 ### telix
 
 percentile: 94
+meaning: Tiếng Bồ Đào Nha "tese" là luận văn/luận đề; tiếng Ý "tese" là dạng số nhiều của luận đề hoặc căng ra. Đọc "tê-sê", theo tiếng Việt gợi "tế" nếu thêm dấu; hợp giáo dục, học thuật, nhưng nghĩa quốc tế không phổ biến.
 
 ## tesi
 
 ### telix
 
 percentile: 94
+meaning: Tiếng Ý "tesi" là luận văn, luận án (tesi di laurea = luận văn tốt nghiệp); cũng là tên riêng. Đọc "tê-si"; hợp giáo dục, học thuật, hỗ trợ viết luận, nhưng với người Việt không gợi nghĩa ngay.
 
 ## teub
 
@@ -1441,6 +1460,7 @@ percentile: 74
 ### telix
 
 percentile: 91
+meaning: Tewa là dân tộc và ngôn ngữ bản địa ở New Mexico, Mỹ. Đọc "tê-wa"; dùng làm thương hiệu cần tôn trọng văn hóa bản địa, tránh khai thác tùy tiện; âm đọc ngắn, mộc, dễ nhớ.
 
 ## tewu
 
@@ -2294,7 +2314,7 @@ percentile: 62
 ### telix
 
 percentile: 98
-meaning: Do đó, vì vậy
+meaning: Do đó, vì vậy (thus, we conclude — do đó chúng ta kết luận); như thế này, đến mức này (thus far — cho đến nay). Văn phong trang trọng, hợp thương hiệu tư vấn, pháp lý, xuất bản.
 
 ## thut
 
@@ -2439,12 +2459,14 @@ percentile: 84
 ### telix
 
 percentile: 93
+meaning: Trong tiếng Swahili (Đông Phi), "tiba" nghĩa là chữa trị, điều trị, thuốc chữa bệnh. Đọc ti-ba; đọc theo tiếng Việt thành "ti ba" không có nghĩa, nhưng nghĩa gốc rất hợp thương hiệu y tế, dược phẩm nếu định vị quốc tế.
 
 ## tice
 
 ### telix
 
 percentile: 93
+meaning: Họ Tice ở Mỹ/Anh; đọc "tai-xờ", gợi rút gọn của "entice" (lôi cuốn) hoặc "notice" (thông báo). Ngắn, sắc, giống tên công ty công nghệ; không có nghĩa độc lập nên cần xây dựng thương hiệu từ đầu.
 
 ## tich
 
@@ -2457,6 +2479,7 @@ percentile: 71
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa từ điển rõ ràng; là tên riêng ở một số nước châu Âu. Đọc "ti-ci", âm lặp dễ thương như tên nhân vật; hợp thương hiệu trẻ em, làm đẹp, ứng dụng thân thiện.
 
 ## tics
 
@@ -2475,7 +2498,7 @@ percentile: 86
 ### telix
 
 percentile: 95
-meaning: Đã buộc; hoà (tỉ số)
+meaning: Quá khứ của "tie": đã buộc/trói; hòa tỉ số (tied game); bận không dứt ra được (tied up); gắn liền với (tied to). Đọc "taiđ"; hợp thể thao, thời trang cà vạt/dây buộc, nhưng nghĩa bị trói/bận rộn hơi tiêu cực.
 
 ## tief
 
@@ -2494,14 +2517,14 @@ percentile: 70
 ### telix
 
 percentile: 98
-meaning: Tầng, hạng, cấp bậc
+meaning: Tầng, hạng, cấp bậc (tier pricing là giá theo bậc; tier list là bảng xếp hạng); đọc ti-ơ, gần âm "tia" trong tiếng Việt — tia sáng, tia nắng. Hợp thương hiệu xếp hạng, gói dịch vụ SaaS, đánh giá sản phẩm.
 
 ## ties
 
 ### telix
 
 percentile: 98
-meaning: Cà vạt; mối quan hệ; hoà
+meaning: Cà vạt (số nhiều); mối quan hệ, ràng buộc (family ties); trận hòa; động từ buộc, thắt, hòa điểm; tà vẹt đường sắt trong tiếng Anh Mỹ; dấu nối nốt nhạc. Hợp thời trang nam, mạng lưới quan hệ, thể thao; nhiều nghĩa đều tích cực hoặc trung tính.
 
 ## tiet
 
@@ -2588,6 +2611,7 @@ percentile: 84
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha lóng "tipa" là cô gái, mụ ta (sắc thái suồng sã); Tipa cũng là tên cây tipa (Tipuana) ở Nam Mỹ. Đọc "ti-pa", âm tiết mở dễ nhớ; nghĩa lóng cần tránh ở thị trường Tây Ban Nha.
 
 ## tipe
 
@@ -2596,6 +2620,7 @@ percentile: 93
 ### telix
 
 percentile: 90
+meaning: Tipu Sultan là vị vua nổi tiếng của vương quốc Mysore, Ấn Độ thế kỷ 18. Đọc "ti-pu", dễ thương nhưng mang trọng lượng lịch sử; hợp thương hiệu lấy cảm hứng Ấn Độ, cần tránh dùng tùy tiện nếu nhạy cảm văn hóa.
 
 ## tiqu
 
@@ -2608,7 +2633,7 @@ percentile: 82
 ### telix
 
 percentile: 98
-meaning: Lốp xe; mệt
+meaning: Tiếng Anh Mỹ: lốp xe (Anh-Anh viết tyre); động từ: làm mệt, chán ngán (tire of waiting). Đọc "tai-ờ"; góc thương hiệu ô tô, xe máy, dịch vụ lốp rất rõ, nghĩa mệt mỏi là mặt trái nhỏ.
 
 ## tiri
 
@@ -2625,6 +2650,7 @@ meaning: Lốp xe; mệt
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa sẵn; đọc "ti-si", hai âm tiết lặp nhịp dễ nhớ như tên thương hiệu Nhật/Hàn. Theo tiếng Việt gần "tí si", cảm giác nhỏ nhắn, dễ thương, hợp mỹ phẩm hoặc đồ cho trẻ em.
 
 ## tisn
 
@@ -2645,6 +2671,7 @@ percentile: 72
 ### telix
 
 percentile: 91
+meaning: Hậu tố "-tive" trong active, creative, positive; đọc gần "tiv". Tự nó không đứng độc lập nhưng gợi năng động, sáng tạo, tích cực, hợp làm gốc đặt tên startup.
 
 ## tivi
 
@@ -2669,6 +2696,7 @@ percentile: 82
 ### telix
 
 percentile: 91
+meaning: Tiye là hoàng hậu Ai Cập cổ đại, vợ của pharaoh Amenhotep III, bà nội của Tutankhamun. Đọc "ti-yê", gần âm "tỉ" tiếng Việt; cảm giác tên riêng sang, cổ điển.
 
 ## tiyi
 
@@ -3907,6 +3935,7 @@ percentile: 19
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa phổ biến trong tiếng Anh hiện đại; đọc "tâu-đờ" hoặc "tô-đê", gần âm "tô" tiếng Việt. Dễ đọc kiểu tên riêng, nhưng không có nghĩa sẵn để khai thác.
 
 ## todi
 
@@ -3989,7 +4018,7 @@ percentile: 86
 ### telix
 
 percentile: 98
-meaning: Đã nói/kể
+meaning: Quá khứ của "tell": đã nói, đã kể, đã bảo (told a story); cụm "all told" nghĩa là tính tổng cộng. Gợi kể chuyện, truyền thông, nội dung; là từ chức năng phổ biến nên dễ nhớ nhưng khó độc quyền thương hiệu.
 
 ## tole
 
@@ -4018,7 +4047,7 @@ percentile: 66
 ### telix
 
 percentile: 98
-meaning: Tấn; rất nhiều
+meaning: Danh từ số nhiều của "ton": tấn; nghĩa bóng "tons of" là rất nhiều (tons of money). Đọc "tân-xờ", gần âm "tôn" tiếng Việt (tôn lợp mái, tôn trọng); hợp logistics/vật liệu.
 
 ## tont
 
@@ -4077,6 +4106,7 @@ percentile: 84
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa từ điển phổ biến; đọc gợi ý "tâu-xờ" hoặc "tô-xê", gần âm "tô" tiếng Việt (cái tô, tô màu). Âm tiết mở, dễ đọc kiểu tên riêng nhưng không neo nghĩa.
 
 ## tosk
 
@@ -4119,6 +4149,7 @@ percentile: 86
 ### telix
 
 percentile: 91
+meaning: Họ Toye trong tiếng Anh; đọc "toi", gần "toy" (đồ chơi) thêm chữ e, tiếng Việt nghe như "toi". Góc thương hiệu đồ chơi, trẻ em, nhưng chính tả dễ gây đọc nhầm.
 
 ## tozh
 
@@ -5925,6 +5956,7 @@ percentile: 87
 ### telix
 
 percentile: 90
+meaning: Tiếng lóng rút gọn của "attitude": thái độ, cá tính, chất ngầu (a lot of tude). Đọc gần "tiu-đờ", hợp thời trang, âm nhạc, thương hiệu trẻ cá tính; người Việt đọc gần "tu đê".
 
 ## tudf
 
@@ -5983,6 +6015,7 @@ percentile: 84
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; đọc "tu-gê" hoặc "tiu-gờ", gần âm "tủ" tiếng Việt (tủ đồ). Âm tiết dễ đọc kiểu tên riêng nhưng không neo nghĩa.
 
 ## tugo
 
@@ -6073,6 +6106,7 @@ percentile: 75
 ### telix
 
 percentile: 90
+meaning: Tumo là trung tâm công nghệ sáng tạo cho thanh thiếu niên nổi tiếng của Armenia (tên riêng); ngoài ra không có nghĩa phổ biến. Đọc "tu-mô", tiếng Việt nghe như "tu mô"; dễ nhớ, góc thương hiệu giáo dục công nghệ.
 
 ## tunc
 
@@ -6111,6 +6145,7 @@ percentile: 80
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; gợi "toupee" là tóc giả nam. Đọc tu-pe; đọc theo tiếng Việt thành "tu pê" hoặc "tù pê" không có nghĩa, âm tiết dễ đọc nhưng liên tưởng tóc giả có thể gây hài hoặc tiêu cực tùy ngành.
 
 ## tupo
 

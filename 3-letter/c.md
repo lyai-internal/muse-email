@@ -11,7 +11,7 @@ percentile: 66
 ### telix
 
 percentile: 99
-meaning: Code of Federal Regulations (Mỹ); cũng là điều kiện giao hàng CFR
+meaning: Viết tắt CFR: Code of Federal Regulations (Bộ quy định liên bang Mỹ); điều kiện giao hàng Incoterms Cost and Freight (giá thành và cước vận chuyển); cũng là tên đường sắt quốc gia Romania (Căile Ferate Române). Đọc từng chữ "si-ép-a", góc thương hiệu mạnh cho pháp lý, logistics, xuất nhập khẩu.
 
 ## cfs
 
@@ -38,7 +38,7 @@ percentile: 54
 ### telix
 
 percentile: 99
-meaning: Âm đọc dễ, kiểu tên riêng
+meaning: Không có nghĩa từ điển sẵn; đọc gợi ý "coi" (gần âm tiếng Việt "coi/còi"), ngắn và giống tên riêng/thương hiệu. Đuôi j lạ với người Việt nhưng dễ nhớ kiểu tên công nghệ.
 
 ## cpe
 

@@ -17,7 +17,7 @@ percentile: 67
 ### telix
 
 percentile: 99
-meaning: Đọc như "lace" rút gọn
+meaning: Không có nghĩa từ điển sẵn; đọc từng chữ "el-xi-i" hoặc rút gọn gợi "lace" (ren, dây giày) nên gợi ngành thời trang, giày dép, đồ ren. Cụm phụ âm đầu lc khó đọc thành một âm tiết, hợp hơn làm viết tắt kỹ thuật do chủ sở hữu tự định nghĩa.
 
 ## lcr
 
@@ -30,6 +30,7 @@ percentile: 73
 ### telix
 
 percentile: 96
+meaning: Viết tắt LDI: Liability-Driven Investment (đầu tư định hướng nghĩa vụ nợ) trong quản lý quỹ hưu trí. Đọc "eo-đi-ai", đọc nhanh gần "lờ đi" tiếng Việt, cần cẩn thận liên tưởng tiêu cực.
 
 ## ldk
 
@@ -52,6 +53,7 @@ percentile: 73
 ### telix
 
 percentile: 95
+meaning: Viết tắt Low-Frequency Effects (kênh hiệu ứng tần số thấp, kênh .1 trong âm thanh vòm 5.1/7.1). Đọc từng chữ "el-ép-i", rất gợi ngành loa, home theater, audio; ngoài ngành âm thanh thì nghĩa mờ.
 
 ## lfm
 

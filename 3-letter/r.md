@@ -15,6 +15,7 @@ percentile: 68
 ### telix
 
 percentile: 95
+meaning: Không có nghĩa từ điển phổ biến; tổ hợp âm tiết đọc rờ-bu. Đọc theo tiếng Việt thành "rờ bu" không có nghĩa, âm "bu" dễ phát âm nhưng tổng thể khó gợi hình ảnh thương hiệu.
 
 ## rct
 
@@ -59,6 +60,7 @@ percentile: 62
 ### telix
 
 percentile: 95
+meaning: Viết tắt Radio Free Asia (Đài Á Châu Tự Do, đài phát thanh quốc tế của Mỹ); cũng là Request for Applications (kêu gọi nộp hồ sơ tài trợ) và Royal Fleet Auxiliary (hạm đội hậu cần Hải quân Anh). Đọc từng chữ, gợi truyền thông, tin tức châu Á; cần tránh nhầm với đài RFA thật khi làm thương hiệu.
 
 ## rfd
 
@@ -113,13 +115,14 @@ percentile: 69
 ### telix
 
 percentile: 99
-meaning: Tên riêng Riq
+meaning: Tên riêng Riq; trong tiếng Ả Rập "riqq" là trống khung nhỏ (tambourine). Đọc "rích", đuôi q cứng và lạ, cảm giác tên riêng quốc tế, hơi khó đọc với người Việt.
 
 ## rja
 
 ### telix
 
 percentile: 95
+meaning: Không có nghĩa từ điển hay viết tắt phổ biến; cụm rj- đầu rất khó đọc. Đọc gợi ý "rờ-ja", cảm giác mã ngẫu nhiên, yếu về thương hiệu.
 
 ## rjl
 
@@ -178,6 +181,7 @@ percentile: 68
 ### telix
 
 percentile: 97
+meaning: RNE là viết tắt của Radio Nacional de España (Đài phát thanh quốc gia Tây Ban Nha); không có nghĩa từ điển khác. Đọc "rờ-nê", hợp truyền thông/phát thanh, nhưng với người Việt chỉ như một mã chữ cái.
 
 ## rnh
 
@@ -208,7 +212,7 @@ percentile: 79
 ### telix
 
 percentile: 99
-meaning: Đọc như "rough" rút gọn
+meaning: Không có nghĩa từ điển phổ biến; đọc "rốp/rọp", gần âm "rough" (gồ ghề, thô ráp). Là viết tắt quân sự ROF (Rate of Fire, tốc độ bắn); âm ngắn, cứng, hợp tên công ty công nghệ/thiết bị nhưng liên tưởng vũ khí cần cân nhắc.
 
 ## rpf
 
@@ -265,6 +269,7 @@ percentile: 69
 ### telix
 
 percentile: 97
+meaning: Viết tắt RTE: Raidió Teilifís Éireann (đài phát thanh truyền hình quốc gia Ireland); ready-to-eat (thực phẩm ăn liền); cũng là viết tắt của "route" (tuyến đường). Đọc "a-ti-i", góc khai thác tốt cho truyền thông hoặc thực phẩm tiện lợi.
 
 ## rtq
 

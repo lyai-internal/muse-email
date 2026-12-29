@@ -453,6 +453,7 @@ percentile: 64
 ### telix
 
 percentile: 90
+meaning: Al-Hasa là vùng ốc đảo ở Ả Rập Xê Út; "hasa" cũng xuất hiện trong tên riêng nhiều ngôn ngữ. Đọc "ha-sa", ngắn và cân đối; hợp du lịch, thực phẩm Trung Đông, hoặc tên riêng thương hiệu.
 
 ## hasb
 
@@ -477,6 +478,7 @@ percentile: 76
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; đọc "ha-sô", gợi "has" (có) thêm o và tiếng cười "ha". Âm mở, vui, dễ nhớ; theo tiếng Việt gần "ha sô".
 
 ## hasp
 
@@ -1082,7 +1084,7 @@ percentile: 78
 ### telix
 
 percentile: 98
-meaning: Đã giữ/cầm; được tổ chức
+meaning: Quá khứ của "hold": đã giữ/cầm/nắm; được tổ chức (the meeting was held — cuộc họp đã diễn ra); bị giam giữ; giữ quan điểm (held beliefs). Góc thương hiệu lưu trữ, bảo đảm, tổ chức sự kiện.
 
 ## helf
 
@@ -1175,6 +1177,7 @@ percentile: 76
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; đọc "hê-xê", gần âm "hế" tiếng Việt. Âm tiết dễ đọc nhưng không neo nghĩa, cảm giác tên riêng mờ.
 
 ## hesh
 
@@ -1187,6 +1190,7 @@ percentile: 65
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; gợi "hesitant" (do dự) khi rút gọn nhưng không phải từ chuẩn. Đọc "hê-si", tiếng Việt nghe như "hê si"; âm mềm, giống tên riêng.
 
 ## hesu
 
@@ -1201,6 +1205,7 @@ percentile: 87
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; tổ hợp âm tiết đọc he-te. Đọc theo tiếng Việt thành "hê tê" hoặc "hẹ tẹ" không trọn nghĩa, âm nhẹ dễ đọc nhưng khó gợi hình ảnh thương hiệu.
 
 ## heth
 
@@ -1213,6 +1218,7 @@ percentile: 65
 ### telix
 
 percentile: 90
+meaning: Tên riêng Heti ở một số nước; đọc "hê-ti", theo tiếng Việt gợi "hệt" (giống hệt) nếu thêm dấu, có thể gợi sao chép/so khớp. Ngắn, lạ, giống tên công ty; nghĩa quốc tế mờ.
 
 ## hetu
 
@@ -1527,7 +1533,7 @@ percentile: 60
 ### telix
 
 percentile: 99
-meaning: Danh từ số nhiều của "hit": lượt truy cập web (page hits); bản hit âm nhạc/phim ăn khách; cú đánh, đòn; lần trúng đích; cú đánh bóng trúng trong bóng chày; (tiếng lóng) vụ ám sát thuê, liều chất kích thích — nghĩa tiêu cực cần tránh khi làm thương hiệu. Động từ ngôi 3: đánh trúng, va vào, đạt mốc (hits 1M views). Góc thương hiệu: truyền thông, giải trí, bảng xếp hạng, analytics.
+meaning: Danh từ số nhiều của "hit": lượt truy cập web (page hits); bản hit âm nhạc/phim ăn khách; cú đánh, đòn; lần trúng đích; cú đánh bóng trúng trong bóng chày; tiếng lóng là vụ ám sát thuê hoặc liều chất kích thích, nghĩa tiêu cực cần tránh khi làm thương hiệu. Động từ ngôi ba: đánh trúng, va vào, đạt mốc (hits 1M views). Góc thương hiệu: truyền thông, giải trí, bảng xếp hạng, analytics.
 
 ## hitt
 
@@ -3076,7 +3082,7 @@ percentile: 87
 ### telix
 
 percentile: 94
-meaning: Thân tàu; vỏ hạt
+meaning: Thân tàu, vỏ máy bay; vỏ hạt, vỏ trái cây và động từ bóc vỏ; Hull là thành phố cảng ở Anh (Kingston upon Hull). Hợp hàng hải, đóng tàu, nông sản; đọc "hân-lờ" chắc, nam tính, nhưng nghĩa hẹp.
 
 ## hulm
 

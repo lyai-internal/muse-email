@@ -9,6 +9,7 @@
 ### telix
 
 percentile: 95
+meaning: Không có nghĩa từ điển; đọc y-be. Đọc theo tiếng Việt thành "y bê" — gợi hình ảnh y tá/bác sĩ bê đỡ, chăm sóc, có thể khai thác cho dịch vụ y tế, chăm sóc người bệnh nếu định vị khéo.
 
 ## ybh
 
@@ -39,6 +40,7 @@ percentile: 62
 ### telix
 
 percentile: 95
+meaning: Tên nữ Yda trong tiếng Hà Lan/Đức (dạng ngắn của Ida); ngoài ra không có nghĩa từ điển. Đọc "i-đa" hoặc "y-đa", theo tiếng Việt gợi "ý đã" nếu thêm dấu; mềm, giống tên riêng, hợp thương hiệu cá nhân/mỹ phẩm.
 
 ## ydf
 
@@ -77,6 +79,7 @@ percentile: 63
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa từ điển; đọc y-ja. Đọc theo tiếng Việt thành "y da" — gợi da liễu, chăm sóc da, có thể khai thác cho mỹ phẩm/da liễu; ngoài ra âm tiết lạ, giống tên riêng nước ngoài.
 
 ## yjd
 
@@ -103,6 +106,7 @@ percentile: 63
 ### telix
 
 percentile: 96
+meaning: Tiếng Phần Lan "yle" nghĩa là chung, phổ quát; Yle là đài truyền hình quốc gia Phần Lan. Đọc "i-lê", mềm, giống tên thương hiệu Bắc Âu, người Việt dễ đọc thành "ý lê".
 
 ## ylj
 
@@ -113,6 +117,7 @@ percentile: 96
 ### telix
 
 percentile: 96
+meaning: Không có nghĩa sẵn; đọc "y-lô" hoặc "i-lô", tiếng Việt nghe như "y lô". Âm mở, trẻ trung, dễ nhớ, hợp thương hiệu thời trang/công nghệ cho giới trẻ.
 
 ## ynf
 
@@ -143,12 +148,14 @@ percentile: 70
 ### telix
 
 percentile: 95
+meaning: Không có nghĩa từ điển; đọc "y-pu", âm mềm và dễ thương như tên nhân vật. Ngắn, dễ nhớ, hợp thương hiệu trẻ em/thú cưng/ứng dụng thân thiện, nhưng không gợi nghĩa cụ thể.
 
 ## yqa
 
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa từ điển/viết tắt phổ biến; đọc "y-qua" hoặc từng chữ, chữ q không đi với u nên lạ mắt. Theo tiếng Việt gợi "ý qua" nếu thêm dấu; dễ nhớ vì lạ nhưng khó phát âm quốc tế.
 
 ## yqb
 
@@ -203,6 +210,7 @@ percentile: 70
 ### telix
 
 percentile: 96
+meaning: Không có nghĩa từ điển tiếng Anh, nhưng đọc theo tiếng Việt thành "y tế" — ngành y tế, sức khỏe, rất dễ nhớ và có sẵn ý nghĩa thương mại lớn. Đọc y-tê; cực hợp thương hiệu khám chữa bệnh, dược, chăm sóc sức khỏe tại Việt Nam.
 
 ## yva
 

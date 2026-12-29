@@ -61,6 +61,7 @@ percentile: 71
 ### telix
 
 percentile: 92
+meaning: Tiếng Tây Ban Nha "nace" là "được sinh ra" (nacer: nace un bebé = một em bé chào đời); NACE là hệ thống phân ngành kinh tế của EU. Đọc "na-xê"; nghĩa khởi sinh đẹp cho thương hiệu mẹ bé, khởi nghiệp, sáng tạo.
 
 ## nach
 
@@ -73,6 +74,7 @@ percentile: 71
 ### telix
 
 percentile: 92
+meaning: Tên riêng nam giới Thổ Nhĩ Kỳ "Naci"; đọc "na-ci". Âm tiết mở dễ nhớ, nhưng cách viết gần "Nazi" có thể gây liên tưởng tiêu cực khi nhìn nhanh, cần cân nhắc kỹ.
 
 ## nade
 
@@ -105,6 +107,7 @@ percentile: 85
 ### telix
 
 percentile: 90
+meaning: "Vùng, xứ" trong tiếng Tamil, như Tamil Nadu là bang ở Ấn Độ. Đọc "na-đu"; góc thương hiệu địa lý, du lịch, ẩm thực Ấn Độ.
 
 ## nadw
 
@@ -121,6 +124,7 @@ percentile: 79
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; Nafa là tên riêng ở Tây Phi, NAFA cũng là viết tắt một số hiệp hội ở Mỹ (ví dụ National Association for Fixed Annuities). Đọc na-pha; đọc theo tiếng Việt thành "na pha" hoặc "nà phá", âm tiết dễ đọc.
 
 ## naff
 
@@ -155,6 +159,7 @@ percentile: 85
 ### telix
 
 percentile: 90
+meaning: Tiếng Estonia "nagu": như, giống như, thế nào; Nagu cũng là địa danh ở Phần Lan. Đọc "na-gu", âm mở dễ nhớ, giống tên riêng; nghĩa chỉ rõ với người Estonia.
 
 ## nahd
 
@@ -163,6 +168,7 @@ percentile: 90
 ### telix
 
 percentile: 91
+meaning: Tiếng Đức "nahe": gần, cận kề; đọc "na-hê". Gợi sự gần gũi, địa phương, giao hàng gần với thị trường Đức; theo tiếng Việt đọc "na-he" không rõ nghĩa, âm cuối hơi thở.
 
 ## nahm
 
@@ -283,6 +289,7 @@ percentile: 84
 ### telix
 
 percentile: 92
+meaning: Gáy, phần sau cổ (nape of the neck). Đọc "nây-pờ", gần âm "nếp" tiếng Việt; hợp thời trang tóc, trang sức cổ, chăm sóc cơ thể.
 
 ## napf
 
@@ -291,6 +298,7 @@ percentile: 92
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa tiếng Anh; Napi (Ông Già) là nhân vật sáng thế trong thần thoại của người Blackfoot ở Bắc Mỹ. Đọc "na-pi", tiếng Việt nghe như "na pi"; dễ thương, hợp thương hiệu ẩm thực/trẻ em.
 
 ## napr
 
@@ -343,6 +351,7 @@ percentile: 80
 ### telix
 
 percentile: 93
+meaning: Danh từ giải phẫu "nare" là lỗ mũi (thường dùng số nhiều nares). Đọc gần "ne-rờ", theo tiếng Việt gần "na re"; nghĩa y khoa hẹp, ít giá trị thương hiệu đại chúng.
 
 ## narf
 
@@ -453,6 +462,7 @@ percentile: 85
 ### telix
 
 percentile: 91
+meaning: Tiếng Hindi "nayī" là "mới" (giống cái: nayi kitaab = cuốn sách mới). Đọc "na-yi", sáng và dễ nhớ; ý nghĩa "mới" rất hợp thương hiệu khởi nghiệp, sản phẩm mới, làm đẹp.
 
 ## nayj
 
@@ -926,6 +936,7 @@ percentile: 85
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa từ điển phổ biến, gợi gốc Latin "nec/nece" liên quan cái chết trong từ ghép học thuật. Đọc ne-ce hoặc nê-xê; đọc theo tiếng Việt thành "né xe" — tránh xe, gợi an toàn giao thông, hoặc "nê xê" không có nghĩa; cần tránh liên tưởng Latin tiêu cực.
 
 ## nedr
 
@@ -966,6 +977,7 @@ percentile: 80
 ### telix
 
 percentile: 91
+meaning: Tiếng Hindi "nahi/nehi" nghĩa là không, không phải; đọc "nê-hi". Âm tiết mở dễ nhớ nhưng nghĩa phủ định ở thị trường Hindi cần lưu ý; theo tiếng Việt gần "nê hi".
 
 ## nehm
 
@@ -1014,12 +1026,14 @@ percentile: 80
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa tiếng Anh hoàn chỉnh; đọc "nê-tê", theo tiếng Việt gần "nết" thêm e, gợi "net" (mạng internet) cộng chữ e. Cảm giác công nghệ nhẹ nhàng, dễ đọc với người Việt.
 
 ## neti
 
 ### telix
 
 percentile: 94
+meaning: Trong yoga Ấn Độ, "neti" là phép rửa mũi bằng nước muối, dụng cụ gọi là neti pot (bình rửa mũi). Đọc "nê-ti", gần âm "nét" tiếng Việt; hợp sức khỏe, chăm sóc mũi xoang, wellness.
 
 ## neud
 
@@ -1702,6 +1716,7 @@ percentile: 64
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa từ điển sẵn; đọc "ni-mê", gợi rút gọn của "anime" (hoạt hình Nhật) bỏ a. Hợp cộng đồng anime, giải trí trẻ; theo tiếng Việt gợi "ní-mê" không rõ, nhưng âm dễ đọc và dễ nhớ.
 
 ## nimm
 
@@ -1718,6 +1733,7 @@ percentile: 80
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; là tên riêng ở một số nước châu Á/châu Phi. Đọc "ni-mu", dễ thương như tên thú cưng/nhân vật; hợp thương hiệu trẻ em, thú cưng, ứng dụng.
 
 ## ninh
 
@@ -1770,6 +1786,7 @@ percentile: 88
 ### telix
 
 percentile: 92
+meaning: Tên riêng Ấn Độ phổ biến (Nitu/Neetu), gốc tiếng Hindi gợi "luôn luôn, vĩnh cửu" trong một số cách giải thích tên. Đọc "ni-tu", dễ thương và dễ nhớ; hợp tên riêng thương hiệu cá nhân, làm đẹp.
 
 ## nitz
 
@@ -2484,6 +2501,7 @@ percentile: 4
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa sẵn; đọc "nô-bê", gợi "noble" (cao quý) rút gọn hoặc cụm "no be". Cảm giác sang, cổ điển; người Việt đọc "nô bê" khá tự nhiên.
 
 ## nobl
 
@@ -2522,6 +2540,7 @@ percentile: 54
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa từ điển phổ biến; đọc "nô-gê", gần âm "nô" tiếng Việt (nô đùa). Âm tiết mở dễ đọc kiểu tên riêng nhưng không neo nghĩa.
 
 ## noie
 
@@ -2576,6 +2595,7 @@ percentile: 75
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa tiếng Anh phổ biến; NOSA là Hiệp hội An toàn Lao động Quốc gia Nam Phi (National Occupational Safety Association), cũng là tên riêng. Đọc "nô-sa", âm mở mềm mại, hợp thương hiệu mỹ phẩm/thực phẩm.
 
 ## nosi
 
@@ -2624,12 +2644,14 @@ percentile: 65
 ### telix
 
 percentile: 91
+meaning: Tiếng Ba Lan "nowe" nghĩa là mới (dạng trung tính/số nhiều của nowy). Đọc "nô-vê", gần âm "nô" tiếng Việt và gợi "novel/new"; nghĩa mới hay nhưng khó đọc đúng với người Việt.
 
 ## nowi
 
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa sẵn; đọc "nô-wi", gợi "now" (bây giờ) cộng chữ i, tiếng Việt nghe như "nô wi". Liên tưởng tức thì, thời gian thực; hợp thương hiệu công nghệ, giao nhanh.
 
 ## nowl
 
@@ -3608,12 +3630,14 @@ percentile: 73
 ### telix
 
 percentile: 90
+meaning: Tiếng Tây Ban Nha và Bồ Đào Nha "nuca": gáy, sau cổ; gốc Latin giải phẫu nucha cũng chỉ vùng gáy. Đọc "nu-ca", hợp chăm sóc cổ vai gáy, massage, gối ngủ; người Việt đọc "nu ca" dễ dàng.
 
 ## nuce
 
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; đọc "niu-xờ" hoặc "nu-xê", gần âm "nụ" tiếng Việt (nụ hoa). Âm mềm, gợi "nuance" (sắc thái) nhưng không phải từ thật.
 
 ## nuch
 
@@ -3626,6 +3650,7 @@ percentile: 90
 ### telix
 
 percentile: 90
+meaning: Trong tiếng Tây Ban Nha và Bồ Đào Nha: nút thắt; trong tiếng Ý: trần truồng, khỏa thân. Đọc "nu-đô"; nghĩa thắt nút hợp thủ công/dây thừng, nhưng nghĩa tiếng Ý nhạy cảm cần cảnh báo.
 
 ## nuds
 
@@ -3680,6 +3705,7 @@ percentile: 76
 ### telix
 
 percentile: 92
+meaning: Trong tiếng Tây Ban Nha và Bồ Đào Nha: vô hiệu, không có giá trị (pháp lý), bằng không. Đọc "nu-lô"; nghĩa "vô hiệu" là điểm trừ lớn cho thương hiệu.
 
 ## nuls
 
@@ -3740,6 +3766,7 @@ percentile: 82
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa từ điển phổ biến; giống tên riêng. Đọc nu-si; đọc theo tiếng Việt thành "nụ si" hoặc "nu si" — gợi nụ hoa, si tình, âm tiết mềm, hợp thương hiệu hoa, mỹ phẩm, lãng mạn.
 
 ## nusr
 

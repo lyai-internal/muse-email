@@ -575,7 +575,7 @@ percentile: 35
 ### telix
 
 percentile: 93
-meaning: Dầu (số nhiều)
+meaning: Danh từ số nhiều của "oil": các loại dầu, tinh dầu (essential oils); tranh sơn dầu; động từ ngôi 3: bôi dầu, tra dầu. Đọc "oi-xờ"; góc mỹ phẩm, spa, ẩm thực, hội họa đều khai thác được.
 
 ## oime
 
@@ -1258,7 +1258,7 @@ percentile: 40
 ### telix
 
 percentile: 98
-meaning: Đường miệng; nói miệng (oral)
+meaning: Thuộc về miệng (oral hygiene = vệ sinh răng miệng); nói miệng, thi nói (oral exam); cũng có sắc thái "oral sex" nên cần cân nhắc ngữ cảnh. Đọc "ô-rần"; hợp nha khoa, luyện nói, giáo dục ngôn ngữ, nhưng liên tưởng nhạy cảm là cảnh báo.
 
 ## oram
 

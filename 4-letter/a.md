@@ -1078,7 +1078,7 @@ percentile: 36
 ### telix
 
 percentile: 94
-meaning: Cái rìu bào (adze)
+meaning: Cái rìu bào, dụng cụ bào gỗ lưỡi vuông góc với cán, dùng trong mộc/truyền thống. Đọc "ét-xờ" gần như "ads" (quảng cáo); nghĩa nghề mộc hẹp nhưng âm gợi quảng cáo.
 
 ## adzw
 
@@ -1361,7 +1361,7 @@ percentile: 50
 ### telix
 
 percentile: 96
-meaning: Đã già; ủ lâu năm
+meaning: Đã già, cao tuổi (aged care = chăm sóc người cao tuổi); ủ lâu năm (aged cheese/wine = phô mai/rượu ủ lâu); ở độ tuổi (aged 30). Đọc "ây-jịt" khi là tính từ chỉ người già; hợp rượu, thực phẩm ủ, chăm sóc sức khỏe, đồ vintage.
 
 ## agee
 
@@ -1453,14 +1453,14 @@ percentile: 55
 ### telix
 
 percentile: 94
-meaning: Háo hức, nóng lòng
+meaning: Háo hức, nóng lòng chờ đợi (agog with excitement — háo hức tột độ). Đọc "ơ-gog"; góc thương hiệu giải trí, sự kiện, ra mắt sản phẩm.
 
 ## agon
 
 ### telix
 
 percentile: 94
-meaning: Cuộc thi đấu (Hy Lạp cổ)
+meaning: Trong Hy Lạp cổ: cuộc thi đấu, cuộc tranh tài (gốc của agony là đau đớn, antagonist là đối thủ); trong dược lý, agonist là chất chủ vận. Đọc a-gôn; đọc theo tiếng Việt gợi "a gôn" — golf, hợp thương hiệu thể thao, thi đấu, game đối kháng.
 
 ## agos
 
@@ -1900,7 +1900,7 @@ percentile: 34
 ### telix
 
 percentile: 94
-meaning: Bệnh AIDS; sự hỗ trợ
+meaning: Bệnh AIDS (hội chứng suy giảm miễn dịch mắc phải); aids cũng là dụng cụ hỗ trợ (hearing aids là máy trợ thính) và động từ giúp đỡ. Nghĩa bệnh chiếm ưu thế nên rất nhạy cảm, tránh làm thương hiệu thương mại dù dễ đọc; chỉ hợp tổ chức y tế/cộng đồng đúng ngữ cảnh.
 
 ## aiee
 
@@ -2568,7 +2568,7 @@ percentile: 38
 ### telix
 
 percentile: 94
-meaning: Tên riêng Albe
+meaning: Tên riêng Albe, gần với Alba (tiếng Latinh/Tây Ban Nha: bình minh, trắng); không phải từ điển phổ biến. Đọc "an-bê", mềm và sang, hợp thương hiệu làm đẹp, khách sạn, thời trang.
 
 ## albh
 

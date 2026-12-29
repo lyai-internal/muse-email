@@ -9,6 +9,7 @@
 ### telix
 
 percentile: 95
+meaning: Viết tắt BCU: Birmingham City University (Đại học Birmingham City, Anh). Đọc "bi-xi-iu"; góc giáo dục rõ nhưng nghĩa địa phương, không có âm tiếng Việt.
 
 ## bdf
 
@@ -85,6 +86,7 @@ percentile: 66
 ### telix
 
 percentile: 98
+meaning: Tiếng Hà Lan "bij" nghĩa là ở cạnh, tại, bên (bij mij = chỗ tôi) và cũng là con ong; tiếng Hindi "bīj" là hạt giống. Đọc "bít/bij", ngắn gọn; góc ong/mật ong hoặc hạt giống đều dễ làm thương hiệu nông nghiệp, thực phẩm.
 
 ## bja
 
@@ -171,12 +173,14 @@ percentile: 61
 ### telix
 
 percentile: 95
+meaning: Bisphenol A, hóa chất dùng trong nhựa và lớp lót lon, bị lo ngại về an toàn sức khỏe (nhãn "BPA-free" = không chứa BPA). Đọc từng chữ cái; hợp ngành nhựa/thực phẩm nhưng mang liên tưởng độc hại.
 
 ## bqa
 
 ### telix
 
 percentile: 94
+meaning: Tổ hợp chữ cái đọc "bi-kiu-ây"; gợi QA (quality assurance, đảm bảo chất lượng) thêm chữ b phía trước. Không có nghĩa sẵn, hợp làm mã nội bộ hơn thương hiệu.
 
 ## bqb
 
@@ -185,6 +189,7 @@ percentile: 94
 ### telix
 
 percentile: 94
+meaning: Viết tắt BQE: Brooklyn-Queens Expressway, xa lộ ở New York. Đọc "bi-kiu-i"; nghĩa địa danh hẹp, khó khai thác ngoài Mỹ.
 
 ## bql
 
@@ -215,6 +220,7 @@ percentile: 44
 ### telix
 
 percentile: 96
+meaning: BSE là viết tắt của Bombay Stock Exchange (Sở giao dịch chứng khoán Bombay, Ấn Độ) và bovine spongiform encephalopathy (bệnh bò điên). Đọc "bi-ét-i"; góc tài chính tốt nhưng liên tưởng bệnh bò điên là cảnh báo tiêu cực rõ rệt.
 
 ## bsf
 
@@ -239,6 +245,7 @@ percentile: 61
 ### telix
 
 percentile: 96
+meaning: Tổ hợp chữ cái, đọc "bi-ti-ai"; không có viết tắt phổ biến duy nhất được công nhận rộng rãi. Cảm giác kỹ thuật, doanh nghiệp, nhưng không tự gợi ngành nghề nào.
 
 ## btk
 
@@ -283,6 +290,7 @@ percentile: 50
 ### telix
 
 percentile: 95
+meaning: Không có nghĩa từ điển; tổ hợp âm tiết lạ, đọc by-i hoặc bi-y. Đọc theo tiếng Việt gần "bị y" không có nghĩa, khó đọc và khó nhớ; giá trị chủ yếu ở độ ngắn.
 
 ## byj
 

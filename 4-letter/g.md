@@ -185,6 +185,7 @@ percentile: 75
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa tiếng Anh phổ biến; Gane là họ/tên riêng. Đọc "gêin" gần "gain" (lợi ích, đạt được) hoặc "ga-nê" theo tiếng Việt; liên tưởng tăng trưởng là điểm cộng.
 
 ## ganh
 
@@ -233,7 +234,7 @@ percentile: 89
 ### telix
 
 percentile: 97
-meaning: Khoảng trống, kẽ hở
+meaning: Khoảng trống, kẽ hở, lỗ hổng (knowledge gaps là lỗ hổng kiến thức; gap year là năm nghỉ giữa chặng học); động từ: há ra, mở rộng khoảng cách. Hợp thương hiệu giáo dục, tư vấn lấp lỗ hổng thị trường; lưu ý gần thương hiệu thời trang GAP.
 
 ## gard
 
@@ -302,6 +303,7 @@ percentile: 70
 ### telix
 
 percentile: 92
+meaning: Trong tiếng Sanskrit/Hindi, "gati" nghĩa là chuyển động, tốc độ, tiến triển, hành trình. Đọc ga-ti; đọc theo tiếng Việt thành "gà ti" không có nghĩa, nhưng nghĩa gốc hợp thương hiệu vận chuyển, logistics, tốc độ ở thị trường Ấn Độ/quốc tế.
 
 ## gats
 
@@ -340,7 +342,7 @@ percentile: 67
 ### telix
 
 percentile: 98
-meaning: Đã cho
+meaning: Quá khứ của "give": đã cho, đã tặng, đã đưa; cụm "gave up" là bỏ cuộc, "gave in" là nhượng bộ. Đọc "gây-vờ"; nghĩa cho đi đẹp, hợp thương hiệu quà tặng/thiện nguyện.
 
 ## gawd
 
@@ -639,12 +641,14 @@ percentile: 71
 ### telix
 
 percentile: 92
+meaning: Tên nữ Gesa trong tiếng Đức; đọc "ghê-sa" hoặc "jê-sa". Mềm, giống tên riêng châu Âu, hợp mỹ phẩm/thời trang; không có nghĩa từ điển, người Việt dễ đọc thành "ghe-sa".
 
 ## gese
 
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa từ điển phổ biến; là họ/tên riêng ở Đức. Đọc "gê-sê", mềm nhưng hơi khó viết lại; cảm giác tên riêng châu Âu, không gợi nghĩa với người Việt.
 
 ## gesi
 
@@ -661,6 +665,7 @@ percentile: 89
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa sẵn; đọc "gét-ti", gợi "get" (lấy, nhận) thêm i và họ Getty của tập đoàn dầu khí, bảo tàng, ảnh stock. Theo tiếng Việt gần "ghét ti" là liên tưởng hơi xấu, cần cân nhắc.
 
 ## gets
 
@@ -1605,6 +1610,7 @@ percentile: 58
 ### telix
 
 percentile: 92
+meaning: Tiếng Hindi/Urdu "gora" nghĩa là da trắng, người da trắng; tiếng Ba Lan "góra" (viết không dấu gora) nghĩa là núi. Đọc "gô-ra", gần "gô ra" tiếng Việt; nghĩa da trắng nhạy cảm về sắc tộc, cần cân nhắc.
 
 ## gorg
 
@@ -1735,7 +1741,7 @@ percentile: 67
 ### telix
 
 percentile: 96
-meaning: Cỏ/béo (tiếng Pháp, foie gras)
+meaning: Tiếng Pháp "gras": béo, nhiều mỡ, như foie gras (gan ngỗng béo); Mardi Gras là lễ hội hóa trang lớn. Đọc gần "gra", góc ẩm thực Pháp cao cấp và lễ hội, nhưng người Việt dễ đọc thành "gà" nếu không biết tiếng Pháp.
 
 ## grat
 
@@ -1782,7 +1788,7 @@ percentile: 73
 ### telix
 
 percentile: 94
-meaning: Đã lớn lên/tăng trưởng
+meaning: Quá khứ của "grow": đã lớn lên, đã tăng trưởng (revenue grew); đã trồng; trở nên (grew tired là dần mệt). Đọc gru; hợp thương hiệu tăng trưởng, startup, nông nghiệp, giáo dục phát triển bản thân.
 
 ## grez
 

@@ -17,6 +17,7 @@ percentile: 51
 ### telix
 
 percentile: 94
+meaning: Từng là JDA Software (công ty phần mềm chuỗi cung ứng Mỹ, nay là Blue Yonder); ngoài ra là viết tắt tổ chức tùy ngữ cảnh. Đọc từng chữ "jây-đi-ây", gợi phần mềm doanh nghiệp, logistics; không đọc thành từ.
 
 ## jgn
 

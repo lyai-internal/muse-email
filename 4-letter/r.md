@@ -51,6 +51,7 @@ percentile: 52
 ### telix
 
 percentile: 93
+meaning: Tiếng Đức "Rabe" nghĩa là con quạ; cũng là họ người Đức. Đọc "ra-bê", theo tiếng Việt "ra bê"; hình ảnh quạ gợi bí ẩn, thông minh, hơi u ám.
 
 ## rabh
 
@@ -67,7 +68,7 @@ percentile: 93
 ### telix
 
 percentile: 96
-meaning: Giá, kệ; tủ rack máy chủ
+meaning: Giá, kệ để đồ; tủ rack máy chủ; giá treo quần áo; sườn thịt nguyên tảng (rack of lamb); động từ "rack up" là tích lũy, ghi điểm; nghĩa cổ là dụng cụ tra tấn. Đọc "rắc", mạnh cho nội thất, máy chủ, thể thao; nghĩa tra tấn là liên tưởng phụ tiêu cực.
 
 ## racy
 
@@ -126,6 +127,7 @@ percentile: 46
 ### telix
 
 percentile: 91
+meaning: Trong tiếng Hindi/Urdu, "rahe/raah" liên quan đường đi, con đường, lối đi. Đọc ra-he; đọc theo tiếng Việt thành "ra hè" — ra vỉa hè, gợi ẩm thực đường phố, cà phê vỉa hè, rất gần gũi với người Việt.
 
 ## rahh
 
@@ -148,6 +150,7 @@ percentile: 77
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển rõ; gợi gốc Phần Lan "raho-" liên quan tiền/tài chính (rahoittaa là tài trợ). Đọc "ra-hô", âm mở dễ đọc, giống tên riêng; nghĩa tài chính chỉ rõ với người Phần Lan.
 
 ## rahr
 
@@ -262,6 +265,7 @@ percentile: 64
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa từ điển phổ biến; Ralo là nghệ danh rapper Mỹ và tên riêng. Đọc ra-lô; đọc theo tiếng Việt thành "ra lô" — gợi ra lô hàng, xuất lô, hợp thương hiệu logistics, bán sỉ nếu khai thác khéo; âm tiết dễ đọc, giống tên thương hiệu.
 
 ## ralu
 
@@ -274,6 +278,7 @@ percentile: 94
 ### telix
 
 percentile: 93
+meaning: Tiếng Pháp "rame" là mái chèo, cũng là đoàn tàu (rame de métro); tiếng Ý "rame" là đồng (kim loại). Đọc "ram", gần âm "rạm" tiếng Việt (cua rạm); nghĩa kim loại/giao thông khá thú vị.
 
 ## ramr
 
@@ -334,6 +339,7 @@ percentile: 59
 ### telix
 
 percentile: 94
+meaning: Tiếng Tây Ban Nha/Bồ Đào Nha/Ý: hiếm, lạ, kỳ quặc (rare). Đọc "ra-rô", hai âm tiết mở dễ nhớ, gợi hàng hiếm, sưu tầm, phiên bản giới hạn; theo tiếng Việt không thành từ nhưng đọc rất thuận.
 
 ## rarr
 
@@ -714,6 +720,7 @@ percentile: 85
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa sẵn; gợi rút gọn của receive (nhận) hoặc receipt (biên nhận) nhưng không phải viết tắt chuẩn. Đọc "ri-xê", tiếng Việt gần "rê xe"; giống tên riêng, liên tưởng tiếp nhận/giao nhận.
 
 ## rech
 
@@ -740,6 +747,7 @@ percentile: 80
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; đọc "ri-đu" gợi "reduce" (giảm, rút gọn) nhưng không phải từ thật, tiếng Việt gần "rê đu". Liên tưởng tối giản, giảm thiểu, tái chế; hợp thương hiệu bền vững.
 
 ## reem
 
@@ -764,6 +772,7 @@ percentile: 64
 ### telix
 
 percentile: 91
+meaning: Gốc Hebrew "refa" nghĩa là chữa lành (Raphael = Chúa chữa lành); cũng là tên riêng. Đọc "rê-pha"; hợp y tế, trị liệu, chăm sóc sức khỏe, spa, với cảm giác dịu và tin cậy.
 
 ## refs
 
@@ -780,6 +789,7 @@ percentile: 83
 ### telix
 
 percentile: 93
+meaning: Tiếng lóng Úc/New Zealand: đăng ký xe, biển số xe (rego plate là biển đăng ký xe). Đọc re-gô; đọc theo tiếng Việt thành "rê gô" không có nghĩa, hợp thương hiệu ô tô, đăng kiểm, bảo hiểm xe ở thị trường Úc/NZ.
 
 ## regs
 
@@ -840,12 +850,14 @@ percentile: 85
 ### telix
 
 percentile: 94
+meaning: Tiếng Tây Ban Nha "relé" là rơ-le điện (tiếng Việt "rơ le" mượn từ tiếng Pháp relais); cũng gợi "relay" là tiếp sức/chuyển tiếp. Đọc "rê-lê"; hợp điện tử, tự động hóa, truyền tải, thể thao tiếp sức.
 
 ## reli
 
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa sẵn; đọc "re-li", gợi "rely/reliable" (tin cậy) và "religion" (tôn giáo). Âm tiết mở dễ nhớ, hợp thương hiệu dịch vụ cần niềm tin, nhưng dễ bị hiểu là viết tắt dở dang.
 
 ## rels
 
@@ -896,6 +908,7 @@ percentile: 85
 ### telix
 
 percentile: 94
+meaning: Tiếng lóng bất động sản ở Úc/Anh: "resi" là residential, nhà ở dân dụng, phân biệt với thương mại; cũng là tên riêng. Đọc "rê-si", mềm, hợp bất động sản/nhà ở.
 
 ## reso
 
@@ -1270,12 +1283,14 @@ percentile: 84
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa phổ biến; đọc "ri-fa", gợi "riff" (đoạn nhạc lặp trong rock/jazz) thêm a cho mềm. Cảm giác âm nhạc, trẻ; người Việt đọc gần "ri pha".
 
 ## rife
 
 ### telix
 
 percentile: 91
+meaning: Phổ biến, tràn lan, đầy rẫy (rife with corruption: đầy tham nhũng); nghĩa cổ là chín muồi. Đọc "rai-phờ"; sắc thái thường tiêu cực nên yếu về thương hiệu.
 
 ## rifm
 
@@ -1288,6 +1303,7 @@ percentile: 91
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa từ điển rõ; là họ Rige ở một số nước, đọc gợi "ri-gi" hoặc rút gọn của "ridge" (sống núi, gờ). Theo tiếng Việt đọc "ri-ghe" hơi cứng; cảm giác kỹ thuật, ít gợi cảm xúc thương hiệu.
 
 ## rigg
 
@@ -1356,6 +1372,7 @@ percentile: 80
 ### telix
 
 percentile: 94
+meaning: Chọc giận, kích động làm ai nổi nóng; làm đục nước. Đọc "rai-ồ"; cá tính mạnh, hợp thương hiệu thể thao/giải trí nhưng nghĩa gây khó chịu là điểm trừ.
 
 ## rims
 
@@ -1376,6 +1393,7 @@ percentile: 80
 ### telix
 
 percentile: 93
+meaning: Tiếng Latinh "ripa" là bờ sông/bờ biển; tiếng Ý là bờ dốc; cũng là họ riêng (Kelly Ripa). Đọc "ri-pa", mềm và sang; hợp khách sạn, bất động sản ven sông/biển, du lịch.
 
 ## ripp
 
@@ -1408,12 +1426,14 @@ percentile: 52
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa sẵn; đọc "ri-yê", tiếng Việt nghe như "ri yê". Âm lạ, giống tên riêng; khó đoán cách đọc từ mặt chữ.
 
 ## riyi
 
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển phổ biến; tổ hợp âm tiết đọc ri-yi. Đọc theo tiếng Việt thành "ri y" không có nghĩa, khó đọc và khó nhớ; giá trị chủ yếu ở độ ngắn và tính duy nhất.
 
 ## rjaa
 
@@ -1738,6 +1758,7 @@ percentile: 79
 ### telix
 
 percentile: 91
+meaning: Tiếng Māori (New Zealand) "rohe": vùng, lãnh thổ, khu vực của một bộ tộc. Đọc "rô-hê", gợi địa phương, du lịch, bản sắc bản địa; cần tôn trọng văn hóa Māori khi dùng thương mại.
 
 ## rohm
 
@@ -1812,6 +1833,7 @@ percentile: 64
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha "ropa" nghĩa là quần áo, trang phục. Đọc "rô-pa", rõ ràng cho thời trang thị trường Tây Ban Nha/Latinh; người Việt đọc gần "rô pa", dễ nhớ.
 
 ## rork
 
@@ -1836,6 +1858,7 @@ percentile: 88
 ### telix
 
 percentile: 93
+meaning: Tiếng Phần Lan "rotu" nghĩa là giống, nòi, chủng loại (koirarotu: giống chó). Đọc "rô-tu", gần âm "rổ" tiếng Việt; hợp thú cưng/giống cây trồng nếu khai thác nghĩa giống loài.
 
 ## roty
 
@@ -1888,7 +1911,7 @@ percentile: 77
 ### telix
 
 percentile: 96
-meaning: Hàng, dãy (số nhiều)
+meaning: Danh từ số nhiều của "row": hàng, dãy (rows of seats); động từ ngôi 3: chèo thuyền (rows a boat); "row" đọc khác còn nghĩa cãi vã trong tiếng Anh Anh. Đọc "râu-xờ", gần âm "râu/rô" tiếng Việt.
 
 ## roxa
 
@@ -2185,6 +2208,7 @@ percentile: 82
 ### telix
 
 percentile: 90
+meaning: Trong tiếng Ba Lan, "ruda" là quặng (ruda żelaza là quặng sắt) và chỉ phụ nữ tóc đỏ; trong tiếng Tây Ban Nha, "ruda" là cây cửu lý hương, cũng là dạng giống cái của thô lỗ. Đọc ru-đa; đọc theo tiếng Việt thành "rủ đa" hoặc "ru đa", hợp thương hiệu khai khoáng, thảo dược tùy thị trường; lưu ý nghĩa thô lỗ trong tiếng Tây Ban Nha.
 
 ## rudd
 
@@ -2231,6 +2255,7 @@ percentile: 87
 ### telix
 
 percentile: 90
+meaning: Tiếng Đan Mạch "ruge": ấp trứng, ngồi ủ; gần tiếng Đức "Rüge" là khiển trách. Đọc "ru-ghê" hoặc "ru-gi", nghĩa ấp trứng gợi nuôi dưỡng nhưng ít người biết; thương hiệu quốc tế mờ.
 
 ## rugg
 
@@ -2245,7 +2270,7 @@ percentile: 47
 ### telix
 
 percentile: 97
-meaning: Thảm (số nhiều)
+meaning: Thảm trải sàn (số nhiều của rug); tiếng lóng: chăn, tóc giả; "rug pull" là chiêu lừa đảo rút thanh khoản trong crypto. Hợp thương hiệu nội thất, trang trí nhà; cần tránh liên tưởng rug pull nếu làm tài chính/crypto.
 
 ## ruhe
 
@@ -2282,6 +2307,7 @@ percentile: 71
 ### telix
 
 percentile: 93
+meaning: Tên riêng nữ trong tiếng Ả Rập (Rula). Đọc "ru-la", tiếng Việt nghe như "ru la"; âm mềm, dễ nhớ, hợp thương hiệu làm đẹp, thời trang.
 
 ## rulz
 
@@ -2346,6 +2372,7 @@ percentile: 77
 ### telix
 
 percentile: 93
+meaning: Trong tiếng Tây Ban Nha, "ruso" nghĩa là người Nga, thuộc về Nga; tiếng Bồ Đào Nha viết "russo". Đọc ru-sô; đọc theo tiếng Việt thành "rủ số" hoặc "ru sô", âm tiết dễ đọc, hợp thương hiệu mang màu sắc Nga/Đông Âu.
 
 ## rusy
 

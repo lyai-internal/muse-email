@@ -181,6 +181,7 @@ percentile: 61
 ### telix
 
 percentile: 90
+meaning: Tiếng Samoa "fale" nghĩa là nhà, nhà truyền thống Samoa; tiếng Bồ Đào Nha "fale" là hãy nói. Đọc "pha-lê", gần âm "phà" tiếng Việt; hợp lưu trú/kiến trúc nếu dùng nghĩa nhà.
 
 ## falh
 
@@ -237,6 +238,7 @@ percentile: 53
 ### telix
 
 percentile: 90
+meaning: Thành phố Fano ở Ý; mặt phẳng Fano trong toán học; cộng hưởng Fano trong vật lý. Đọc "pha-nô", tiếng Việt nghe như "pha nô"; góc thương hiệu khoa học, giáo dục, du lịch Ý.
 
 ## fanu
 
@@ -273,7 +275,7 @@ percentile: 70
 ### telix
 
 percentile: 98
-meaning: Giá vé, cước phí
+meaning: Giá vé, cước phí (train fare); đồ ăn, thực đơn (traditional fare); động từ: diễn biến, xoay xở thế nào (how did you fare?), fare well là thành công/tạm biệt. Rất hợp du lịch, vận tải, đặt vé, ẩm thực; từ thật, dễ đọc, giá trị thương mại cao.
 
 ## farf
 
@@ -320,6 +322,7 @@ percentile: 76
 ### telix
 
 percentile: 90
+meaning: Faso là thành tố trong Burkina Faso, quốc gia Tây Phi ("faso" trong tiếng Bambara nghĩa là quê hương, tổ quốc). Đọc pha-sô; đọc theo tiếng Việt thành "pha sô" — gợi pha chế, xô chậu, hợp thương hiệu đồ uống nếu khai thác khéo; liên tưởng địa lý châu Phi rõ.
 
 ## fasq
 
@@ -616,7 +619,7 @@ percentile: 70
 ### telix
 
 percentile: 98
-meaning: Đã cảm thấy; nỉ
+meaning: Quá khứ của "feel": đã cảm thấy, đã sờ/chạm; danh từ là vải nỉ/dạ (felt hat = mũ nỉ, felt-tip pen = bút dạ). Đọc "phelt"; góc thương hiệu thủ công, văn phòng phẩm, thời trang ấm áp, hoặc ứng dụng cảm xúc.
 
 ## felu
 
@@ -685,12 +688,14 @@ percentile: 60
 ### telix
 
 percentile: 90
+meaning: Phô mai feta nổi tiếng của Hy Lạp, làm từ sữa cừu/dê, vị mặn chua; đọc "phê-ta". Rất gợi ẩm thực Địa Trung Hải, nhà hàng, thực phẩm; nghĩa hẹp nhưng nhận diện toàn cầu cao.
 
 ## fete
 
 ### telix
 
 percentile: 90
+meaning: Tiếng Anh/Pháp "fête/fete" là lễ hội, hội chợ làng (village fete); động từ: tổ chức tiệc mừng ai đó. Đọc "phết/fê-tê"; hợp sự kiện, tiệc tùng, du lịch, ẩm thực, cảm giác vui tươi.
 
 ## feti
 
@@ -1009,13 +1014,14 @@ percentile: 87
 ### telix
 
 percentile: 90
+meaning: Biến thể lóng của "fight": đánh nhau, trận đấu; đọc như "fait". Gợi đối kháng, thể thao võ thuật, game; sắc thái bạo lực cần cân nhắc ngoài các lĩnh vực đó.
 
 ## fits
 
 ### telix
 
 percentile: 98
-meaning: Vừa vặn; cơn co giật
+meaning: Động từ ngôi ba của "fit": vừa vặn, khớp (fits well); danh từ số nhiều: cơn co giật, cơn bùng phát cảm xúc (fits of rage). Gợi sự vừa khít, chuẩn size, hợp thời trang, giày dép, tùy chỉnh sản phẩm; nghĩa co giật là mặt tiêu cực cần lưu ý.
 
 ## fiuh
 
@@ -1782,6 +1788,7 @@ percentile: 87
 ### telix
 
 percentile: 90
+meaning: Tiền tố "fono-" nghĩa là âm thanh (như phonology); tiếng Samoa "fono" là hội đồng, cuộc họp làng. Đọc "phô-nô", gợi "phone" và gần âm "phố" tiếng Việt; hợp âm thanh/truyền thông.
 
 ## fonz
 
@@ -1830,25 +1837,28 @@ percentile: 83
 ### telix
 
 percentile: 90
+meaning: Trong tiếng Tây Ban Nha: hố, rãnh, mộ (fosa séptica — bể tự hoại). Đọc "phô-sa"; nghĩa hố/mộ/bể phốt đều tiêu cực cho thương hiệu.
 
 ## foso
 
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; Foso là tên địa danh ở Ghana. Đọc phô-sô; đọc theo tiếng Việt thành "phố số" — phố và số nhà, rất gợi địa chỉ, bất động sản, giao hàng, bản đồ tại Việt Nam.
 
 ## foti
 
 ### telix
 
 percentile: 90
+meaning: Gợi gốc Hy Lạp liên quan ánh sáng (phos/foti) và là họ ở Ý/Hy Lạp; đọc "phô-ti", gần "photo" rút gọn. Hợp nhiếp ảnh, ánh sáng, công nghệ hình ảnh; âm tiết mở dễ đọc.
 
 ## foul
 
 ### telix
 
 percentile: 94
-meaning: Phạm lỗi; hôi, bẩn
+meaning: Phạm lỗi trong thể thao; hôi, bẩn, ô uế; xấu xa; tắc nghẽn (foul pipe — ống tắc); thời tiết xấu; động từ: làm bẩn, phạm lỗi. Nghĩa tiêu cực chiếm đa số, không hợp thương hiệu tích cực.
 
 ## foun
 

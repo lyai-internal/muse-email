@@ -5,6 +5,7 @@
 ### telix
 
 percentile: 95
+meaning: Viết tắt PBA: Philippine Basketball Association (giải bóng rổ chuyên nghiệp Philippines), cũng là Professional Bowlers Association (bowling Mỹ). Đọc "pi-bi-ây"; góc thể thao rõ.
 
 ## pbj
 
@@ -49,6 +50,7 @@ percentile: 42
 ### telix
 
 percentile: 95
+meaning: Sáng kiến tài chính tư nhân (PFI, Private Finance Initiative) ở Anh: tư nhân đầu tư xây hạ tầng công. Đọc từng chữ cái; góc thương hiệu tài chính, hạ tầng, tư vấn đầu tư.
 
 ## pft
 
@@ -61,7 +63,7 @@ percentile: 62
 ### telix
 
 percentile: 99
-meaning: Tiếng Việt: phú/phụ/phù (không dấu); họ Phú
+meaning: Tiếng Việt không dấu: phú (giàu, phú quý, Phú Quốc/Phú Yên), phụ (giúp đỡ, phụ thuộc, phụ nữ), phù (sưng phù, bùa phù), phủ (bao phủ, phủ định), phu (người lao động, phu phen); cũng là họ Phú. Góc thương hiệu mạnh nhất là "phú" — giàu sang, thịnh vượng.
 
 ## pjs
 

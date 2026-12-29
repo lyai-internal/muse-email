@@ -201,7 +201,7 @@ percentile: 47
 ### telix
 
 percentile: 97
-meaning: Tinh bột (carb); bộ chế hoà khí
+meaning: Viết tắt của carbohydrate (tinh bột/chất bột đường; low-carb = ít tinh bột) và carburetor (bộ chế hòa khí). Đọc "cáp"; hợp dinh dưỡng, ăn kiêng, thực phẩm, hoặc phụ tùng xe theo nghĩa còn lại.
 
 ## carj
 
@@ -430,6 +430,7 @@ percentile: 58
 ### telix
 
 percentile: 91
+meaning: Tiền tố khoa học "ceno-" nghĩa là mới hoặc chung, như Cenozoic (đại Tân sinh). Đọc "si-nô" hoặc "sê-nô", cảm giác khoa học, địa chất, bảo tàng; người Việt gần âm "sê nô".
 
 ## ceos
 
@@ -468,18 +469,21 @@ percentile: 70
 ### telix
 
 percentile: 91
+meaning: Tên riêng xứ Wales Ceri; tiếng Malay "ceri" là anh đào (mượn từ cherry). Đọc "xê-ri", gần "xe" tiếng Việt; cảm giác tên người mềm, hợp mỹ phẩm/trái cây.
 
 ## cese
 
 ### telix
 
 percentile: 91
+meaning: Trong tiếng Tây Ban Nha: sự ngừng, chấm dứt (cese al fuego — ngừng bắn). Đọc "xê-xê"; nghĩa "dừng lại" không thuận cho thương hiệu tăng trưởng.
 
 ## ceso
 
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển phổ biến, gợi gốc tiếng Tây Ban Nha "ceso/cesar" liên quan ngừng, chấm dứt. Đọc ce-sô hoặc xê-sô; đọc theo tiếng Việt thành "xế số" — gợi xe số, số xe, có thể khai thác cho ô tô/xe máy; ngoài ra giống tên riêng.
 
 ## cess
 
@@ -496,6 +500,7 @@ percentile: 64
 ### telix
 
 percentile: 92
+meaning: Giao tiếp với trí tuệ ngoài Trái Đất (CETI, Communication with Extraterrestrial Intelligence), tiền thân của chương trình SETI. Đọc "xê-ti"; góc thương hiệu khoa học, vũ trụ, công nghệ.
 
 ## ceus
 
@@ -1222,7 +1227,7 @@ percentile: 89
 ### telix
 
 percentile: 97
-meaning: Dây, cáp
+meaning: Dây thừng, dây cáp điện; tủy sống (spinal cord); đơn vị đo củi gỗ; rút gọn của corduroy (vải nhung tăm). Đọc "co-đờ", góc khai thác: cáp sạc, âm thanh, thời trang vải, y tế thần kinh.
 
 ## corf
 
@@ -1245,6 +1250,7 @@ percentile: 79
 ### telix
 
 percentile: 92
+meaning: Tiếng Pháp "côte" là bờ biển, sườn đồi, cũng là mức giá/điểm số; tiếng Anh "cote" là chuồng/lán nhỏ (dovecote là chuồng chim bồ câu). Đọc côt; đọc theo tiếng Việt thành "cốt" — cốt lõi, cốt cách, rất mạnh cho thương hiệu Việt nhấn vào giá trị cốt lõi.
 
 ## cots
 
@@ -1425,7 +1431,7 @@ percentile: 41
 ### telix
 
 percentile: 97
-meaning: Cây trồng, vụ mùa; cắt xén ảnh
+meaning: Cây trồng, vụ mùa, sản lượng thu hoạch; cắt xén ảnh/video (crop a photo); cắt ngắn tóc; áo crop top ngắn. Đọc "c-róp", gần âm "cọp" tiếng Việt; góc nông nghiệp, nhiếp ảnh, thời trang đều rõ.
 
 ## cros
 
@@ -1694,7 +1700,7 @@ percentile: 86
 ### telix
 
 percentile: 98
-meaning: Cắt; vết cắt; cắt giảm
+meaning: Danh từ/động từ số nhiều của "cut": vết cắt, nhát cắt; cắt giảm chi phí/nhân sự (budget cuts); phần cắt dựng phim; miếng thịt pha lọc (cuts of meat); kiểu tóc cắt. Hợp thương hiệu barber/tóc, dựng phim, tài chính tiết kiệm; lưu ý nghĩa cắt giảm có thể gợi tiêu cực.
 
 ## cutz
 

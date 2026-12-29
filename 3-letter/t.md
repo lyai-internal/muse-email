@@ -5,6 +5,7 @@
 ### telix
 
 percentile: 96
+meaning: Viết tắt TBE: tick-borne encephalitis (viêm não do ve) trong y tế, cũng là đệm Tris-borate-EDTA trong sinh học phân tử. Đọc "ti-bi-i"; nghĩa chuyên ngành, không có âm tiếng Việt.
 
 ## tbl
 
@@ -127,6 +128,7 @@ percentile: 74
 ### telix
 
 percentile: 97
+meaning: Không có nghĩa độc lập; là đuôi "-tle" như trong little, bottle. Đọc "tồ", người Việt dễ đọc "tờ-lê"; khó đứng một mình thành thương hiệu, chỉ ngắn.
 
 ## tlh
 
@@ -151,6 +153,7 @@ percentile: 52
 ### telix
 
 percentile: 97
+meaning: Giáo dục xuyên quốc gia (TNE, Transnational Education) trong lĩnh vực giáo dục đại học; ngoài ra không có nghĩa phổ biến. Đọc từng chữ cái, khô, hợp tổ chức giáo dục quốc tế.
 
 ## tnm
 
@@ -251,6 +254,7 @@ percentile: 48
 ### telix
 
 percentile: 95
+meaning: Không có nghĩa sẵn; đọc gần "tsa", theo tiếng Việt gần "ta" kèm âm z lạ. Cụm tz hiếm tạo cảm giác ngoại lai, khó phát âm với người Việt.
 
 ## tzn
 

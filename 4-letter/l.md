@@ -89,6 +89,7 @@ percentile: 71
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa tiếng Anh; Ladi là tên riêng. Đọc "la-đi", tiếng Việt nghe như "la đi", gần âm "lady" (quý cô) nên gợi thương hiệu nữ giới, làm đẹp.
 
 ## ladj
 
@@ -127,6 +128,7 @@ percentile: 71
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển; đọc "la-phê", gần âm "café" và "life" viết lệch. Cảm giác nhẹ, vui, có thể chơi chữ cà phê/lối sống, nhưng dễ bị xem là viết sai chính tả.
 
 ## lafi
 
@@ -159,12 +161,14 @@ percentile: 87
 ### telix
 
 percentile: 92
+meaning: Trong tiếng Thụy Điển, "laga" là sửa chữa, cũng là nấu ăn; trong tiếng Indonesia, "laga" là trận đấu, phong cách thi đấu. Đọc la-ga; đọc theo tiếng Việt thành "la ga" hoặc "là gà", âm tiết dễ đọc, hợp thương hiệu sửa chữa, ẩm thực, thể thao tùy thị trường.
 
 ## lage
 
 ### telix
 
 percentile: 92
+meaning: Tiếng Đức "Lage": tình hình, vị trí, lớp, thế nằm; đọc "la-ghê" theo Đức hoặc "lây-jờ" theo Anh. Gợi bất động sản/vị trí với thị trường Đức; quốc tế thì nghĩa mờ, dễ đọc sai.
 
 ## lagh
 
@@ -181,6 +185,7 @@ percentile: 85
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; đọc "la-ha", chứa tiếng cười "ha" và âm "la" ngân nga. Cảm giác vui vẻ, âm nhạc, giải trí; theo tiếng Việt là "la ha" rất tự nhiên.
 
 ## lahb
 
@@ -195,6 +200,7 @@ percentile: 71
 ### telix
 
 percentile: 90
+meaning: Tiếng Estonia "lahe" nghĩa là vịnh, trong khẩu ngữ cũng là hay, tuyệt (cool). Đọc "la-hê", gần cụm "lá hẹ" tiếng Việt (hẹ là rau gia vị); hợp du lịch biển/ẩm thực.
 
 ## lahl
 
@@ -243,7 +249,7 @@ percentile: 40
 ### telix
 
 percentile: 96
-meaning: Đã đặt/để xuống
+meaning: Quá khứ của "lay": đã đặt/để xuống, trải ra, bố trí kế hoạch (laid plans), đẻ trứng; tiếng lóng "get laid" chỉ quan hệ tình dục, cần tránh. Góc thương hiệu sàn nhà, nội thất, thi công.
 
 ## laie
 
@@ -478,6 +484,7 @@ percentile: 63
 ### telix
 
 percentile: 93
+meaning: Động từ chuyên ngành vật lý: phát ra tia laser, hoạt động như laser (the material lases). Đọc gần "lâyz", gợi công nghệ laser, thẩm mỹ, y tế, trình chiếu; người thường dễ đọc nhầm thành "la-se".
 
 ## lasf
 
@@ -512,6 +519,7 @@ percentile: 72
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha "lata" là lon, hộp thiếc; tiếng Hindi/Urdu "lata" là dây leo và là tên nữ phổ biến (ca sĩ Lata Mangeshkar); tiếng Ba Lan "lata" là năm (số nhiều). Đọc "la-ta", gần "lá tà" tiếng Việt; hợp bao bì/đồ hộp.
 
 ## latb
 
@@ -570,6 +578,7 @@ percentile: 67
 ### telix
 
 percentile: 90
+meaning: Lawa là một dân tộc thiểu số ở Thái Lan và Myanmar; ngoài ra không có nghĩa tiếng Anh. Đọc "la-wa", tiếng Việt gần "la oa"; dễ đọc, giống tên riêng, hợp thương hiệu thủ công/dân tộc.
 
 ## lawd
 
@@ -586,7 +595,7 @@ percentile: 71
 ### telix
 
 percentile: 98
-meaning: Bãi cỏ
+meaning: Bãi cỏ, thảm cỏ sân vườn (lawn mower là máy cắt cỏ); vải lawn là loại vải cotton mịn nhẹ; lawn tennis là quần vợt sân cỏ. Đọc lon; hợp thương hiệu sân vườn, cảnh quan, bất động sản, thời trang vải nhẹ.
 
 ## lawq
 
@@ -631,6 +640,7 @@ percentile: 85
 ### telix
 
 percentile: 90
+meaning: Layo là tên riêng ở Tây Ban Nha và Nigeria; không có nghĩa từ điển phổ biến. Đọc la-yô; đọc theo tiếng Việt thành "la yô" hoặc gần "là do", âm tiết vui, dễ đọc, hợp thương hiệu giải trí, trẻ em.
 
 ## layu
 
@@ -985,6 +995,7 @@ percentile: 69
 ### telix
 
 percentile: 92
+meaning: LECA là viết tắt của lightweight expanded clay aggregate (viên đất nung nhẹ, giá thể trồng cây thủy canh); cũng là tên riêng. Đọc "lê-ca"; hợp nông nghiệp đô thị, trồng cây, vật liệu xây dựng nhẹ.
 
 ## leck
 
@@ -993,6 +1004,7 @@ percentile: 92
 ### telix
 
 percentile: 92
+meaning: Thuật ngữ báo chí "lede": đoạn mở đầu, câu dẫn của bài viết (biến thể chính tả của lead để tránh nhầm với chì). Đọc như "lid", giá trị rõ cho truyền thông, xuất bản, nội dung.
 
 ## leds
 
@@ -1009,6 +1021,7 @@ percentile: 85
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển sẵn; đọc "lê-pha", hai âm tiết mở, giống tên riêng. Theo tiếng Việt gợi "lệ pha" nếu thêm dấu; trung tính, dễ đọc nhưng không gợi ngành nghề cụ thể.
 
 ## leff
 
@@ -1037,6 +1050,7 @@ percentile: 83
 ### telix
 
 percentile: 92
+meaning: Tiếng Latin "lege" nghĩa là theo luật, theo quy định (lege artis: đúng chuẩn nghề); tiếng Romania "lege" là luật pháp. Đọc "lê-gê/lê-gi", gần âm "lê" (quả lê) tiếng Việt; góc pháp lý rõ.
 
 ## legg
 
@@ -1045,7 +1059,7 @@ percentile: 92
 ### telix
 
 percentile: 98
-meaning: Chân (số nhiều)
+meaning: Chân (số nhiều của leg): chân người/động vật, chân bàn ghế; chặng của hành trình (legs of a trip); các vế của một giao dịch quyền chọn trong tài chính. Hợp thời trang (quần, tất, giày), nội thất, du lịch nhiều chặng; dễ đọc, thân thiện.
 
 ## legt
 
@@ -1110,12 +1124,14 @@ percentile: 85
 ### telix
 
 percentile: 92
+meaning: Trong tiếng Bồ Đào Nha "leme" nghĩa là bánh lái tàu thuyền; cũng là họ Leme ở Brazil. Đọc "lê-mê", tiếng Việt gần "lê mê"; góc thương hiệu hàng hải, điều hướng, du thuyền.
 
 ## lemi
 
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa từ điển phổ biến; Lemi là tên riêng ở Ethiopia/Phần Lan. Đọc le-mi; đọc theo tiếng Việt thành "lê mi" hoặc "lệ mi" — gợi lông mi, nước mắt, hợp thương hiệu mỹ phẩm, làm đẹp, mi mắt.
 
 ## lend
 
@@ -1148,6 +1164,7 @@ percentile: 65
 ### telix
 
 percentile: 92
+meaning: Tiền tố gốc Hy Lạp lepi- liên quan vảy (lepidoptera là bộ cánh vảy/bướm); trong tiếng Slovenia "lepi" gợi đẹp. Đọc "lê-pi", nhẹ, giống tên riêng; hợp mỹ phẩm, thiên nhiên, nhưng nghĩa không hiển nhiên.
 
 ## lepu
 
@@ -1178,6 +1195,7 @@ percentile: 65
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa tiếng Anh; Lesa là tên riêng nữ. Đọc "lê-sa", tiếng Việt nghe như "lê sa"; âm mềm, hợp thương hiệu làm đẹp, thời trang nữ.
 
 ## leso
 
@@ -1242,6 +1260,7 @@ percentile: 65
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển; đọc "lê-yô", âm mở và thân thiện như tên riêng. Ngắn, dễ nhớ, hợp thương hiệu ứng dụng, trẻ em, làm đẹp; không gợi nghĩa cụ thể.
 
 ## leyu
 
@@ -1698,12 +1717,14 @@ percentile: 89
 ### telix
 
 percentile: 92
+meaning: Số nhiều của "louse": chấy, rận. Đọc "lai-xờ"; liên tưởng ký sinh trùng rất tiêu cực, chỉ hợp sản phẩm diệt chấy hoặc chơi chữ gây sốc, tránh dùng cho thương hiệu thông thường.
 
 ## lide
 
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa sẵn; đọc "lai-đờ", gợi "slide" (trượt, bản trình chiếu) bỏ chữ s. Cảm giác trơn tru, chuyển động; người Việt đọc gần "lai đê".
 
 ## lids
 
@@ -1852,6 +1873,7 @@ percentile: 83
 ### telix
 
 percentile: 92
+meaning: Tiền tố "lipo-" nghĩa là mỡ (lipoprotein, liposuction); tiếng lóng "lipo" là hút mỡ thẩm mỹ. Đọc "lai-pô/li-pô"; hợp thẩm mỹ, giảm béo, y tế, nhưng gợi can thiệp thẩm mỹ.
 
 ## lipp
 
@@ -1876,6 +1898,7 @@ percentile: 51
 ### telix
 
 percentile: 93
+meaning: Đọc theo tiếng Việt thành "li ti" — rất nhỏ, nhỏ li ti, dễ nhớ và có hình ảnh rõ. Ngoài ra gợi lithium (Li) trong pin/công nghệ. Hợp thương hiệu đồ mini, vi mô, công nghệ pin, sản phẩm nhỏ gọn.
 
 ## litl
 
@@ -3192,6 +3215,7 @@ percentile: 83
 ### telix
 
 percentile: 92
+meaning: Thùy: phần tròn lồi của cơ quan (thùy não, thùy phổi), dái tai (earlobe). Đọc "lôb"; góc thương hiệu y tế, sinh học, thiết bị đeo tai.
 
 ## lobl
 
@@ -3210,6 +3234,7 @@ percentile: 71
 ### telix
 
 percentile: 92
+meaning: Trong tiếng Tây Ban Nha, "lodo" nghĩa là bùn, bùn lầy. Đọc lô-đô; đọc theo tiếng Việt thành "lô đô" không có nghĩa, âm tiết dễ đọc nhưng nghĩa gốc bùn lầy gợi tiêu cực, chỉ hợp thương hiệu đất sét, gốm, nông nghiệp nếu khai thác khéo.
 
 ## lodz
 
@@ -3294,12 +3319,14 @@ percentile: 63
 ### telix
 
 percentile: 93
+meaning: Bình nước kim loại truyền thống ở Ấn Độ (lota), dùng trong sinh hoạt và nghi lễ; cũng gợi "lot a" (rất nhiều) khi đọc tách. Đọc "lô-ta", theo tiếng Việt gợi "lô ta"; hợp đồ gia dụng, thủ công, văn hóa Ấn Độ, âm tiết dễ đọc.
 
 ## lote
 
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha/Bồ Đào Nha "lote" là lô, mẻ hàng, lô đất (lote de terreno). Đọc "lô-tê", gần âm "lô" tiếng Việt; hợp bất động sản, đấu giá, bán sỉ theo lô.
 
 ## loth
 
@@ -3326,7 +3353,7 @@ percentile: 73
 ### telix
 
 percentile: 96
-meaning: Mức thấp (số nhiều)
+meaning: Mức thấp, điểm thấp nhất (market lows là đáy thị trường); vùng áp thấp khí tượng; âm trầm trong âm thanh; động từ ngôi 3 của "low" là bò rống. Hợp thương hiệu tài chính, thời tiết, âm thanh; nghĩa "thấp" có thể gợi tiêu cực nếu định vị cao cấp.
 
 ## lowy
 
@@ -4401,6 +4428,7 @@ percentile: 89
 ### telix
 
 percentile: 92
+meaning: Tiếng Tây Ban Nha/Bồ Đào Nha: tang, để tang, nỗi đau buồn. Đọc "lu-tô" dễ, nhưng nghĩa tang tóc tiêu cực cho thương mại thông thường; chỉ hợp dịch vụ tang lễ/tưởng niệm đúng ngữ cảnh.
 
 ## lutu
 

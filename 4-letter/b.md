@@ -335,6 +335,7 @@ percentile: 58
 ### telix
 
 percentile: 91
+meaning: Tiếng Việt không dấu: "ba lô" (backpack), túi đeo lưng học sinh/du lịch. Đọc "ba-lô", cực kỳ rõ nghĩa với người Việt; hợp hành lý, du lịch, học đường, outdoor.
 
 ## balr
 
@@ -1211,6 +1212,7 @@ percentile: 81
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa tiếng Anh; Bele là tên riêng. Đọc "bê-lê", tiếng Việt nghe như "bê lê", gần "belle" (người đẹp, tiếng Pháp) nhưng khác chính tả; âm mềm, hợp làm đẹp/thời trang.
 
 ## belu
 
@@ -1253,6 +1255,7 @@ percentile: 75
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển phổ biến; tổ hợp âm tiết đọc be-se. Đọc theo tiếng Việt thành "bê xê" hoặc "bé xé" không trọn nghĩa, âm nhẹ dễ đọc nhưng khó gợi hình ảnh thương hiệu rõ ràng.
 
 ## besh
 
@@ -1907,6 +1910,7 @@ percentile: 75
 ### telix
 
 percentile: 91
+meaning: Tên riêng Bisi trong văn hóa Yoruba (Nigeria), thường gắn ý nghĩa sinh đôi; đọc gần "busy" (bận rộn) trong tiếng Anh. Đọc "bi-si" lặp âm, thân thiện, hợp dịch vụ bận rộn/năng suất hoặc thương hiệu cá nhân.
 
 ## bism
 
@@ -3182,6 +3186,7 @@ percentile: 58
 ### telix
 
 percentile: 91
+meaning: Bosa là thị trấn cổ ở Sardinia, Ý; âm gần "bossa" trong bossa nova (nhạc Brazil). Đọc "bô-sa", mượt và có nhịp; hợp âm nhạc, cà phê, du lịch, thời trang.
 
 ## boso
 
@@ -3504,7 +3509,7 @@ percentile: 72
 ### telix
 
 percentile: 95
-meaning: Áo ngực (số nhiều)
+meaning: Áo ngực (số nhiều của bra); trong tiếng Pháp "bras" nghĩa là cánh tay. Góc thương hiệu nội y, thời trang nữ; nhạy cảm nếu dùng ngoài ngành.
 
 ## brav
 

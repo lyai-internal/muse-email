@@ -37,6 +37,7 @@ percentile: 41
 ### telix
 
 percentile: 95
+meaning: Viết tắt FHE: fully homomorphic encryption (mã hóa đồng cấu đầy đủ, tính toán trên dữ liệu đã mã hóa). Đọc "ép-ếch-i", rất mạnh trong giới mật mã, quyền riêng tư và AI bảo mật.
 
 ## fhl
 
@@ -123,6 +124,7 @@ percentile: 51
 ### telix
 
 percentile: 95
+meaning: Không có nghĩa sẵn, không viết tắt phổ biến; đọc từng chữ "ép-en-i". Tổ hợp phụ âm khó đọc, giá trị chủ yếu ở độ ngắn.
 
 ## fnh
 
@@ -147,6 +149,7 @@ percentile: 48
 ### telix
 
 percentile: 95
+meaning: Bưu điện hạm đội (FPO, Fleet Post Office) của quân đội Mỹ; trong tài chính là đợt chào bán cổ phiếu tiếp theo (Follow-on Public Offering). Đọc từng chữ cái; góc thương hiệu logistics hoặc tài chính.
 
 ## fqk
 
@@ -203,6 +206,7 @@ percentile: 69
 ### telix
 
 percentile: 95
+meaning: Viết tắt FSO: cán bộ ngoại giao (Foreign Service Officer, Bộ Ngoại giao Mỹ); tàu chứa và xuất dầu nổi (floating storage and offloading) trong ngành dầu khí biển. Đọc ép-ét-ô; đọc theo tiếng Việt gần "phờ sô", hợp thương hiệu ngoại giao, logistics, năng lượng.
 
 ## ftq
 
@@ -215,6 +219,7 @@ percentile: 95
 ### telix
 
 percentile: 95
+meaning: Không có nghĩa từ điển sẵn; đọc gợi "five" (số năm) rút gọn bỏ i, hoặc từng chữ "ép-vi-i". Gợi số 5, nhóm năm người/sản phẩm; nhưng thiếu nguyên âm nên khó đọc và dễ gõ nhầm thành "five".
 
 ## fwf
 

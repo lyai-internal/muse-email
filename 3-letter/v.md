@@ -7,6 +7,7 @@
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa hay viết tắt phổ biến; đọc từng chữ cái "vi-bi-iu". Cụm âm khó nhớ, giống mã nội bộ hơn tên thương hiệu.
 
 ## vek
 
@@ -67,6 +68,7 @@ percentile: 52
 ### telix
 
 percentile: 96
+meaning: Tiếng Séc "vše" nghĩa là mọi thứ, tất cả; tiếng Nga "все" (vse) là mọi người/tất cả. Đọc "vờ-sê", khó với người Việt vì cụm vs- đầu; ý nghĩa "tất cả trong một" hay nhưng phát âm là rào cản.
 
 ## vtg
 
@@ -89,6 +91,7 @@ percentile: 70
 ### telix
 
 percentile: 99
+meaning: Không có nghĩa từ điển sẵn; đọc "vờ" kéo hơi, gần thán từ ngạc nhiên/mệt; đọc theo tiếng Việt gợi "vụ" hoặc "vũ" (múa, mưa trong Hán-Việt) nếu thêm dấu. Ngắn, mềm, giống tên riêng, nhưng âm cuối h khiến phát âm quốc tế hơi cụt.
 
 ## vun
 

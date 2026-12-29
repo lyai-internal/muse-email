@@ -415,7 +415,7 @@ percentile: 53
 ### telix
 
 percentile: 98
-meaning: Chiến tranh (số nhiều)
+meaning: Chiến tranh (số nhiều của war); các cuộc chiến thương mại/giá cả (trade wars, price wars); loạt phim Star Wars. Đọc wo-zờ; mạnh về giải trí/game nhưng nghĩa gốc bạo lực, cần cân nhắc khi làm thương hiệu đại chúng.
 
 ## wart
 
@@ -976,7 +976,7 @@ percentile: 62
 ### telix
 
 percentile: 94
-meaning: Yếu
+meaning: Yếu, yếu ớt; loãng (weak tea là trà loãng); điểm yếu; động từ yếu trong ngữ pháp (weak verb). Đọc "uých-kờ", nghĩa tiêu cực rõ ràng nên yếu về thương hiệu, trừ khi dùng hài hước/tự trào.
 
 ## wean
 
@@ -989,7 +989,7 @@ percentile: 70
 ### telix
 
 percentile: 98
-meaning: Mặc, đeo; đồ mặc
+meaning: Mặc, đeo (wear a hat); đồ mặc trong từ ghép như sportswear, footwear; hao mòn (wear and tear); thể hiện vẻ mặt (wear a smile); chịu đựng tốt (wear well). Rất hợp thời trang, phụ kiện, thiết bị đeo (wearables); từ thật, thương mại mạnh.
 
 ## webt
 
@@ -1072,6 +1072,7 @@ percentile: 72
 ### telix
 
 percentile: 91
+meaning: Tên riêng Weli ở nhiều nước; tiếng Wales "weli" là "bạn thấy" trong một số cấu trúc. Đọc "vê-li/uê-li", mềm và thân thiện; hợp tên riêng thương hiệu, ứng dụng, làm đẹp.
 
 ## welk
 
@@ -1110,7 +1111,7 @@ percentile: 72
 ### telix
 
 percentile: 99
-meaning: Quá khứ của "be" dùng với you/we/they: đã là, đã ở (we were here); giả định cách (if I were you — nếu tôi là bạn). Tiền tố "were-" trong werewolf (người sói). Từ chức năng tần suất rất cao nên percentile 99, nhưng giá trị thương hiệu/thương mại thấp hơn hẳn gets/hits/sets vì khó khai thác thành tên riêng.
+meaning: Quá khứ của "be" dùng với you/we/they: đã là, đã ở (we were here — chúng tôi đã ở đây); giả định cách (if I were you — nếu tôi là bạn); tiền tố "were-" trong werewolf (người sói). Tần suất cực cao nên percentile 99, nhưng là từ chức năng, khó khai thác thành tên thương hiệu riêng.
 
 ## werf
 
@@ -1135,6 +1136,7 @@ percentile: 66
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa sẵn; đọc "wê-sa", theo tiếng Việt gần "quê sa". Âm tiết mở, cảm giác địa danh hoặc tên riêng; chữ w đầu khiến người Việt đọc không thống nhất.
 
 ## wesh
 
@@ -1149,6 +1151,7 @@ percentile: 60
 ### telix
 
 percentile: 91
+meaning: Weta là côn trùng lớn đặc hữu New Zealand; Weta Workshop là hãng hiệu ứng hình ảnh phim nổi tiếng của New Zealand. Đọc "wê-ta"; hợp sáng tạo/phim ảnh nhưng nghĩa côn trùng cần cân nhắc.
 
 ## wets
 
@@ -3047,6 +3050,7 @@ percentile: 72
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa sẵn; đọc "vô-li", tiếng Việt gần "vô li". Âm mềm, giống tên riêng hoặc tên công ty; dễ đọc, dễ nhớ.
 
 ## wolk
 
@@ -3093,6 +3097,7 @@ percentile: 84
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển phổ biến; tổ hợp âm tiết đọc wo-na. Đọc theo tiếng Việt thành "vô na" hoặc "uô na" không có nghĩa, âm mềm dễ đọc, giống tên riêng/thương hiệu nữ tính.
 
 ## wond
 
@@ -3155,6 +3160,7 @@ percentile: 72
 ### telix
 
 percentile: 91
+meaning: Quá khứ của wear: đã mặc, đã đeo; đã hao mòn; wore out là làm kiệt sức hoặc mòn hỏng. Đọc "uo", gợi thời trang đã qua sử dụng, đồ vintage; là dạng quá khứ nên cảm giác thương hiệu kém hơn "wear".
 
 ## worf
 
@@ -3175,7 +3181,7 @@ percentile: 77
 ### telix
 
 percentile: 95
-meaning: Đã mòn, đã mặc
+meaning: Phân từ của "wear": đã mặc, đã dùng đến mòn; "worn out" là kiệt sức hoặc cũ nát; "worn path" là lối mòn. Gợi vintage, đồ cũ có câu chuyện, thời trang bền vững; sắc thái mệt mỏi, cũ kỹ cần cân nhắc.
 
 ## worp
 
@@ -3212,12 +3218,14 @@ percentile: 66
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển; đọc "vô-si/wô-si", âm cuối -i dễ thương như tên nhân vật. Ngắn, dễ nhớ, hợp thương hiệu trẻ em/thú cưng, nhưng không gợi nghĩa cụ thể.
 
 ## woti
 
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa sẵn; đọc "wô-ti", gợi "vote" (bỏ phiếu) biến âm và "wot" lóng Anh. Cảm giác trẻ, internet; người Việt đọc gần "vô ti".
 
 ## woua
 

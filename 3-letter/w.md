@@ -29,6 +29,7 @@ percentile: 45
 ### telix
 
 percentile: 95
+meaning: Chỉ số Phát triển Thế giới (WDI, World Development Indicators) của Ngân hàng Thế giới. Đọc từng chữ cái khá dài; góc thương hiệu dữ liệu kinh tế, nghiên cứu chính sách.
 
 ## wdq
 
@@ -43,7 +44,7 @@ percentile: 45
 ### telix
 
 percentile: 99
-meaning: Thán từ (tiếng Anh)
+meaning: Tiếng Đức "weh" là đau, nhức (mir tut weh = tôi đau), cũng là thán từ than ôi; tiếng lóng Anh gần nghĩa "meh". Đọc "vê", gợi liên tưởng đau đớn nên kém hợp thương hiệu tích cực, trừ mảng y tế/giảm đau chơi chữ.
 
 ## wfd
 
@@ -70,7 +71,7 @@ percentile: 44
 ### telix
 
 percentile: 99
-meaning: Đọc như "why" rút gọn
+meaning: Không phải từ hoàn chỉnh, là phần đầu của "why" (tại sao) và "white" (trắng); đọc gần "wai". Gợi câu hỏi và sự tò mò, nhưng thiếu chữ cuối khiến cảm giác dở dang, đọc tiếng Việt khó.
 
 ## whq
 
@@ -85,13 +86,14 @@ percentile: 49
 ### telix
 
 percentile: 99
-meaning: Đọc như "with" rút gọn
+meaning: Không có nghĩa sẵn; đọc "wít", như "with" rút gọn nên gợi cảm giác đồng hành/kết nối. Ngắn, kiểu tên thương hiệu công nghệ, người Việt dễ đọc lệch thành "uy".
 
 ## wiy
 
 ### telix
 
 percentile: 99
+meaning: Không có nghĩa sẵn; đọc gợi ý "uy" hoặc "wi", khó đoán cách phát âm từ mặt chữ. Âm nhẹ, giống tên riêng; đọc theo tiếng Việt thành "uy", dễ nhớ nhưng cần hướng dẫn đọc khi làm thương hiệu.
 
 ## wja
 
@@ -136,7 +138,7 @@ percentile: 70
 ### telix
 
 percentile: 99
-meaning: Tên riêng Woj
+meaning: Tên riêng gốc Ba Lan: họ Woj và dạng rút gọn của tên Wojciech (đọc vôi-chêch); theo cách đọc Ba Lan, w đọc như v và j như y nên nghe gần "vôi". Đọc theo tiếng Việt gợi "voi" — con voi, dễ làm logo/mascot thân thiện.
 
 ## wqa
 
@@ -171,6 +173,7 @@ percentile: 49
 ### telix
 
 percentile: 96
+meaning: Tổ hợp chữ cái đọc "đa-bờ-liu-a"; gợi phần đầu của "wrap" (gói, bọc, cuộn). Không có nghĩa sẵn, cụm wr đầu khó đọc với người Việt.
 
 ## wrb
 
@@ -203,3 +206,4 @@ percentile: 70
 ### telix
 
 percentile: 99
+meaning: Không có nghĩa từ điển sẵn trong tiếng Anh; đọc "wờ" hoặc "vua" theo kiểu Đức (w đọc như v), gợi họ/tên Đức ngắn. Đọc theo tiếng Việt không thành từ rõ; cảm giác thương hiệu gọn, nam tính, nhưng khó đoán cách đọc.

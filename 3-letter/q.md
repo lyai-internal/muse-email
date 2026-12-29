@@ -5,6 +5,7 @@
 ### telix
 
 percentile: 99
+meaning: Không có nghĩa từ điển; QAD là tên công ty phần mềm ERP cho sản xuất (QAD Inc., Mỹ) nên gợi liên tưởng công nghệ doanh nghiệp. Đọc ca-át hoặc quy-a-đi; đọc theo tiếng Việt thành "quá đ..." không trọn âm, cần định vị như viết tắt.
 
 ## qah
 
@@ -19,6 +20,7 @@ percentile: 99
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa từ điển; đọc "kiu-ba" nghe gần "Cuba", có thể chơi chữ theo hướng đó. Chữ q không u gây khó viết, cảm giác mã viết tắt hơn là từ thật.
 
 ## qbd
 
@@ -51,6 +53,7 @@ percentile: 52
 ### telix
 
 percentile: 94
+meaning: Viết tắt QDA: qualitative data analysis (phân tích dữ liệu định tính trong nghiên cứu). Đọc "kiu-đi-ây", giá trị ở giới nghiên cứu, học thuật, phần mềm phân tích.
 
 ## qdh
 
@@ -81,7 +84,7 @@ percentile: 45
 ### telix
 
 percentile: 99
-meaning: Đọc như "ket" biến thể
+meaning: Không có nghĩa từ điển sẵn; đọc gợi "két" (như biến thể của "ket"), chữ q đầu tạo cảm giác lạ và dễ nhớ kiểu tên thương hiệu công nghệ. Đọc theo tiếng Việt thành "quét" nếu thêm dấu, gợi dịch vụ quét mã/dọn dẹp, nhưng cách đọc quốc tế không thống nhất.
 
 ## qfa
 
@@ -118,6 +121,7 @@ percentile: 43
 ### telix
 
 percentile: 99
+meaning: Không có nghĩa từ điển; QIB là viết tắt phổ biến của Qatar Islamic Bank (ngân hàng Hồi giáo Qatar) và Qualified Institutional Buyer (nhà đầu tư tổ chức đủ điều kiện). Đọc "kíp/kib", chữ q không có u nên khó đọc với người Việt, góc khai thác chủ yếu là tài chính.
 
 ## qif
 
@@ -178,7 +182,7 @@ percentile: 48
 ### telix
 
 percentile: 99
-meaning: Đọc như "cot" biến thể
+meaning: Không có nghĩa từ điển sẵn; đọc như "cot" (giường xếp, cũi trẻ em) hoặc gợi "quote" (báo giá, trích dẫn) rút gọn. Chữ q hiếm tạo cảm giác lạ và dễ nhớ, đọc theo tiếng Việt gần "cót".
 
 ## qra
 
@@ -289,6 +293,7 @@ percentile: 45
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa sẵn; đọc "kiu-ai-i", đọc theo tiếng Việt gần "quy" (quy trình, quyên góp). Cụm qy rất lạ, khó đọc, chỉ được độ ngắn.
 
 ## qyh
 

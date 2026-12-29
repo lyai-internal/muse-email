@@ -1002,7 +1002,7 @@ percentile: 56
 ### telix
 
 percentile: 93
-meaning: Kết thúc; đầu mút
+meaning: Số nhiều của "end": kết thúc, đầu mút; mục đích (the ends justify the means); "make ends meet" là xoay xở đủ sống; tóc chẻ ngọn (split ends). Đọc "en-đờ"; hợp tài chính cá nhân, làm tóc, hoặc thương hiệu chơi chữ về kết thúc.
 
 ## enea
 
@@ -1777,7 +1777,7 @@ percentile: 60
 ### telix
 
 percentile: 94
-meaning: Có mắt; đã nhìn
+meaning: Có mắt, dùng trong tính từ ghép như blue-eyed (mắt xanh); quá khứ của "eye": đã nhìn, đã ngắm (eyed suspiciously, nhìn nghi ngờ). Đọc "ai-đờ"; góc thị giác/quan sát rõ.
 
 ## eyen
 

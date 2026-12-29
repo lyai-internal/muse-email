@@ -85,6 +85,7 @@ percentile: 71
 ### telix
 
 percentile: 91
+meaning: Vano là tên riêng ở Georgia (Caucasus); không có nghĩa từ điển phổ biến. Đọc va-nô; đọc theo tiếng Việt thành "và nô" hoặc "va nô", gợi xe van nếu đọc gần "van", hợp thương hiệu vận chuyển, giao hàng.
 
 ## vard
 
@@ -335,6 +336,7 @@ percentile: 71
 ### telix
 
 percentile: 91
+meaning: Tiếng Ý "vele" là những cánh buồm; tiền tố Czech/Slovak vele- nghĩa là rất, lớn. Đọc "vê-lê", gợi biển, thuyền buồm, du lịch; lặp âm e dễ nhớ, mềm.
 
 ## velu
 
@@ -425,6 +427,7 @@ percentile: 66
 ### telix
 
 percentile: 91
+meaning: Tiếng Tây Ban Nha "¡vete!" là "đi đi, cút đi" (mệnh lệnh của irse). Đọc "vê-tê"; nghĩa xua đuổi tiêu cực, chỉ hợp chơi chữ hài hước hoặc thương hiệu cố tình gây sốc.
 
 ## vetu
 
@@ -557,7 +560,7 @@ percentile: 88
 ### telix
 
 percentile: 97
-meaning: Video (viết tắt, số nhiều)
+meaning: Viết tắt thân mật của videos (các video); cũng gợi "vid" là cây nho trong một số ngôn ngữ gốc Latin. Hợp nền tảng video ngắn, biên tập, mạng xã hội; đọc "vít-xờ" ngắn, trẻ trung, nhưng hơi informal.
 
 ## vidu
 
@@ -616,6 +619,7 @@ percentile: 72
 ### telix
 
 percentile: 91
+meaning: Tính từ tiếng Anh: hèn hạ, ghê tởm, đáng khinh (a vile act). Đọc "vai-ồ", nghĩa tiêu cực rõ rệt, chỉ hợp nếu cố ý làm thương hiệu phản diện, châm biếm hoặc nghệ thuật đen.
 
 ## vils
 
@@ -640,6 +644,7 @@ percentile: 59
 ### telix
 
 percentile: 91
+meaning: Tiền tố gợi virus (viro- trong virology, virus học); tiếng Phần Lan "Viro" là Estonia. Đọc "vi-rô", người Việt liên tưởng ngay "vi rút/virus"; hợp y tế nhưng cũng gợi bệnh tật.
 
 ## virt
 
@@ -884,6 +889,7 @@ percentile: 71
 ### telix
 
 percentile: 91
+meaning: Hậu tố "-vore" chỉ loài ăn gì (carnivore ăn thịt, herbivore ăn cỏ); cũng là tiếng lóng nhạy cảm trong cộng đồng người lớn về nuốt chửng. Đọc "vo"; hợp ẩm thực theo nghĩa ăn uống nhưng cần cảnh báo nghĩa lóng.
 
 ## vorf
 
@@ -920,6 +926,7 @@ percentile: 66
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển phổ biến; tổ hợp âm tiết đọc vô-sa. Đọc theo tiếng Việt thành "vô sa" hoặc "vỡ sa" không trọn nghĩa, âm mở dễ đọc, giống tên thương hiệu mỹ phẩm/thời trang.
 
 ## vosh
 
@@ -932,6 +939,7 @@ percentile: 91
 ### telix
 
 percentile: 91
+meaning: Tiếng Tây Ban Nha/Bồ Đào Nha/Ý: bỏ phiếu, hãy bầu chọn (vota). Đọc "vô-ta", gợi bầu cử, khảo sát, bình chọn cộng đồng cho thị trường Latin; âm tiết mở, mạnh, dễ đọc.
 
 ## voth
 

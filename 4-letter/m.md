@@ -991,7 +991,7 @@ percentile: 80
 ### telix
 
 percentile: 96
-meaning: Hậu tố -ment; đọc dễ
+meaning: Hậu tố -ment biến động từ thành danh từ (development, payment); gốc Latin "ment" liên quan tâm trí (mental, mentor gợi ý). Đọc "men-tờ", theo tiếng Việt gợi "mến" nếu thêm dấu; hợp làm hậu tố thương hiệu công nghệ/tài chính, tự thân không phải từ độc lập.
 
 ## merf
 
@@ -1524,6 +1524,7 @@ percentile: 80
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; đọc "mi-gê" hoặc gần "maij", gợi "image" (hình ảnh) rút gọn. Theo tiếng Việt gần "mi ghê" có liên tưởng "ghê" hơi xấu, cần cân nhắc; góc hình ảnh, nhiếp ảnh vẫn khai thác được.
 
 ## migh
 
@@ -2628,7 +2629,7 @@ percentile: 47
 ### telix
 
 percentile: 97
-meaning: Bản mod; điều hành viên
+meaning: Bản mod (modifications) chỉnh sửa game/phần mềm; điều hành viên diễn đàn (moderators); Mod là tiểu văn hóa thanh niên Anh thập niên 1960 gắn với xe scooter và thời trang. Hợp game, cộng đồng, thời trang retro; đọc "mót-xờ" dễ nhớ.
 
 ## mody
 
@@ -2699,6 +2700,7 @@ percentile: 63
 ### telix
 
 percentile: 90
+meaning: Ủ rũ, buồn bã, lê bước chán nản (mope around the house). Đọc "mâu-pờ", gần âm "mốp" tiếng Việt; sắc thái tiêu cực, yếu về thương hiệu.
 
 ## mopp
 

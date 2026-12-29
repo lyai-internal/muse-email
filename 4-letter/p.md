@@ -55,7 +55,7 @@ percentile: 47
 ### telix
 
 percentile: 97
-meaning: Đệm, miếng lót; máy tính bảng (slang)
+meaning: Số nhiều của "pad": miếng đệm/lót (mouse pad = lót chuột), băng vệ sinh, miếng dán; tiếng lóng: căn hộ (bachelor pad), máy tính bảng. Động từ: bước nhẹ, đệm thêm. Đọc "pát"; hợp phụ kiện, chăm sóc cá nhân, bất động sản cho thuê.
 
 ## padu
 
@@ -140,6 +140,7 @@ percentile: 82
 ### telix
 
 percentile: 92
+meaning: Tiếng Pali, ngôn ngữ kinh điển Phật giáo Theravada; Pali cũng là vách đá/địa danh ở Hawaii. Đọc "pa-li", gợi tâm linh, thiền, du lịch Hawaii; trang nghiêm, dễ đọc, cần tôn trọng ngữ cảnh tôn giáo.
 
 ## palp
 
@@ -162,6 +163,7 @@ percentile: 69
 ### telix
 
 percentile: 92
+meaning: Ô kính cửa sổ (window pane); tiếng Ý "pane" là bánh mì; đồng âm với "pain" (đau). Đọc "pên" theo tiếng Anh hoặc "pa-nê" theo tiếng Ý; hợp kính/nội thất hoặc tiệm bánh tùy cách đọc chọn.
 
 ## panh
 
@@ -184,6 +186,7 @@ percentile: 80
 ### telix
 
 percentile: 90
+meaning: Panu là tên riêng phổ biến ở Phần Lan; trong một số ngôn ngữ Nam Á, panu liên quan lá trầu. Đọc pa-nu; đọc theo tiếng Việt thành "pa nu" không có nghĩa, âm ngắn dễ nhớ, giống tên thương hiệu thực phẩm/thảo dược.
 
 ## paon
 
@@ -278,7 +281,7 @@ percentile: 75
 ### telix
 
 percentile: 98
-meaning: Bước (tiếng Tây Ban Nha); điệu Paso Doble
+meaning: Tiếng Tây Ban Nha "paso": bước chân, bước đi; đèo núi; bước nhảy trong điệu Paso Doble; cũng xuất hiện trong địa danh El Paso, Paso Robles. Đọc "pa-sô", hợp du lịch, khiêu vũ, ẩm thực Tây Ban Nha/Latinh.
 
 ## pasy
 
@@ -287,6 +290,7 @@ meaning: Bước (tiếng Tây Ban Nha); điệu Paso Doble
 ### telix
 
 percentile: 92
+meaning: "Pâté" là pa-tê, món gan xay quen thuộc trong ẩm thực Pháp và Việt; tiếng Anh cổ "pate" là đỉnh đầu. Đọc "pa-tê" theo ẩm thực hoặc "pết" theo tiếng Anh, mạnh cho thực phẩm, bánh mì, nhà hàng.
 
 ## pauk
 
@@ -339,7 +343,7 @@ percentile: 71
 ### telix
 
 percentile: 97
-meaning: Trả tiền; lương
+meaning: Động từ ngôi ba của "pay": trả tiền, chi trả; danh từ "pay" là lương, tiền công; tiếng Pháp "pays" nghĩa là đất nước, quê hương (le pays). Đọc "pây-x" theo tiếng Anh hoặc "pê-i" theo tiếng Pháp, mạnh cho thanh toán, lương thưởng, fintech.
 
 ## pazh
 
@@ -376,7 +380,7 @@ percentile: 23
 ### telix
 
 percentile: 97
-meaning: Thiết bị PDA (số nhiều)
+meaning: Dạng số nhiều của PDA: thiết bị trợ lý số cá nhân cầm tay thời trước smartphone; PDA còn là public display of affection (thể hiện tình cảm nơi công cộng). Đọc "pi-đi-ây-xờ"; gợi công nghệ retro.
 
 ## pdmu
 
@@ -413,7 +417,7 @@ percentile: 74
 ### telix
 
 percentile: 95
-meaning: Đậu Hà Lan (số nhiều)
+meaning: Đậu Hà Lan (số nhiều của pea); "peas in a pod" chỉ hai người giống hệt nhau; Black Eyed Peas là ban nhạc nổi tiếng. Đọc pi-zờ; hợp thương hiệu thực phẩm, nông sản, ăn chay, đồ ăn cho trẻ em.
 
 ## peat
 
@@ -428,6 +432,7 @@ percentile: 74
 ### telix
 
 percentile: 90
+meaning: Tiếng Tây Ban Nha "peca" là tàn nhang; tiếng Bồ Đào Nha "peça" (viết có dấu) là mảnh, bộ phận, vở kịch. Đọc "pê-ca", gợi linh kiện/sân khấu với thị trường Bồ Đào Nha; ngắn, dễ đọc.
 
 ## pece
 
@@ -486,6 +491,7 @@ percentile: 47
 ### telix
 
 percentile: 90
+meaning: Tiếng Tây Ban Nha/Bồ Đào Nha "pego" là "tôi cầm/nắm/dán" (từ pegar: pego el autobús = tôi bắt xe buýt). Đọc "pê-gô"; cảm giác nắm bắt cơ hội, hợp ứng dụng đặt xe, săn deal, kết nối.
 
 ## pegs
 
@@ -512,6 +518,7 @@ percentile: 39
 ### telix
 
 percentile: 93
+meaning: Trong tiếng Phần Lan "peli" nghĩa là trò chơi, trận đấu. Đọc "pê-li", tiếng Việt gần "pê li"; góc thương hiệu game, giải trí, thể thao điện tử.
 
 ## pels
 
@@ -540,7 +547,7 @@ percentile: 71
 ### telix
 
 percentile: 96
-meaning: Bút (số nhiều)
+meaning: Số nhiều của "pen": bút; chuồng nhốt gia súc; động từ viết/soạn (pen a letter); tiếng lóng Mỹ "pen" là nhà tù. Đọc "pen"; góc thương hiệu văn phòng phẩm, viết lách, xuất bản rất rõ.
 
 ## pent
 
@@ -615,6 +622,7 @@ percentile: 71
 ### telix
 
 percentile: 93
+meaning: Trong tiếng Phần Lan, "pesi" là dạng quá khứ của rửa/giặt (đã rửa). Đọc pe-si; đọc theo tiếng Việt gần "pê xi" không có nghĩa, nhưng âm gần Pepsi nên dễ nhớ — đồng thời cần tránh gây nhầm lẫn thương hiệu nước giải khát.
 
 ## pesn
 
@@ -836,18 +844,21 @@ percentile: 38
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; đọc "pi-ba", hai âm tiết mở, nhịp chắc. Theo tiếng Việt "pi ba" gợi số pi và số ba, cảm giác toán học vui; hợp thương hiệu trẻ, giáo dục, đồ ăn nhẹ.
 
 ## pibe
 
 ### telix
 
 percentile: 90
+meaning: Tiếng Tây Ban Nha Argentina "pibe" nghĩa là cậu bé, thằng nhóc, chàng trai trẻ (pibe de oro: cậu bé vàng, trong bóng đá). Đọc "pi-bê"; hợp thể thao trẻ/thời trang nam, lạ với người Việt.
 
 ## pibo
 
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; đọc "pi-bô", tiếng Việt nghe như "pi bô". Âm vui, giống tên nhân vật; hợp thương hiệu trẻ em, đồ ăn vặt, game.
 
 ## pict
 
@@ -856,6 +867,7 @@ percentile: 90
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; tổ hợp âm tiết đọc pi-đi. Đọc theo tiếng Việt thành "pi đi" — gợi số pi và đi lại, hợp thương hiệu toán học, công nghệ, di chuyển; âm lặp dễ nhớ.
 
 ## pied
 
@@ -918,6 +930,7 @@ percentile: 82
 ### telix
 
 percentile: 93
+meaning: Đống, chồng (a pile of books); cọc móng xây dựng; lớp lông nhung của thảm/vải; chồng chất (pile up); lò phản ứng hạt nhân đời đầu (atomic pile); piles là bệnh trĩ (nghĩa y tế cần tránh). Hợp lưu trữ, xây dựng, dệt may; nhiều nghĩa, dễ đọc.
 
 ## pils
 
@@ -1136,6 +1149,7 @@ percentile: 86
 ### telix
 
 percentile: 90
+meaning: Tiếng Bồ Đào Nha "pode": có thể, anh/cô ấy có thể (pode ser là có thể là). Đọc "pô-đê", gợi khả năng, trao quyền, "can-do" cho thị trường Brazil/Bồ Đào Nha; âm tiết mở, tích cực.
 
 ## podn
 
@@ -1256,6 +1270,7 @@ percentile: 59
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha "poso" là cặn lắng, bã cà phê/rượu; Poso cũng là tên thị trấn ở Indonesia. Đọc "pô-sô"; nghĩa cặn bã hơi tiêu cực, trừ khi chơi chữ cà phê thủ công.
 
 ## posv
 
@@ -1486,7 +1501,7 @@ percentile: 68
 ### telix
 
 percentile: 95
-meaning: Giải thưởng (tiếng Pháp, Grand Prix)
+meaning: Tiếng Pháp: giải thưởng (Grand Prix là giải lớn, đua xe F1) và cũng là giá cả (prix = price); prix fixe là thực đơn giá cố định trong nhà hàng. Đọc "pri" (x câm), sang trọng, gợi đua xe, ẩm thực Pháp, hàng xa xỉ; người không biết tiếng Pháp dễ đọc sai thành "prích-xờ".
 
 ## priy
 
@@ -1705,7 +1720,7 @@ percentile: 86
 ### telix
 
 percentile: 97
-meaning: Quán rượu bia (số nhiều)
+meaning: Quán rượu bia kiểu Anh (số nhiều của pub), nơi uống bia và giao lưu; cũng gợi publishing (xuất bản) khi rút gọn. Góc thương hiệu ẩm thực, quán bar, đời sống đêm.
 
 ## pubu
 
@@ -1850,6 +1865,7 @@ percentile: 77
 ### telix
 
 percentile: 90
+meaning: Tiếng Tây Ban Nha "puna" là cao nguyên Andes và chứng say độ cao; cũng gần tên thành phố Pune, Ấn Độ. Đọc "pu-na"; hợp du lịch núi, cà phê vùng cao, nhưng nghĩa say độ cao là điểm trừ nhỏ.
 
 ## puno
 
@@ -1894,6 +1910,7 @@ percentile: 75
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa sẵn; đọc "pu-si". Cảnh báo: rất gần từ lóng tục "pussy" trong tiếng Anh nên rủi ro liên tưởng xấu cao ở thị trường quốc tế, dù theo tiếng Việt chỉ là "pu si" vô hại.
 
 ## pusk
 
@@ -1902,6 +1919,7 @@ percentile: 90
 ### telix
 
 percentile: 90
+meaning: Tiếng Tagalog "puso" nghĩa là trái tim; tiếng Tây Ban Nha "puso" là đã đặt, đã để (quá khứ của poner), "se puso" là trở nên. Đọc "pu-xô"; nghĩa trái tim rất đẹp cho sức khỏe/tình cảm.
 
 ## putt
 

@@ -837,6 +837,7 @@ percentile: 79
 ### telix
 
 percentile: 92
+meaning: Tên một đồng tiền mã hóa DERO (nền tảng blockchain riêng tư); ngoài ra không có nghĩa từ điển, đọc "đê-rô". Âm tiết mở dễ đọc, gợi công nghệ, tiền số; cần tránh nhầm với dự án DERO thật.
 
 ## derr
 
@@ -851,6 +852,7 @@ percentile: 56
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa từ điển phổ biến; gần dạng tiếng Tây Ban Nha/Bồ Đào Nha nhưng không phải từ chuẩn thông dụng. Đọc "đê-sê", mềm, giống tên riêng; cảm giác thương hiệu nhẹ nhàng nhưng không gợi nghĩa.
 
 ## desn
 
@@ -877,6 +879,7 @@ percentile: 79
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa sẵn; đọc "đê-tê" theo tiếng Việt, gợi "detect" (phát hiện) hoặc "delete" (xóa) rút gọn. Âm lặp đều, dễ nhớ, cảm giác kỹ thuật nhẹ.
 
 ## deth
 
@@ -1325,12 +1328,14 @@ percentile: 76
 ### telix
 
 percentile: 92
+meaning: Tiếng Tagalog (Philippines) "dila" nghĩa là lưỡi; cũng là tên riêng. Đọc "đi-la", gần cụm "đi là" tiếng Việt; hợp ẩm thực/vị giác nếu dùng nghĩa lưỡi.
 
 ## dile
 
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa sẵn; đọc "đi-lê", tiếng Việt gợi "đi lê" (dép lê, đi dạo). Âm mềm, gần gũi; hợp thương hiệu giày dép, đời sống thường ngày theo liên tưởng tiếng Việt.
 
 ## dilg
 
@@ -1343,6 +1348,7 @@ percentile: 75
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa từ điển phổ biến; giống tên riêng (Dilo là tên ở nhiều nước). Đọc đi-lô; đọc theo tiếng Việt thành "đi lô" — gợi đi theo lô, đi hàng, hợp logistics/bán sỉ; âm tiết dễ đọc, thân thiện.
 
 ## dimi
 
@@ -1401,18 +1407,21 @@ percentile: 81
 ### telix
 
 percentile: 92
+meaning: Tiếng Malay/Indonesia "diri" là bản thân, tự mình (diri sendiri); đọc "đi-ri" lặp âm dễ nhớ. Gợi chăm sóc bản thân, cá nhân hóa; theo tiếng Việt không thành từ, nhưng phát âm rất thuận.
 
 ## disa
 
 ### telix
 
 percentile: 92
+meaning: Disa là tên nữ thần/tên riêng Bắc Âu; DISA là viết tắt của Defense Information Systems Agency (Cơ quan hệ thống thông tin quốc phòng Mỹ). Đọc "đi-sa"; hợp công nghệ/quốc phòng theo viết tắt, hoặc tên riêng sang theo nghĩa còn lại.
 
 ## disi
 
 ### telix
 
 percentile: 92
+meaning: Không có nghĩa sẵn; đọc "đi-si", theo tiếng Việt là "đi si" gợi đi si mê, lãng mạn vui. Hai âm tiết mở, dễ nhớ, hợp thương hiệu trẻ, hẹn hò, giải trí; cũng gợi cách đọc chữ DC.
 
 ## dism
 
@@ -1423,7 +1432,7 @@ percentile: 92
 ### telix
 
 percentile: 97
-meaning: Khoảng cách/phân phối (viết tắt)
+meaning: Viết tắt của distance (khoảng cách), distribution (phân phối), district (quận/huyện) và distinguish (phân biệt) trong từ điển. Đọc "đít-xt"; góc thương hiệu logistics, bản đồ, phân phối hàng hóa.
 
 ## disu
 
@@ -1436,6 +1445,7 @@ percentile: 89
 ### telix
 
 percentile: 92
+meaning: Tiếng Pháp "dite" nghĩa là được gọi là (dạng giống cái của dit, như "la ville dite..."); tiếng Ý "dite" là các bạn nói. Đọc "đít" — trùng từ tục tiếng Việt, cần cảnh báo mạnh khi dùng cho người Việt.
 
 ## dits
 
@@ -1460,7 +1470,7 @@ percentile: 77
 ### telix
 
 percentile: 94
-meaning: Định dạng video DivX
+meaning: DivX là định dạng và thương hiệu nén video nổi tiếng một thời, gắn với xem phim số trên máy tính và đầu phát. Đọc "đi-vích-xờ", chữ x cuối tạo cảm giác công nghệ; lưu ý đây là thương hiệu đã có chủ, rủi ro nhãn hiệu nếu dùng thương mại cùng lĩnh vực.
 
 ## divy
 

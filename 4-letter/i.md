@@ -1381,7 +1381,7 @@ percentile: 56
 ### telix
 
 percentile: 94
-meaning: Đơn vị inch
+meaning: Đơn vị inch, bằng 2,54 cm; động từ: nhích dần từng chút (inch forward); "every inch" là toàn bộ, đích thực. Đọc "in-chờ"; hợp đo lường, nội thất, công cụ, hoặc khẩu hiệu tiến bộ từng bước.
 
 ## inci
 

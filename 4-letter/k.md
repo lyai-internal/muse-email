@@ -1952,7 +1952,7 @@ meaning: Đầu gối
 ### telix
 
 percentile: 96
-meaning: Đã biết
+meaning: Quá khứ của "know": đã biết, đã quen biết (knew him well); đồng âm với "new" (mới). Đọc "niu"; nghĩa hiểu biết hay nhưng là dạng quá khứ nên khó làm tên thương hiệu.
 
 ## knfs
 

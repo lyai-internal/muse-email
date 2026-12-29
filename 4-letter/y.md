@@ -143,6 +143,7 @@ percentile: 62
 ### telix
 
 percentile: 91
+meaning: Yala là tỉnh và thành phố ở miền nam Thái Lan, cũng là vườn quốc gia ở Sri Lanka; tiếng Ả Rập khẩu ngữ "yalla/yala" nghĩa là đi thôi, nhanh lên. Đọc "da-la", gần âm "da" tiếng Việt; hợp du lịch/năng lượng.
 
 ## yalb
 
@@ -241,6 +242,7 @@ percentile: 78
 ### telix
 
 percentile: 91
+meaning: Từ cổ: sẵn sàng, nhanh nhẹn; trong hàng hải chỉ thuyền dễ lái, linh hoạt. Đọc "ye"; góc thương hiệu thuyền buồm, thể thao, phong cách cổ điển.
 
 ## yarf
 
@@ -289,6 +291,7 @@ percentile: 77
 ### telix
 
 percentile: 91
+meaning: Yate là thị trấn ở Gloucestershire, Anh; ngoài ra không có nghĩa phổ biến. Đọc y-át (tiếng Anh gần "dê-át"); đọc theo tiếng Việt thành "y át" không có nghĩa, chủ yếu có giá trị như địa danh/tên riêng.
 
 ## yati
 
@@ -889,6 +892,7 @@ percentile: 77
 ### telix
 
 percentile: 91
+meaning: Tiếng Tây Ban Nha: thạch cao, bột bó xương; đọc "yê-sô", tách ra gợi "yes + o" rất tích cực trong tiếng Anh. Hợp xây dựng/vật liệu với thị trường Latin, hoặc thương hiệu khẳng định "yes"; dễ đọc, vui.
 
 ## yest
 
@@ -1489,6 +1493,7 @@ percentile: 72
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa từ điển phổ biến; gần tiếng Thổ Nhĩ Kỳ "yıla" (đến năm...). Đọc "yi-la", mềm và nữ tính; hợp tên riêng thương hiệu làm đẹp, thời trang, ứng dụng.
 
 ## yima
 
@@ -1529,6 +1534,7 @@ percentile: 78
 ### telix
 
 percentile: 91
+meaning: Không có nghĩa sẵn; đọc "yi-ri", nhịp lặp giống tên Nhật hoặc Hàn. Theo tiếng Việt gần "di ri", cảm giác nhẹ, dễ thương, hợp mỹ phẩm, đồ uống, thương hiệu nữ tính.
 
 ## yiti
 

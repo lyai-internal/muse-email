@@ -39,6 +39,7 @@ percentile: 75
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha/Bồ Đào Nha: biết, anh/cô ấy biết (él sabe), cũng là mệnh lệnh "hãy biết". Đọc "sa-bê", gợi tri thức, hỏi đáp, giáo dục cho thị trường Latin; âm tiết mở, dễ đọc quốc tế.
 
 ## sabh
 
@@ -57,6 +58,7 @@ percentile: 71
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha "saca" là bao tải, túi lớn và là dạng động từ "lấy ra, rút ra" (sacar); tiếng Bồ Đào Nha cũng là bao/túi. Đọc "sa-ca"; hợp bao bì, túi xách, logistics, rút tiền/giao dịch.
 
 ## sadf
 
@@ -533,6 +535,7 @@ percentile: 85
 ### telix
 
 percentile: 91
+meaning: Tiếng Thổ Nhĩ Kỳ "sayı" là con số, số lượng; không phải từ Anh phổ biến. Đọc "sa-yi"; góc dữ liệu, thống kê, tài chính nếu khai thác nghĩa số, còn lại giống tên riêng dễ thương.
 
 ## sayj
 
@@ -1047,6 +1050,7 @@ percentile: 80
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha, Bồ Đào Nha và Italy "sede": trụ sở, nơi đặt cơ quan; gốc Latin là chỗ ngồi, tòa thánh (Holy See). Đọc "sê-đê", cảm giác tổ chức, chính thức; người Việt có thể liên tưởng "sê đê" nên cần cân nhắc.
 
 ## sedi
 
@@ -1081,6 +1085,7 @@ percentile: 88
 ### telix
 
 percentile: 90
+meaning: Không có nghĩa từ điển phổ biến; là họ/tên riêng ở Tây Phi và gần âm "segue" (chuyển đoạn mượt mà). Đọc "sê-gu", ngắn và lạ; có thể chơi chữ chuyển tiếp mượt cho công nghệ/media.
 
 ## sehe
 
@@ -1189,6 +1194,7 @@ percentile: 69
 ### telix
 
 percentile: 93
+meaning: Viết tắt SEPA: Single Euro Payments Area, khu vực thanh toán euro thống nhất ở châu Âu; tiếng Tây Ban Nha "sepa" là dạng của saber (biết), như "que yo sepa" (theo tôi biết). Đọc "xê-pa"; góc tài chính/thanh toán rất rõ.
 
 ## sepp
 
@@ -1239,12 +1245,14 @@ percentile: 77
 ### telix
 
 percentile: 94
+meaning: Trong tiếng Indonesia/Malay, "sesi" nghĩa là phiên, buổi, kỳ họp (session). Đọc se-si; đọc theo tiếng Việt gần "xe xì" không có nghĩa, nhưng âm tiết lặp dễ nhớ, hợp thương hiệu giáo dục, lịch hẹn, sự kiện ở Đông Nam Á.
 
 ## seso
 
 ### telix
 
 percentile: 94
+meaning: Tiếng Tây Ban Nha: óc, não, trí tuệ, sự khôn ngoan (tener seso là có đầu óc). Đọc "sê-sô", gợi trí tuệ, giáo dục, AI; ngoài thị trường nói tiếng Tây Ban Nha thì là âm tiết lạ, dễ đọc.
 
 ## sess
 
@@ -1255,12 +1263,14 @@ percentile: 94
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa sẵn; đọc "sê-su", âm lặp vui tai, tiếng Việt gần "sê su". Giống tên nhân vật hoặc thương hiệu trẻ em, đồ ăn vặt; dễ nhớ nhờ nhịp lặp.
 
 ## sete
 
 ### telix
 
 percentile: 94
+meaning: Tiếng Bồ Đào Nha "sete" là số bảy; tiếng Ý "sete" là cơn khát (ho sete = tôi khát). Đọc "sê-tê/xê-tê"; con số 7 may mắn dễ làm thương hiệu, nghĩa khát hợp đồ uống.
 
 ## sets
 
@@ -1304,6 +1314,7 @@ percentile: 83
 ### telix
 
 percentile: 91
+meaning: Họ người Senegal "Seye"; đọc "sê-yê", gợi cụm tiếng Anh "see eye" (nhìn bằng mắt). Âm mở, lạ, hợp tên riêng hoặc thương hiệu thị giác, kính mắt theo lối chơi chữ.
 
 ## seym
 
@@ -2022,6 +2033,7 @@ percentile: 71
 ### telix
 
 percentile: 93
+meaning: Trong tiếng Pháp và Tây Ban Nha, SIDA là bệnh AIDS (hội chứng suy giảm miễn dịch); SIDA cũng là Cơ quan Hợp tác Phát triển Quốc tế Thụy Điển. Đọc si-đa; đọc theo tiếng Việt là "si đa" — tiếng lóng chỉ AIDS, liên tưởng tiêu cực rất mạnh, gần như không dùng được làm thương hiệu đại chúng ở Việt Nam.
 
 ## sidr
 
@@ -2066,12 +2078,14 @@ percentile: 69
 ### telix
 
 percentile: 93
+meaning: Tên riêng Sigi, dạng ngắn của Siegfried/Sigrid trong tiếng Đức/Bắc Âu. Đọc "si-gi", lặp âm dễ nhớ, giống tên nhân vật/thú cưng; hợp thương hiệu cá nhân, đồ trẻ em; không có nghĩa từ điển.
 
 ## sigo
 
 ### telix
 
 percentile: 93
+meaning: Tiếng Tây Ban Nha "sigo" là "tôi tiếp tục/tôi theo" (từ seguir: sigo adelante = tôi đi tiếp). Đọc "si-gô"; cảm giác tiến về phía trước, hợp ứng dụng theo dõi, học tập, thể dục.
 
 ## sigs
 
@@ -2122,6 +2136,7 @@ percentile: 82
 ### telix
 
 percentile: 94
+meaning: Không có nghĩa phổ biến; đọc "si-lê", gợi "silent" (im lặng) rút gọn và "sile" trong một số ngôn ngữ là im lặng. Cảm giác êm, nhẹ, hợp thương hiệu thư giãn, chăm sóc, âm thanh.
 
 ## silf
 
@@ -2150,6 +2165,7 @@ percentile: 84
 ### telix
 
 percentile: 93
+meaning: Không có nghĩa sẵn; đọc "si-pi", gợi "sip" (nhấp một ngụm) thêm i cho dễ thương. Hai âm tiết nhẹ, hợp đồ uống, trà, cà phê, thương hiệu trẻ trung.
 
 ## sips
 
@@ -3366,6 +3382,7 @@ percentile: 85
 ### telix
 
 percentile: 93
+meaning: Thể loại nhạc Caribbean "soca" pha soul và calypso, gắn với lễ hội carnival; Soča cũng là tên sông ở Slovenia/Ý. Đọc "xô-ca", gợi "sô cô la" với người Việt; hợp âm nhạc, lễ hội, đồ uống.
 
 ## sodi
 
@@ -3438,7 +3455,7 @@ percentile: 64
 ### telix
 
 percentile: 98
-meaning: Con trai (số nhiều)
+meaning: Danh từ số nhiều của "son": các con trai; cũng dùng trong tên hội nhóm kiểu "Sons of...". Đọc "sân-xờ", gần âm "sơn" tiếng Việt (sơn, núi Sơn); cảm giác gia đình, truyền thống.
 
 ## sont
 
@@ -4519,6 +4536,7 @@ percentile: 47
 ### telix
 
 percentile: 90
+meaning: Tên riêng nữ Thổ Nhĩ Kỳ "Sude", gắn với ý nghĩa nước trong, may mắn trong văn hóa đặt tên. Đọc "su-đê", cảm giác mềm, nữ tính; người Việt gần âm "su đê" cần cân nhắc.
 
 ## sudf
 
@@ -4717,6 +4735,7 @@ percentile: 59
 ### telix
 
 percentile: 90
+meaning: Tiếng Nhật "suru" (する) nghĩa là làm, thực hiện; tiếng Phần Lan "suru" nghĩa là nỗi buồn. Đọc "xu-ru", gần âm "sư" tiếng Việt; nghĩa Nhật tích cực, hợp năng suất/công việc.
 
 ## suti
 

@@ -793,7 +793,7 @@ percentile: 58
 ### telix
 
 percentile: 94
-meaning: Đến, tới (cổ ngữ)
+meaning: Cổ ngữ: đến, tới, với (do unto others — hãy đối xử với người khác; unto itself — tự thân nó). Mang màu sắc Kinh Thánh, trang trọng; hợp thương hiệu xuất bản, tôn giáo, luật.
 
 ## untu
 
@@ -944,7 +944,7 @@ percentile: 49
 ### telix
 
 percentile: 94
-meaning: Thúc giục; sự thôi thúc
+meaning: Thúc giục, giục giã; sự thôi thúc, nhu cầu bức thiết (urge to buy là thôi thúc mua sắm). Đọc ơ-gi; hợp thương hiệu marketing kích thích hành động, động lực, thể thao; lưu ý cũng dùng trong ngữ cảnh cơn thèm/nghiện.
 
 ## urgh
 
@@ -1123,7 +1123,7 @@ percentile: 66
 ### telix
 
 percentile: 98
-meaning: Công dụng; sử dụng
+meaning: Danh từ: công dụng, cách dùng (many uses — nhiều công dụng); động từ ngôi ba của "use": sử dụng, dùng, tiêu thụ, lợi dụng. Góc thương hiệu hướng dẫn sử dụng, sản phẩm đa năng, mẹo vặt đời sống.
 
 ## usez
 

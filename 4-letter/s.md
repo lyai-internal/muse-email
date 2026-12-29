@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — S (1732)
+# 4-letter @muse.ai — S (1730)
 
 ## saaf
 
@@ -99,12 +99,6 @@ percentile: 85
 ### telix
 
 percentile: 80
-
-## sadu
-
-### telix
-
-percentile: 90
 
 ## sadw
 
@@ -4627,12 +4621,6 @@ percentile: 59
 percentile: 59
 
 ## sulm
-
-## sume
-
-### telix
-
-percentile: 90
 
 ## sumh
 

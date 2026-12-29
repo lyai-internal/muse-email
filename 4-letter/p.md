@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — P (505)
+# 4-letter @muse.ai — P (503)
 
 ## paai
 
@@ -1881,23 +1881,11 @@ percentile: 87
 
 ## pupe
 
-## pura
-
-### telix
-
-percentile: 90
-
 ## purl
 
 ### telix
 
 percentile: 75
-
-## puro
-
-### telix
-
-percentile: 90
 
 ## purs
 

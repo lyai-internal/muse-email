@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — T (2181)
+# 4-letter @muse.ai — T (2175)
 
 ## taal
 
@@ -2467,12 +2467,6 @@ percentile: 86
 ## tidd
 
 ## tido
-
-## tidu
-
-### telix
-
-percentile: 90
 
 ## tiec
 
@@ -5924,12 +5918,6 @@ percentile: 87
 
 ## tuch
 
-## tuco
-
-### telix
-
-percentile: 90
-
 ## tuda
 
 ## tude
@@ -5943,12 +5931,6 @@ percentile: 90
 ### telix
 
 percentile: 64
-
-## tudi
-
-### telix
-
-percentile: 90
 
 ## tudr
 
@@ -6084,12 +6066,6 @@ percentile: 75
 
 ## tulq
 
-## tulu
-
-### telix
-
-percentile: 90
-
 ## tumn
 
 ## tumo
@@ -6130,19 +6106,7 @@ percentile: 80
 
 ## tuot
 
-## tupa
-
-### telix
-
-percentile: 90
-
 ## tupe
-
-### telix
-
-percentile: 90
-
-## tupi
 
 ### telix
 

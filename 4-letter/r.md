@@ -1,4 +1,4 @@
-# 4-letter @muse.ai — R (937)
+# 4-letter @muse.ai — R (935)
 
 ## raaa
 
@@ -82,12 +82,6 @@ percentile: 71
 ## radi
 
 ## radl
-
-## radu
-
-### telix
-
-percentile: 90
 
 ## radw
 
@@ -2366,12 +2360,6 @@ percentile: 71
 ### telix
 
 percentile: 85
-
-## rutu
-
-### telix
-
-percentile: 90
 
 ## ruud
 
